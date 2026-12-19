@@ -146,7 +146,7 @@ def main():
                 state["snap"][name] = {"digest": digest, "empty": is_empty}
                 state["fails"][name] = 0
                 if prev is None:
-                    report.append(f"ok   {name}: first run, currently {chr(39)}no jobs{chr(39)}" if is_empty else f"ok   {name}: first run, jobs listed, saved quietly")
+                    report.append(f"ok   {name}: first run, " + ("no jobs open" if is_empty else "page has content, saved quietly") + " | text: " + " ".join(snap.split())[:140])
                 elif prev["digest"] != digest and not is_empty:
                     first_line = " ".join(snap.split("\n")[1:4])[:160]
                     new_total.append((name, src["url"], f"{name}: new job listing - {first_line}"))
@@ -154,7 +154,7 @@ def main():
                 else:
                     report.append(f"ok   {name}: no change" + (" (no jobs open)" if is_empty else ""))
                 continue
-            body = fetch(src["url"], src.get("verify_ssl", True))
+            body = fetch_browser(src["url"], src.get("wait_ms", 5000))[1] if src.get("browser") else fetch(src["url"], src.get("verify_ssl", True))
             found = [(l, t) for l, t in items_from(src, body) if relevant(src, t)]
             state["fails"][name] = 0
         except Exception as e:
