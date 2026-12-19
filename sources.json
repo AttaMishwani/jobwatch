@@ -8,9 +8,9 @@
   "job_words": ["job", "career", "vacanc", "recruit", "apply", "advertis", "induct", "appointment", "position", "post"],
   "sources": [
     {"name": "NADRA careers portal", "url": "https://careers.nadra.gov.pk/JobListing", "snapshot": true, "browser": true, "start": "Current Openings", "end": "Address", "empty": ["no more jobs to load", "no jobs"], "wait_ms": 6000},
-    {"name": "NCCIA applications (NPF-TAS portal)", "url": "https://npftas.pk/", "snapshot": true, "start": "Open Applications", "end": "Public Notice", "empty": ["currently no jobs available"]},
+    {"name": "NCCIA applications (NPF-TAS portal)", "url": "https://npftas.pk/", "snapshot": true, "browser": true, "wait_ms": 6000, "start": "Open Applications", "end": "Public Notice", "empty": ["currently no jobs available"]},
     {"name": "FIA", "url": "https://www.fia.gov.pk/", "official": true},
-    {"name": "Sindh Police", "url": "https://sindhpolice.gov.pk/", "official": true},
+    {"name": "Sindh Police", "url": "https://sindhpolice.gov.pk/", "official": true, "browser": true},
     {"name": "Sindh Public Service Commission", "url": "https://spsc.gov.pk/", "official": true},
     {"name": "FPSC", "url": "https://www.fpsc.gov.pk/", "official": true, "verify_ssl": false},
     {"name": "PTS (testing service)", "url": "https://www.pts.org.pk/", "official": true},
