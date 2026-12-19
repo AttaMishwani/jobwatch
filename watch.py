@@ -21,6 +21,8 @@ KEYS = [re.compile(r"\b" + re.escape(k) + (r"\b" if len(k) <= 4 else ""), re.I) 
 JOBW = re.compile("|".join(CFG["job_words"]), re.I)
 LOCAL = re.compile(r"karachi|sindh|hyderabad|nationwide|all pakistan|islamabad|federal", re.I)
 OTHER_CITY = re.compile(r"peshawar|lahore|quetta|multan|faisalabad|rawalpindi|gilgit|azad|kashmir|punjab|balochistan|khyber|kpk", re.I)
+BLOCK = re.compile(r"you don.t have permission to access|you have been blocked|access denied|unable to access|attention required|verify you are human", re.I)
+ON_GH = os.environ.get("GITHUB_ACTIONS") == "true"
 
 
 class Links(HTMLParser):
@@ -84,6 +86,7 @@ def snapshot_text(src):
         text = html.unescape(text)
     text = re.sub(r"[ \t\r\f\v]+", " ", text)
     text = re.sub(r"\n\s*\n+", "\n", text).strip()
+    if BLOCK.search(text[:600]): raise RuntimeError("the site blocked this check")
     a = text.find(src["start"]) if src.get("start") else 0
     a = 0 if a < 0 else a
     b = text.find(src["end"], a + len(src.get("start", ""))) if src.get("end") else -1
@@ -136,6 +139,8 @@ def main():
     new_total, report = [], []
     for src in CFG["sources"]:
         name = src["name"]
+        if src.get("local_only") and ON_GH:
+            report.append(f"skip {name}: blocks GitHub servers, check it from your own PC"); continue
         try:
             if src.get("snapshot"):
                 snap = snapshot_text(src)
@@ -143,7 +148,8 @@ def main():
                 is_empty = any(e in low for e in src.get("empty", [])) and len(snap) < 400
                 digest = hashlib.sha1(snap.encode()).hexdigest()[:16]
                 prev = state.setdefault("snap", {}).get(name)
-                state["snap"][name] = {"digest": digest, "empty": is_empty}
+                if prev and prev.get("v") != 2: prev = None
+                state["snap"][name] = {"digest": digest, "empty": is_empty, "v": 2}
                 state["fails"][name] = 0
                 if prev is None:
                     report.append(f"ok   {name}: first run, " + ("no jobs open" if is_empty else "page has content, saved quietly") + " | text: " + " ".join(snap.split())[:140])
@@ -154,7 +160,11 @@ def main():
                 else:
                     report.append(f"ok   {name}: no change" + (" (no jobs open)" if is_empty else ""))
                 continue
-            body = fetch_browser(src["url"], src.get("wait_ms", 5000))[1] if src.get("browser") else fetch(src["url"], src.get("verify_ssl", True))
+            if src.get("browser"):
+                btxt, body = fetch_browser(src["url"], src.get("wait_ms", 5000))
+                if BLOCK.search(btxt[:600]): raise RuntimeError("the site blocked this check")
+            else:
+                body = fetch(src["url"], src.get("verify_ssl", True))
             found = [(l, t) for l, t in items_from(src, body) if relevant(src, t)]
             state["fails"][name] = 0
         except Exception as e:
