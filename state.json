@@ -52,13 +52,20 @@
   "93bf881f38708c11": "2026-12-19 16:55",
   "8bd07b0e8bcdb2af": "2026-12-19 16:55",
   "e6c8c8109e51a743": "2026-12-19 16:55",
-  "747df7bb2955927a": "2026-12-19 16:55"
+  "747df7bb2955927a": "2026-12-19 16:55",
+  "6d847c3741857486": "2026-12-19 17:00",
+  "167dc2282df2deff": "2026-12-19 17:00",
+  "3f908034f414caff": "2026-12-19 17:00",
+  "3ecd0ade8290fe9a": "2026-12-19 17:00",
+  "d9925711b80ed354": "2026-12-19 17:00",
+  "560d661e934a19db": "2026-12-19 17:00",
+  "eebdb4ed77715218": "2026-12-19 17:00"
  },
  "fails": {
   "NADRA careers portal": 0,
-  "NCCIA applications (NPF-TAS portal)": 1,
+  "NCCIA applications (NPF-TAS portal)": 0,
   "FIA": 0,
-  "Sindh Police": 1,
+  "Sindh Police": 0,
   "Sindh Public Service Commission": 0,
   "FPSC": 0,
   "PTS (testing service)": 0,
@@ -81,13 +88,18 @@
   "News: NADRA jobs",
   "News: police jobs Sindh",
   "News: NCCIA / FIA / cyber jobs",
-  "News: Rangers / Customs / ASF jobs"
+  "News: Rangers / Customs / ASF jobs",
+  "Sindh Police"
  ],
  "snap": {
   "NADRA careers portal": {
-   "digest": "252189bfb9c9df3d",
+   "digest": "3c80f133b513334a",
+   "empty": false
+  },
+  "NCCIA applications (NPF-TAS portal)": {
+   "digest": "5dab0a50d19ec6e3",
    "empty": false
   }
  },
- "last_run": "2026-12-19 16:55"
+ "last_run": "2026-12-19 17:00"
 }
