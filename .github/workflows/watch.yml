@@ -21,18 +21,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Install browser for sites that block plain requests
-        run: |
-          pip install playwright
-          playwright install --with-deps chromium
       - name: Check sources and send alerts
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          TZ: Asia/Karachi
         run: python watch.py
       - name: Save what has been seen
         run: |
           git config user.name "jobwatch"
           git config user.email "jobwatch@users.noreply.github.com"
-          git add state.json
+          git add state.json docs/jobs.json
           git diff --cached --quiet || git commit -m "update seen jobs"
+          git pull --rebase -q
           git push
