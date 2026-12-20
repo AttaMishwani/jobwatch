@@ -1,28 +1,37 @@
-"""Job watcher: checks the pages in sources.json, finds new job posts, sends a phone alert through ntfy.
+"""Job Watch: collects government job posts, saves them for the phone app, and sends phone alerts through ntfy.
 
 Environment:
-  NTFY_TOPIC  private topic name (secret). Without it the script only prints (dry run).
-  DRY_RUN=1   print only, never send, never save state.
+  NTFY_TOPIC    private topic name. Without it nothing is sent.
+  DRY_RUN=1     print only: never send, never save.
+  LOCAL_ONLY=1  PC mode: only the sites that block GitHub's servers.
 """
-import json, os, re, ssl, sys, time, html, hashlib
-import urllib.request, urllib.error, urllib.parse
+import concurrent.futures, hashlib, html, json, os, re, ssl, time
+import urllib.parse, urllib.request
 from html.parser import HTMLParser
 from pathlib import Path
-import xml.etree.ElementTree as ET
 
 HERE = Path(__file__).parent
-CFG = json.loads((HERE / "sources.json").read_text(encoding="utf-8"))
-STATE_FILE = HERE / "state.json"
+PC = os.environ.get("LOCAL_ONLY") == "1"
 DRY = os.environ.get("DRY_RUN") == "1"
 TOPIC = os.environ.get("NTFY_TOPIC", "").strip()
+SOURCES = json.loads((HERE / "sources.json").read_text(encoding="utf-8"))["sources"]
+STATE_FILE = HERE / ("state_pc.json" if PC else "state.json")
+OUT_FILE = HERE / "docs" / ("jobs_pc.json" if PC else "jobs.json")
+KEEP_DAYS = 45
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
       "Chrome/124.0 Safari/537.36")
-KEYS = [re.compile(r"\b" + re.escape(k) + (r"\b" if len(k) <= 4 else ""), re.I) for k in CFG["keywords"]]
-JOBW = re.compile("|".join(CFG["job_words"]), re.I)
-LOCAL = re.compile(r"karachi|sindh|hyderabad|nationwide|all pakistan|islamabad|federal", re.I)
-OTHER_CITY = re.compile(r"peshawar|lahore|quetta|multan|faisalabad|rawalpindi|gilgit|azad|kashmir|punjab|balochistan|khyber|kpk", re.I)
-BLOCK = re.compile(r"you don.t have permission to access|you have been blocked|access denied|unable to access|attention required|verify you are human", re.I)
-ON_GH = os.environ.get("GITHUB_ACTIONS") == "true"
+
+BLOCK = re.compile(r"you don.t have permission to access|you have been blocked|access denied|unable to access|"
+                   r"attention required|verify you are human|just a moment", re.I)
+TECH = re.compile(r"\bnadra\b|\bnccia\b|cyber|information security|infosec|forensic|network security|\bsoc\b", re.I)
+LAW = re.compile(r"\bfia\b|federal investigation|police|constable|rangers|customs|motorway|\basf\b|airports? security force|"
+                 r"coast guard|\banf\b|narcotics|\blevies\b|\bctd\b|counter terrorism|intelligence bureau|prison|\bjail|"
+                 r"frontier corps|\bmod\b|ministry of interior", re.I)
+NOT_LAW = re.compile(r"school|college|foundation", re.I)          # e.g. "ASF Public School" is a teaching job
+SINDH = re.compile(r"karachi|sindh|hyderabad|sukkur|larkana|mirpur ?khas|nawabshah|thatta|sanghar|khairpur|jacobabad|dadu|badin|tharparkar|malir", re.I)
+OTHER = re.compile(r"punjab|lahore|rawalpindi|multan|faisalabad|sargodha|gujranwala|sialkot|bahawalpur|\bkpk?\b|khyber|"
+                   r"peshawar|swabi|abbottabad|mardan|swat|quetta|balochistan|\bajk\b|azad|kashmir|gilgit|baltistan", re.I)
+SKIP = re.compile(r"result|admission|scholarship|free course|tender|merit list|roll no|answer key|syllabus|closed\b|internship|postgraduate|saudi", re.I)
 
 
 class Links(HTMLParser):
@@ -35,163 +44,200 @@ class Links(HTMLParser):
         if self._href is not None: self._txt.append(d)
     def handle_endtag(self, tag):
         if tag == "a" and self._href is not None:
-            t = re.sub(r"\s+", " ", html.unescape("".join(self._txt))).strip()
+            t = re.sub(r"\s+", " ", "".join(self._txt)).strip()
             if t: self.out.append((self._href, t))
             self._href = None
 
 
+def key(s): return hashlib.sha1(s.encode()).hexdigest()[:16]
+
+
 def fetch(url, verify=True):
     ctx = ssl.create_default_context()
-    if not verify:
+    if not verify:                                  # some .gov.pk sites ship an incomplete certificate chain
         ctx.check_hostname = False; ctx.verify_mode = ssl.CERT_NONE
     last = None
     for i in range(3):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html,application/xml,*/*",
-                                                       "Accept-Language": "en-US,en;q=0.9"})
-            with urllib.request.urlopen(req, timeout=30, context=ctx) as r:
-                raw = r.read(3_000_000)
-                enc = r.headers.get_content_charset() or "utf-8"
-                return raw.decode(enc, "ignore")
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html,*/*", "Accept-Language": "en-US,en;q=0.9"})
+            with urllib.request.urlopen(req, timeout=40, context=ctx) as r:
+                return r.read(5_000_000).decode(r.headers.get_content_charset() or "utf-8", "ignore")
         except Exception as e:
             last = e; time.sleep(3 * (i + 1))
     raise last
 
 
-_pw = {}
-def fetch_browser(url, wait_ms=5000):
-    """Open the page in a real Chromium (for sites that refuse plain requests) and return the visible text and html."""
+def fetch_browser(url, wait_ms=6000):
+    """Open the page in a real browser and return its visible text and html."""
     from playwright.sync_api import sync_playwright
-    if "p" not in _pw:
-        _pw["p"] = sync_playwright().start()
-        try: _pw["b"] = _pw["p"].chromium.launch()
-        except Exception: _pw["b"] = _pw["p"].chromium.launch(channel="chrome")   # fallback: installed Chrome
-    pg = _pw["b"].new_page(user_agent=UA, viewport={"width": 1280, "height": 900})
-    try:
-        pg.goto(url, wait_until="domcontentloaded", timeout=45000)
-        pg.wait_for_timeout(wait_ms)
-        return pg.inner_text("body"), pg.content()
-    finally:
-        pg.close()
+    with sync_playwright() as p:
+        b = p.chromium.launch(channel="chrome")
+        try:
+            pg = b.new_page(user_agent=UA, viewport={"width": 1280, "height": 900})
+            pg.goto(url, wait_until="domcontentloaded", timeout=60000)
+            pg.wait_for_timeout(wait_ms)
+            return pg.inner_text("body"), pg.content()
+        finally:
+            b.close()
 
 
-def snapshot_text(src):
-    """Text of the part of the page between two markers, from a plain or browser fetch."""
+def read(src):
+    """Return (posts, snapshot). posts = [(link, title)]; snapshot = text of a marked page section, or None."""
+    if src.get("portal"): return read_portal(src)
     if src.get("browser"):
-        text, _ = fetch_browser(src["url"], src.get("wait_ms", 5000))
+        text, body = fetch_browser(src["url"])
     else:
-        body = fetch(src["url"], src.get("verify_ssl", True))
-        p = Links(); p.feed(body)
-        text = re.sub(r"<script.*?</script>|<style.*?</style>|<[^>]+>", "\n", body, flags=re.S)
-        text = html.unescape(text)
-    text = re.sub(r"[ \t\r\f\v]+", " ", text)
-    text = re.sub(r"\n\s*\n+", "\n", text).strip()
+        body = fetch(src["url"], src.get("verify_ssl", True)); text = re.sub(r"<[^>]+>", " ", body[:3000])
     if BLOCK.search(text[:600]): raise RuntimeError("the site blocked this check")
-    a = text.find(src["start"]) if src.get("start") else 0
-    a = 0 if a < 0 else a
-    b = text.find(src["end"], a + len(src.get("start", ""))) if src.get("end") else -1
-    return (text[a:b] if b > 0 else text[a:a + 1500]).strip()
-
-
-def items_from(src, body):
-    if src.get("rss"):
-        out = []
-        root = ET.fromstring(body)
-        for it in root.iter("item"):
-            title = html.unescape((it.findtext("title") or "").strip())
-            link = (it.findtext("link") or "").strip()
-            if title and link: out.append((link, title))
-        return out
+    if src.get("start"):
+        a = text.find(src["start"])
+        if a < 0: raise RuntimeError("the jobs section was not found on the page")
+        b = text.find(src["end"], a)
+        return [], re.sub(r"\s+", " ", text[a:b if b > 0 else a + 1500]).strip()
     p = Links(); p.feed(body)
     seen, out = set(), []
-    for href, text in p.out:
-        if href.startswith(("#", "javascript:", "mailto:", "tel:")): continue
-        full = urllib.parse.urljoin(src["url"], href)
-        if full in seen: continue
-        seen.add(full); out.append((full, text))
-    return out
+    for href, t in p.out:
+        link = urllib.parse.urljoin(src["url"], href)
+        if link in seen: continue
+        if src.get("link") and not re.search(src["link"], link): continue
+        if src.get("text") and not re.search(src["text"], t, re.I): continue
+        if SKIP.search(t) or len(t) < 5: continue
+        if src.get("dated") and not recent(t): continue
+        seen.add(link); out.append((link, t))
+    if src.get("min") and len(out) < src["min"]: raise RuntimeError("no posts could be read, the page may have changed")
+    return out, None
 
 
-def relevant(src, text):
-    if not JOBW.search(text): return False                      # must look like a job post
-    if src.get("official"): return len(text) > 8                # official sites: any job-looking link
-    return any(k.search(text) for k in KEYS)                   # news and job sites: also needs an agency/cyber word
+MONTHS = "january february march april may june july august september october november december".split()
+DATED = re.compile(r"\b(" + "|".join(MONTHS) + r")\s+(20\d\d)\b", re.I)
 
 
-def priority(text):
-    if OTHER_CITY.search(text) and not LOCAL.search(text): return False   # clearly another province
-    return True
+def recent(title):
+    """Job sites keep old ads online: keep only titles dated this month or last month."""
+    m = DATED.search(title)
+    if not m: return False
+    n = time.localtime()
+    return (n.tm_year * 12 + n.tm_mon - 1) - (int(m[2]) * 12 + MONTHS.index(m[1].lower())) <= 1
+
+
+def read_portal(src):
+    """National Jobs Portal: walk every page of live jobs and add the department to each title."""
+    out = {}
+    for page in range(1, 31):
+        body = fetch(f"{src['url']}?page={page}", False)
+        before = len(out)
+        for m in re.finditer(r'href="(https://www\.njp\.gov\.pk/jobs/\d+)"', body):
+            if m[1] in out: continue
+            parts = [html.unescape(re.sub(r"\s+", " ", x)).strip() for x in re.split(r"<[^>]+>", body[body.find(">", m.end()) + 1:m.end() + 3000])]
+            parts = [x for x in parts if x and x != ">"]
+            if not parts: continue
+            title = parts[0].lstrip("> "); dept = ""
+            for i, x in enumerate(parts[1:8], 1):
+                if x == "by" and i + 1 < len(parts): dept = parts[i + 1]; break
+                if x.startswith("by "): dept = x[3:]; break
+            out[m[1]] = title + (f", {dept}" if dept else "")
+        if len(out) == before: break
+    if not out: raise RuntimeError("no posts could be read, the page may have changed")
+    return list(out.items()), None
+
+
+def clean(title, src):
+    t = re.sub(r"\s*\b(Latest|Advertisement)\s*$", "", title).strip()
+    if src.get("prefix"): t = f"{src['prefix']}: {t}"
+    return t[:200]
+
+
+def make_job(title, link, src, now):
+    cat = src.get("cat") or ("tech" if TECH.search(title) else "law" if LAW.search(title) and not NOT_LAW.search(title) else "gov")
+    if cat in ("law", "forces") and NOT_LAW.search(title): cat = "gov"      # teaching posts at force-run schools
+    region = "sindh" if SINDH.search(title) else "other" if OTHER.search(title) else "all" if re.search(r"islamabad", title, re.I) else src.get("region", "all")
+    return {"title": title, "link": link, "source": src["name"], "cat": cat, "region": region, "first_seen": now}
+
+
+def wants_alert(j):
+    """Phone alerts: law enforcement, NADRA and cyber posts outside other provinces, plus any Karachi/Sindh post."""
+    return j["region"] == "sindh" or (j["cat"] in ("law", "tech") and j["region"] != "other")
 
 
 def notify(title, body, click=None, high=False):
     print("ALERT:", title, "|", body.replace("\n", " / ")[:160])
     if DRY or not TOPIC: return
-    h = {"Title": title.encode("ascii", "ignore").decode()[:120] or "Job alert", "Priority": "high" if high else "default",
-         "Tags": "briefcase"}
+    h = {"Title": title.encode("ascii", "ignore").decode()[:120] or "Job alert", "Priority": "high" if high else "default", "Tags": "briefcase"}
     if click: h["Click"] = click
-    req = urllib.request.Request("https://ntfy.sh/" + TOPIC, data=body.encode("utf-8"), headers=h, method="POST")
-    urllib.request.urlopen(req, timeout=30).read()
+    try:
+        urllib.request.urlopen(urllib.request.Request("https://ntfy.sh/" + TOPIC, data=body.encode(), headers=h, method="POST"), timeout=30).read()
+    except Exception as e: print("  alert could not be sent:", str(e)[:80])
 
 
 def main():
-    state = json.loads(STATE_FILE.read_text(encoding="utf-8")) if STATE_FILE.exists() else {"seen": {}, "fails": {}, "init": []}
+    state = json.loads(STATE_FILE.read_text(encoding="utf-8")) if STATE_FILE.exists() else {}
+    if state.get("v") != 3: state = {"v": 3, "jobs": {}, "seen": {}, "titles": {}, "fails": {}, "init": [], "snap": {}}
     now = time.strftime("%Y-%m-%d %H:%M")
-    new_total, report = [], []
-    for src in CFG["sources"]:
+    jobs, status, fresh, report = state["jobs"], {}, [], []
+    active = [s for s in SOURCES if bool(s.get("local_only")) == PC]
+
+    def attempt(s):
+        try: return read(s)
+        except Exception as e: return e
+    with concurrent.futures.ThreadPoolExecutor(1 if PC else 4) as ex:
+        results = list(ex.map(attempt, active))
+
+    for src, res in zip(active, results):
         name = src["name"]
-        if src.get("local_only") and ON_GH:
-            report.append(f"skip {name}: blocks GitHub servers, check it from your own PC"); continue
-        try:
-            if src.get("snapshot"):
-                snap = snapshot_text(src)
-                low = snap.lower()
-                is_empty = any(e in low for e in src.get("empty", [])) and len(snap) < 400
-                digest = hashlib.sha1(snap.encode()).hexdigest()[:16]
-                prev = state.setdefault("snap", {}).get(name)
-                if prev and prev.get("v") != 2: prev = None
-                state["snap"][name] = {"digest": digest, "empty": is_empty, "v": 2}
-                state["fails"][name] = 0
-                if prev is None:
-                    report.append(f"ok   {name}: first run, " + ("no jobs open" if is_empty else "page has content, saved quietly") + " | text: " + " ".join(snap.split())[:140])
-                elif prev["digest"] != digest and not is_empty:
-                    first_line = " ".join(snap.split("\n")[1:4])[:160]
-                    new_total.append((name, src["url"], f"{name}: new job listing - {first_line}"))
-                    report.append(f"ok   {name}: CHANGED")
-                else:
-                    report.append(f"ok   {name}: no change" + (" (no jobs open)" if is_empty else ""))
-                continue
-            if src.get("browser"):
-                btxt, body = fetch_browser(src["url"], src.get("wait_ms", 5000))
-                if BLOCK.search(btxt[:600]): raise RuntimeError("the site blocked this check")
-            else:
-                body = fetch(src["url"], src.get("verify_ssl", True))
-            found = [(l, t) for l, t in items_from(src, body) if relevant(src, t)]
-            state["fails"][name] = 0
-        except Exception as e:
-            f = state["fails"].get(name, 0) + 1; state["fails"][name] = f
-            report.append(f"FAIL {name}: {str(e)[:60]}")
-            if f == 4: notify("Job watch: source not working", f"{name} could not be read 4 times in a row ({str(e)[:80]}). It may block automated checks.")
+        if isinstance(res, Exception):
+            n = state["fails"][name] = state["fails"].get(name, 0) + 1
+            status[name] = {"state": "fail", "note": str(res)[:80]}
+            report.append(f"FAIL {name}: {str(res)[:80]}")
+            if n == 4: notify("Job Watch: source not working", f"{name} could not be read 4 times in a row ({str(res)[:80]}).")
             continue
-        first_time = name not in state["init"]
-        fresh = []
-        for l, t in found:
-            key = hashlib.sha1(l.encode()).hexdigest()[:16]
-            if key in state["seen"]: continue
-            state["seen"][key] = now
-            if not first_time and priority(t): fresh.append((l, t))
-        if first_time: state["init"].append(name)
-        report.append(f"ok   {name}: {len(found)} matching, {len(fresh)} new" + (" (first run, saved quietly)" if first_time else ""))
-        for l, t in fresh: new_total.append((name, l, t))
+        state["fails"][name] = 0
+        posts, snap = res
+        first = name not in state["init"]
+        if first: state["init"].append(name)
+        if snap is not None:
+            empty = any(e in snap.lower() for e in src["empty"]) and len(snap) < 400
+            prefix = "snap:" + name
+            if empty:
+                for k in [k for k, j in jobs.items() if j["source"] == name]: del jobs[k]
+            elif state["snap"].get(name) != key(snap):
+                for k in [k for k, j in jobs.items() if j["source"] == name]: del jobs[k]
+                j = make_job(f"{src['prefix']}: openings listed. {snap[len(src['start']):][:90].strip()}", src["url"], src, now)
+                jobs[key(prefix + snap)] = j
+                fresh.append(j)                      # an open listing on these sites is always worth an alert
+            state["snap"][name] = "empty" if empty else key(snap)
+            status[name] = {"state": "ok", "note": "No jobs open right now" if empty else "Openings listed"}
+            report.append(f"ok   {name}: {'no jobs open' if empty else 'openings listed'}")
+            continue
+        listed, new = set(), 0
+        for link, text in posts:
+            k = key(link); listed.add(k)
+            title = clean(text, src); tk = key(re.sub(r"\W+", "", title.lower()))
+            if k in state["seen"] or tk in state["titles"]:
+                state["seen"].setdefault(k, now); continue
+            state["seen"][k] = now; state["titles"][tk] = now
+            jobs[k] = make_job(title, link, src, now); new += 1
+            if not first and wants_alert(jobs[k]): fresh.append(jobs[k])
+        if src.get("live"):                          # drop posts the official site no longer lists
+            for k in [k for k, j in jobs.items() if j["source"] == name and k not in listed]: del jobs[k]
+        status[name] = {"state": "ok", "note": f"{len(posts)} posts listed"}
+        report.append(f"ok   {name}: {len(posts)} listed, {new} new" + (" (first run, no alerts)" if first else ""))
+
     print("\n".join(report))
-    for name, l, t in new_total[:15]:
-        loc = "KARACHI/SINDH - " if re.search(r"karachi|sindh", t, re.I) else ""
-        notify(f"{loc}New job: {t[:70]}", f"{t}\nSource: {name}", click=l, high=bool(loc))
-    if len(new_total) > 15:
-        notify("More new jobs", f"{len(new_total) - 15} more new posts were found. Open the repository's latest run to see them.")
+    for j in fresh[:12]:
+        place = "Karachi / Sindh: " if j["region"] == "sindh" else ""
+        notify(place + j["title"][:80], f"{j['title']}\n{j['source']}", j["link"], high=j["cat"] != "gov")
+    if len(fresh) > 12: notify("More new jobs", f"{len(fresh) - 12} more new posts. Open the Job Watch app to see them.")
+
+    cutoff = time.strftime("%Y-%m-%d %H:%M", time.localtime(time.time() - KEEP_DAYS * 86400))
+    live = {s["name"] for s in active if s.get("live") or s.get("start")}
+    names = {s["name"] for s in active}
+    state["jobs"] = {k: j for k, j in jobs.items() if j["source"] in names and (j["source"] in live or j["first_seen"] > cutoff)}
     if not DRY:
-        state["last_run"] = now
-        STATE_FILE.write_text(json.dumps(state, indent=1), encoding="utf-8")
-    print(f"done, {len(new_total)} new")
+        OUT_FILE.parent.mkdir(exist_ok=True)
+        out = sorted(state["jobs"].values(), key=lambda j: j["first_seen"], reverse=True)
+        OUT_FILE.write_text(json.dumps({"updated": now, "sources": status, "jobs": out}, indent=1, ensure_ascii=False), encoding="utf-8")
+        STATE_FILE.write_text(json.dumps(state, indent=1, ensure_ascii=False), encoding="utf-8")
+    print(f"done: {len(state['jobs'])} posts in the app, {len(fresh)} alerts")
 
 
 if __name__ == "__main__":

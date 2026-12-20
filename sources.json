@@ -1,25 +1,144 @@
 {
-  "keywords": [
-    "nadra", "nccia", "fia", "federal investigation agency", "police", "constable", "inspector",
-    "rangers", "customs", "motorway", "asf", "airport security", "coast guard", "anf", "narcotics",
-    "levies", "ctd", "counter terrorism", "intelligence", "cyber", "cybercrime", "digital forensic",
-    "forensic", "information security", "infosec", "soc analyst", "network security", "penetration"
-  ],
-  "job_words": ["job", "career", "vacanc", "recruit", "apply", "advertis", "induct", "appointment", "position", "post"],
-  "sources": [
-    {"name": "NADRA careers portal", "url": "https://careers.nadra.gov.pk/JobListing", "snapshot": true, "browser": true, "local_only": true, "start": "Current Openings", "end": "Address", "empty": ["no more jobs to load", "no jobs"], "wait_ms": 6000},
-    {"name": "NCCIA applications (NPF-TAS portal)", "url": "https://npftas.pk/", "snapshot": true, "browser": true, "local_only": true, "wait_ms": 6000, "start": "Open Applications", "end": "Public Notice", "empty": ["currently no jobs available"]},
-    {"name": "FIA", "url": "https://www.fia.gov.pk/", "official": true},
-    {"name": "Sindh Police", "url": "https://sindhpolice.gov.pk/", "official": true, "browser": true, "local_only": true},
-    {"name": "Sindh Public Service Commission", "url": "https://spsc.gov.pk/", "official": true},
-    {"name": "FPSC", "url": "https://www.fpsc.gov.pk/", "official": true, "verify_ssl": false},
-    {"name": "PTS (testing service)", "url": "https://www.pts.org.pk/", "official": true},
-    {"name": "ETEA (testing agency)", "url": "https://www.etea.edu.pk/", "official": true},
-    {"name": "Jobz.pk (newspaper job ads)", "url": "https://www.jobz.pk/", "official": false},
-    {"name": "Pakistan Jobs Bank (newspaper job ads)", "url": "https://www.pakistanjobsbank.com/", "official": false},
-    {"name": "News: NADRA jobs", "url": "https://news.google.com/rss/search?q=NADRA+jobs+when:14d&hl=en-PK&gl=PK&ceid=PK:en", "official": false, "rss": true},
-    {"name": "News: police jobs Sindh", "url": "https://news.google.com/rss/search?q=Sindh+police+jobs+when:14d&hl=en-PK&gl=PK&ceid=PK:en", "official": false, "rss": true},
-    {"name": "News: NCCIA / FIA / cyber jobs", "url": "https://news.google.com/rss/search?q=NCCIA+OR+FIA+OR+cyber+jobs+Pakistan+when:14d&hl=en-PK&gl=PK&ceid=PK:en", "official": false, "rss": true},
-    {"name": "News: Rangers / Customs / ASF jobs", "url": "https://news.google.com/rss/search?q=Rangers+OR+Customs+OR+ASF+OR+Motorway+jobs+Pakistan+when:14d&hl=en-PK&gl=PK&ceid=PK:en", "official": false, "rss": true}
-  ]
+ "sources": [
+  {
+   "name": "National Jobs Portal (official)",
+   "url": "https://www.njp.gov.pk/jobs/live",
+   "portal": true,
+   "live": true
+  },
+  {
+   "name": "NADRA ads",
+   "url": "https://www.pakistanjobsbank.com/Org/NADRA/",
+   "link": "/Jobs/\\d+/",
+   "dated": true,
+   "cat": "tech"
+  },
+  {
+   "name": "FIA ads",
+   "url": "https://www.pakistanjobsbank.com/Org/FIA/",
+   "link": "/Jobs/\\d+/",
+   "dated": true,
+   "cat": "law"
+  },
+  {
+   "name": "Police ads",
+   "url": "https://www.pakistanjobsbank.com/Org/Police/",
+   "link": "/Jobs/\\d+/",
+   "dated": true,
+   "cat": "law"
+  },
+  {
+   "name": "Rangers ads",
+   "url": "https://www.pakistanjobsbank.com/Org/Pakistan-Rangers/",
+   "link": "/Jobs/\\d+/",
+   "dated": true,
+   "cat": "law"
+  },
+  {
+   "name": "ASF ads",
+   "url": "https://www.pakistanjobsbank.com/Org/ASF/",
+   "link": "/Jobs/\\d+/",
+   "dated": true,
+   "cat": "law"
+  },
+  {
+   "name": "Motorway Police ads",
+   "url": "https://www.pakistanjobsbank.com/Org/Motorway-Police/",
+   "link": "/Jobs/\\d+/",
+   "dated": true,
+   "cat": "law"
+  },
+  {
+   "name": "Intelligence Bureau ads",
+   "url": "https://www.pakistanjobsbank.com/Org/Intelligence-Bureau/",
+   "link": "/Jobs/\\d+/",
+   "dated": true,
+   "cat": "law"
+  },
+  {
+   "name": "Army ads",
+   "url": "https://www.pakistanjobsbank.com/Org/Army/",
+   "link": "/Jobs/\\d+/",
+   "dated": true,
+   "cat": "forces"
+  },
+  {
+   "name": "Navy ads",
+   "url": "https://www.pakistanjobsbank.com/Org/Pakistan-Navy/",
+   "link": "/Jobs/\\d+/",
+   "dated": true,
+   "cat": "forces"
+  },
+  {
+   "name": "Air Force ads",
+   "url": "https://www.pakistanjobsbank.com/Org/Pakistan-Air-Force/",
+   "link": "/Jobs/\\d+/",
+   "dated": true,
+   "cat": "forces"
+  },
+  {
+   "name": "Government ads",
+   "url": "https://www.pakistanjobsbank.com/Ind/Government/",
+   "link": "/Jobs/\\d+/",
+   "dated": true,
+   "min": 5
+  },
+  {
+   "name": "Government ads, page 2",
+   "url": "https://www.pakistanjobsbank.com/Ind/Government/2",
+   "link": "/Jobs/\\d+/",
+   "dated": true
+  },
+  {
+   "name": "Sindh government ads",
+   "url": "https://www.jobz.pk/government-jobs-in-sindh.html",
+   "link": "_jobs-\\d+",
+   "region": "sindh",
+   "min": 1
+  },
+  {
+   "name": "Sindh Public Service Commission (official)",
+   "url": "https://spsc.gov.pk/",
+   "text": "^advertisement \\d+/\\d+",
+   "prefix": "SPSC",
+   "region": "sindh",
+   "live": true
+  },
+  {
+   "name": "NADRA careers (official)",
+   "url": "https://careers.nadra.gov.pk/JobListing",
+   "browser": true,
+   "local_only": true,
+   "prefix": "NADRA",
+   "cat": "tech",
+   "start": "Current Openings",
+   "end": "Address",
+   "empty": [
+    "no more jobs to load"
+   ]
+  },
+  {
+   "name": "NCCIA applications (official)",
+   "url": "https://npftas.pk/",
+   "browser": true,
+   "local_only": true,
+   "prefix": "NCCIA / NPF",
+   "cat": "tech",
+   "start": "Open Applications",
+   "end": "Public Notice",
+   "empty": [
+    "currently no jobs available"
+   ]
+  },
+  {
+   "name": "Sindh Police (official)",
+   "url": "https://sindhpolice.gov.pk/",
+   "browser": true,
+   "local_only": true,
+   "text": "recruit|vacanc|\\bjobs?\\b",
+   "prefix": "Sindh Police",
+   "cat": "law",
+   "region": "sindh"
+  }
+ ]
 }
