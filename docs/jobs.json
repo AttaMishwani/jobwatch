@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-20 22:15",
+ "updated": "2026-12-21 02:30",
  "sources": {
   "National Jobs Portal (official)": {
    "state": "ok",
-   "note": "92 posts listed"
+   "note": "75 posts listed"
   },
   "NADRA ads": {
    "state": "ok",
@@ -64,146 +64,10 @@
  },
  "jobs": [
   {
-   "title": "Director General Cloud, Ministry of Information Technology and Telecommunication (MOITT)",
-   "link": "https://www.njp.gov.pk/jobs/10738",
-   "source": "National Jobs Portal (official)",
-   "cat": "gov",
-   "region": "all",
-   "first_seen": "2026-12-20 21:13"
-  },
-  {
-   "title": "Manager Communications, Ignite - National Technology Fund",
-   "link": "https://www.njp.gov.pk/jobs/10739",
-   "source": "National Jobs Portal (official)",
-   "cat": "gov",
-   "region": "all",
-   "first_seen": "2026-12-20 21:13"
-  },
-  {
-   "title": "IT/MIS Expert, Centre of Excellence for Autism Spectrum Disorder, Islamabad, Ministry of Federal Education and Professional Training",
-   "link": "https://www.njp.gov.pk/jobs/10751",
-   "source": "National Jobs Portal (official)",
-   "cat": "gov",
-   "region": "all",
-   "first_seen": "2026-12-20 21:13"
-  },
-  {
-   "title": "Assistant, Centre of Excellence for Autism Spectrum Disorder, Islamabad, Ministry of Federal Education and Professional Training",
-   "link": "https://www.njp.gov.pk/jobs/10752",
-   "source": "National Jobs Portal (official)",
-   "cat": "gov",
-   "region": "all",
-   "first_seen": "2026-12-20 21:13"
-  },
-  {
-   "title": "Senior Account Clerk / Accountant Clerk, Centre of Excellence for Autism Spectrum Disorder, Islamabad, Ministry of Federal Education and Professional Training",
-   "link": "https://www.njp.gov.pk/jobs/10753",
-   "source": "National Jobs Portal (official)",
-   "cat": "gov",
-   "region": "all",
-   "first_seen": "2026-12-20 21:13"
-  },
-  {
-   "title": "UDC, Centre of Excellence for Autism Spectrum Disorder, Islamabad, Ministry of Federal Education and Professional Training",
-   "link": "https://www.njp.gov.pk/jobs/10754",
-   "source": "National Jobs Portal (official)",
-   "cat": "gov",
-   "region": "all",
-   "first_seen": "2026-12-20 21:13"
-  },
-  {
-   "title": "Lower Division Clerk (LDC), Centre of Excellence for Autism Spectrum Disorder, Islamabad, Ministry of Federal Education and Professional Training",
-   "link": "https://www.njp.gov.pk/jobs/10755",
-   "source": "National Jobs Portal (official)",
-   "cat": "gov",
-   "region": "all",
-   "first_seen": "2026-12-20 21:13"
-  },
-  {
-   "title": "Driver, Centre of Excellence for Autism Spectrum Disorder, Islamabad, Ministry of Federal Education and Professional Training",
-   "link": "https://www.njp.gov.pk/jobs/10756",
-   "source": "National Jobs Portal (official)",
-   "cat": "gov",
-   "region": "all",
-   "first_seen": "2026-12-20 21:13"
-  },
-  {
-   "title": "Naib Qasid, Centre of Excellence for Autism Spectrum Disorder, Islamabad, Ministry of Federal Education and Professional Training",
-   "link": "https://www.njp.gov.pk/jobs/10757",
-   "source": "National Jobs Portal (official)",
-   "cat": "gov",
-   "region": "all",
-   "first_seen": "2026-12-20 21:13"
-  },
-  {
-   "title": "Attendant, Centre of Excellence for Autism Spectrum Disorder, Islamabad, Ministry of Federal Education and Professional Training",
-   "link": "https://www.njp.gov.pk/jobs/10758",
-   "source": "National Jobs Portal (official)",
-   "cat": "gov",
-   "region": "all",
-   "first_seen": "2026-12-20 21:13"
-  },
-  {
    "title": "Director, National Counter Terrorism Authority-NACTA",
    "link": "https://www.njp.gov.pk/jobs/10759",
    "source": "National Jobs Portal (official)",
    "cat": "law",
-   "region": "all",
-   "first_seen": "2026-12-20 21:13"
-  },
-  {
-   "title": "Consultant, NUST Chip Design Centre- NCDC",
-   "link": "https://www.njp.gov.pk/jobs/10761",
-   "source": "National Jobs Portal (official)",
-   "cat": "gov",
-   "region": "all",
-   "first_seen": "2026-12-20 21:13"
-  },
-  {
-   "title": "Professor, NUST Chip Design Centre- NCDC",
-   "link": "https://www.njp.gov.pk/jobs/10762",
-   "source": "National Jobs Portal (official)",
-   "cat": "gov",
-   "region": "all",
-   "first_seen": "2026-12-20 21:13"
-  },
-  {
-   "title": "Associate Professor, NUST Chip Design Centre- NCDC",
-   "link": "https://www.njp.gov.pk/jobs/10763",
-   "source": "National Jobs Portal (official)",
-   "cat": "gov",
-   "region": "all",
-   "first_seen": "2026-12-20 21:13"
-  },
-  {
-   "title": "Assistant Professor, NUST Chip Design Centre- NCDC",
-   "link": "https://www.njp.gov.pk/jobs/10764",
-   "source": "National Jobs Portal (official)",
-   "cat": "gov",
-   "region": "all",
-   "first_seen": "2026-12-20 21:13"
-  },
-  {
-   "title": "IC Designer, NUST Chip Design Centre- NCDC",
-   "link": "https://www.njp.gov.pk/jobs/10765",
-   "source": "National Jobs Portal (official)",
-   "cat": "gov",
-   "region": "all",
-   "first_seen": "2026-12-20 21:13"
-  },
-  {
-   "title": "Trainee (Junior IC Designer), NUST Chip Design Centre- NCDC",
-   "link": "https://www.njp.gov.pk/jobs/10766",
-   "source": "National Jobs Portal (official)",
-   "cat": "gov",
-   "region": "all",
-   "first_seen": "2026-12-20 21:13"
-  },
-  {
-   "title": "Business Development Manager, NUST Chip Design Centre- NCDC",
-   "link": "https://www.njp.gov.pk/jobs/10767",
-   "source": "National Jobs Portal (official)",
-   "cat": "gov",
    "region": "all",
    "first_seen": "2026-12-20 21:13"
   },
