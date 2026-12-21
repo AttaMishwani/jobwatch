@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-21 19:59",
+ "updated": "2026-12-22 03:34",
  "sources": {
   "National Jobs Portal (official)": {
    "state": "ok",
-   "note": "76 posts listed"
+   "note": "75 posts listed"
   },
   "NADRA ads": {
    "state": "ok",
@@ -63,6 +63,46 @@
   }
  },
  "jobs": [
+  {
+   "title": "Careers at College of Physicians and Surgeons Pakistan 2026",
+   "link": "https://www.jobz.pk/careers-at-college-of-physicians-and-surgeons-pakistan-2026_jobs-795566.html",
+   "source": "Sindh government ads",
+   "cat": "gov",
+   "region": "sindh",
+   "first_seen": "2026-12-22 03:34"
+  },
+  {
+   "title": "Apply for Latest District Food Controller Jobs 2026",
+   "link": "https://www.jobz.pk/apply-for-latest-district-food-controller-jobs-2026_jobs-795564.html",
+   "source": "Sindh government ads",
+   "cat": "gov",
+   "region": "sindh",
+   "first_seen": "2026-12-22 03:34"
+  },
+  {
+   "title": "Staff Required at Office of District Council in 2026 2027",
+   "link": "https://www.jobz.pk/staff-required-at-office-of-district-council-in-2026-2027_jobs-795562.html",
+   "source": "Sindh government ads",
+   "cat": "gov",
+   "region": "sindh",
+   "first_seen": "2026-12-22 03:34"
+  },
+  {
+   "title": "Staff Required at Sindh Police in 2026 2027",
+   "link": "https://www.jobz.pk/staff-required-at-sindh-police-in-2026-2027_jobs-795561.html",
+   "source": "Sindh government ads",
+   "cat": "law",
+   "region": "sindh",
+   "first_seen": "2026-12-22 03:34"
+  },
+  {
+   "title": "Latest Jobs at College Education Works in 2026",
+   "link": "https://www.jobz.pk/latest-jobs-at-college-education-works-in-2026_jobs-795559.html",
+   "source": "Sindh government ads",
+   "cat": "gov",
+   "region": "sindh",
+   "first_seen": "2026-12-22 03:34"
+  },
   {
    "title": "Sr. Manager/ Contracts (MP-III), Ministry of Railways",
    "link": "https://www.njp.gov.pk/jobs/10843",
@@ -366,14 +406,6 @@
    "cat": "gov",
    "region": "sindh",
    "first_seen": "2026-12-21 19:59"
-  },
-  {
-   "title": "Director, National Counter Terrorism Authority-NACTA",
-   "link": "https://www.njp.gov.pk/jobs/10759",
-   "source": "National Jobs Portal (official)",
-   "cat": "law",
-   "region": "all",
-   "first_seen": "2026-12-20 21:13"
   },
   {
    "title": "Stenotypist, Collectorate of Customs Enforcement, Gadani",
