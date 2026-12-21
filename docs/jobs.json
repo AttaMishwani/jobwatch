@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-21 10:25",
+ "updated": "2026-12-21 19:59",
  "sources": {
   "National Jobs Portal (official)": {
    "state": "ok",
-   "note": "75 posts listed"
+   "note": "76 posts listed"
   },
   "NADRA ads": {
    "state": "ok",
@@ -15,7 +15,7 @@
   },
   "Police ads": {
    "state": "ok",
-   "note": "4 posts listed"
+   "note": "5 posts listed"
   },
   "Rangers ads": {
    "state": "ok",
@@ -47,11 +47,11 @@
   },
   "Government ads": {
    "state": "ok",
-   "note": "42 posts listed"
+   "note": "45 posts listed"
   },
   "Government ads, page 2": {
    "state": "ok",
-   "note": "40 posts listed"
+   "note": "37 posts listed"
   },
   "Sindh government ads": {
    "state": "ok",
@@ -63,6 +63,310 @@
   }
  },
  "jobs": [
+  {
+   "title": "Sr. Manager/ Contracts (MP-III), Ministry of Railways",
+   "link": "https://www.njp.gov.pk/jobs/10843",
+   "source": "National Jobs Portal (official)",
+   "cat": "gov",
+   "region": "all",
+   "first_seen": "2026-12-21 19:59"
+  },
+  {
+   "title": "Constable Jobs in Balochistan Police December 2026 Application Form Download",
+   "link": "https://www.pakistanjobsbank.com/Jobs/75903/Constable-Jobs-in-Balochistan-Police-December-2026-Application-Form-Download-Latest/",
+   "source": "Police ads",
+   "cat": "law",
+   "region": "other",
+   "first_seen": "2026-12-21 19:59"
+  },
+  {
+   "title": "Town Committee Shahdadpur Sanghar Jobs December 2026 Sweepers / Sanitary Workers, Naib Qasid & Others",
+   "link": "https://www.pakistanjobsbank.com/Jobs/75898/Town-Committee-Shahdadpur-Sanghar-Jobs-December-2026-Sweepers-Sanitary-Workers-Naib-Qasid-Others-Latest/",
+   "source": "Government ads",
+   "cat": "gov",
+   "region": "sindh",
+   "first_seen": "2026-12-21 19:59"
+  },
+  {
+   "title": "Directorate General of Archaeology Punjab Jobs December 2026 Apply Online Procurement Specialists & Others",
+   "link": "https://www.pakistanjobsbank.com/Jobs/75899/Directorate-General-of-Archaeology-Punjab-Jobs-December-2026-Apply-Online-Procurement-Specialists-Others-Latest/",
+   "source": "Government ads",
+   "cat": "gov",
+   "region": "other",
+   "first_seen": "2026-12-21 19:59"
+  },
+  {
+   "title": "Town Committee Shahpur Chakar Sanghar Jobs December 2026 Sanitary Workers & Others",
+   "link": "https://www.pakistanjobsbank.com/Jobs/75901/Town-Committee-Shahpur-Chakar-Sanghar-Jobs-December-2026-Sanitary-Workers-Others-Latest/",
+   "source": "Government ads",
+   "cat": "gov",
+   "region": "sindh",
+   "first_seen": "2026-12-21 19:59"
+  },
+  {
+   "title": "Maryam Nawaz Sharif Medical College Mianwali Jobs December 2026 Apply Online Teaching Faculty SMC",
+   "link": "https://www.pakistanjobsbank.com/Jobs/75902/Maryam-Nawaz-Sharif-Medical-College-Mianwali-Jobs-December-2026-Apply-Online-Teaching-Faculty-SMC-Latest/",
+   "source": "Government ads",
+   "cat": "gov",
+   "region": "all",
+   "first_seen": "2026-12-21 19:59"
+  },
+  {
+   "title": "Public Health Engineering Division Khairpur Mirs Jobs December 2026 Baildar, Sanitary Workers & Others",
+   "link": "https://www.pakistanjobsbank.com/Jobs/75904/Public-Health-Engineering-Division-Khairpur-Mirs-Jobs-December-2026-Baildar-Sanitary-Workers-Others-Latest/",
+   "source": "Government ads",
+   "cat": "gov",
+   "region": "sindh",
+   "first_seen": "2026-12-21 19:59"
+  },
+  {
+   "title": "Irrigation Department Mithrao Division Mirpur Khas Jobs December 2026 Baildar, Sub Darogha & Others",
+   "link": "https://www.pakistanjobsbank.com/Jobs/75905/Irrigation-Department-Mithrao-Division-Mirpur-Khas-Jobs-December-2026-Baildar-Sub-Darogha-Others-Latest/",
+   "source": "Government ads",
+   "cat": "gov",
+   "region": "sindh",
+   "first_seen": "2026-12-21 19:59"
+  },
+  {
+   "title": "Apply Online for Information Department Jobs 2026",
+   "link": "https://www.jobz.pk/apply-online-for-information-department-jobs-2026_jobs-795519.html",
+   "source": "Sindh government ads",
+   "cat": "gov",
+   "region": "sindh",
+   "first_seen": "2026-12-21 19:59"
+  },
+  {
+   "title": "State Life Insurance Corporation of Pakistan Karachi Job",
+   "link": "https://www.jobz.pk/state-life-insurance-corporation-of-pakistan-karachi-job_jobs-795481.html",
+   "source": "Sindh government ads",
+   "cat": "gov",
+   "region": "sindh",
+   "first_seen": "2026-12-21 19:59"
+  },
+  {
+   "title": "Public Health Engineering Division Shikarpur Jobs Notice",
+   "link": "https://www.jobz.pk/public-health-engineering-division-shikarpur-jobs-notice_jobs-795478.html",
+   "source": "Sindh government ads",
+   "cat": "gov",
+   "region": "sindh",
+   "first_seen": "2026-12-21 19:59"
+  },
+  {
+   "title": "Public Health Engineering Division Qambar Shahdadkot Jobs",
+   "link": "https://www.jobz.pk/public-health-engineering-division-qambar-shahdadkot-jobs_jobs-795476.html",
+   "source": "Sindh government ads",
+   "cat": "gov",
+   "region": "sindh",
+   "first_seen": "2026-12-21 19:59"
+  },
+  {
+   "title": "Sindh Police Karachi Jobs Notice 2026",
+   "link": "https://www.jobz.pk/sindh-police-karachi-jobs-notice-2026_jobs-795470.html",
+   "source": "Sindh government ads",
+   "cat": "law",
+   "region": "sindh",
+   "first_seen": "2026-12-21 19:59"
+  },
+  {
+   "title": "Public Health Engineering Circle Mirpurkhas Jobs 2026",
+   "link": "https://www.jobz.pk/public-health-engineering-circle-mirpurkhas-jobs-2026_jobs-795469.html",
+   "source": "Sindh government ads",
+   "cat": "gov",
+   "region": "sindh",
+   "first_seen": "2026-12-21 19:59"
+  },
+  {
+   "title": "College Education Work Circle Hyderabad Jobs 2026",
+   "link": "https://www.jobz.pk/college-education-work-circle-hyderabad-jobs-2026_jobs-795467.html",
+   "source": "Sindh government ads",
+   "cat": "gov",
+   "region": "sindh",
+   "first_seen": "2026-12-21 19:59"
+  },
+  {
+   "title": "Office of the District Support Officer Karachi Job 2026",
+   "link": "https://www.jobz.pk/office-of-the-district-support-officer-karachi-job-2026_jobs-795466.html",
+   "source": "Sindh government ads",
+   "cat": "gov",
+   "region": "sindh",
+   "first_seen": "2026-12-21 19:59"
+  },
+  {
+   "title": "Drainage Division Shikarpur Jobs 2026",
+   "link": "https://www.jobz.pk/drainage-division-shikarpur-jobs-2026_jobs-795465.html",
+   "source": "Sindh government ads",
+   "cat": "gov",
+   "region": "sindh",
+   "first_seen": "2026-12-21 19:59"
+  },
+  {
+   "title": "College Education Works Division Hyderabad Jobs Notice 2026",
+   "link": "https://www.jobz.pk/college-education-works-division-hyderabad-jobs-notice-2026_jobs-795464.html",
+   "source": "Sindh government ads",
+   "cat": "gov",
+   "region": "sindh",
+   "first_seen": "2026-12-21 19:59"
+  },
+  {
+   "title": "Civil Hospital Sanghar Jobs Notice 2026",
+   "link": "https://www.jobz.pk/civil-hospital-sanghar-jobs-notice-2026_jobs-795462.html",
+   "source": "Sindh government ads",
+   "cat": "gov",
+   "region": "sindh",
+   "first_seen": "2026-12-21 19:59"
+  },
+  {
+   "title": "Sindh Institute of Child Health & Neonatology Jobs Notice",
+   "link": "https://www.jobz.pk/sindh-institute-of-child-health-neonatology-jobs-notice_jobs-795461.html",
+   "source": "Sindh government ads",
+   "cat": "gov",
+   "region": "sindh",
+   "first_seen": "2026-12-21 19:59"
+  },
+  {
+   "title": "Karachi Water & Sewerage Corporation KWSC Job 2026",
+   "link": "https://www.jobz.pk/karachi-water-sewerage-corporation-kwsc-job-2026_jobs-795460.html",
+   "source": "Sindh government ads",
+   "cat": "gov",
+   "region": "sindh",
+   "first_seen": "2026-12-21 19:59"
+  },
+  {
+   "title": "Civil Hospital Shikarpur Job 2026",
+   "link": "https://www.jobz.pk/civil-hospital-shikarpur-job-2026_jobs-795459.html",
+   "source": "Sindh government ads",
+   "cat": "gov",
+   "region": "sindh",
+   "first_seen": "2026-12-21 19:59"
+  },
+  {
+   "title": "Office of District Health Officer Shikarpur Jobs Notice 2026",
+   "link": "https://www.jobz.pk/office-of-district-health-officer-shikarpur-jobs-notice-2026_jobs-795458.html",
+   "source": "Sindh government ads",
+   "cat": "gov",
+   "region": "sindh",
+   "first_seen": "2026-12-21 19:59"
+  },
+  {
+   "title": "Livestock & Animal Husbandry Shikarpur Jobs 2026",
+   "link": "https://www.jobz.pk/livestock-animal-husbandry-shikarpur-jobs-2026_jobs-795457.html",
+   "source": "Sindh government ads",
+   "cat": "gov",
+   "region": "sindh",
+   "first_seen": "2026-12-21 19:59"
+  },
+  {
+   "title": "Building Division Shikarpur Jobs 2026",
+   "link": "https://www.jobz.pk/building-division-shikarpur-jobs-2026_jobs-795455.html",
+   "source": "Sindh government ads",
+   "cat": "gov",
+   "region": "sindh",
+   "first_seen": "2026-12-21 19:59"
+  },
+  {
+   "title": "Civil Hospital Sanghar Jobs 2026",
+   "link": "https://www.jobz.pk/civil-hospital-sanghar-jobs-2026_jobs-795453.html",
+   "source": "Sindh government ads",
+   "cat": "gov",
+   "region": "sindh",
+   "first_seen": "2026-12-21 19:59"
+  },
+  {
+   "title": "Municipal Committee Sanghar Job 2026",
+   "link": "https://www.jobz.pk/municipal-committee-sanghar-job-2026_jobs-795452.html",
+   "source": "Sindh government ads",
+   "cat": "gov",
+   "region": "sindh",
+   "first_seen": "2026-12-21 19:59"
+  },
+  {
+   "title": "Public Health Engineering Circle Mirpurkhas Jobs Notice 2026",
+   "link": "https://www.jobz.pk/public-health-engineering-circle-mirpurkhas-jobs-notice-2026_jobs-795451.html",
+   "source": "Sindh government ads",
+   "cat": "gov",
+   "region": "sindh",
+   "first_seen": "2026-12-21 19:59"
+  },
+  {
+   "title": "Education Works Division Shikarpur Jobs 2026",
+   "link": "https://www.jobz.pk/education-works-division-shikarpur-jobs-2026_jobs-795449.html",
+   "source": "Sindh government ads",
+   "cat": "gov",
+   "region": "sindh",
+   "first_seen": "2026-12-21 19:59"
+  },
+  {
+   "title": "District Food Controller Sanghar Job 2026",
+   "link": "https://www.jobz.pk/district-food-controller-sanghar-job-2026_jobs-795448.html",
+   "source": "Sindh government ads",
+   "cat": "gov",
+   "region": "sindh",
+   "first_seen": "2026-12-21 19:59"
+  },
+  {
+   "title": "Public Health Engineering Division Mirpurkhas Jobs 2026",
+   "link": "https://www.jobz.pk/public-health-engineering-division-mirpurkhas-jobs-2026_jobs-795447.html",
+   "source": "Sindh government ads",
+   "cat": "gov",
+   "region": "sindh",
+   "first_seen": "2026-12-21 19:59"
+  },
+  {
+   "title": "Planning & Development Department Karachi Jobs 2026",
+   "link": "https://www.jobz.pk/planning-development-department-karachi-jobs-2026_jobs-795446.html",
+   "source": "Sindh government ads",
+   "cat": "gov",
+   "region": "sindh",
+   "first_seen": "2026-12-21 19:59"
+  },
+  {
+   "title": "Tubewells Division Rattodera Jobs 2026",
+   "link": "https://www.jobz.pk/tubewells-division-rattodera-jobs-2026_jobs-795445.html",
+   "source": "Sindh government ads",
+   "cat": "gov",
+   "region": "sindh",
+   "first_seen": "2026-12-21 19:59"
+  },
+  {
+   "title": "Highways Division Shikarpur Jobs 2026",
+   "link": "https://www.jobz.pk/highways-division-shikarpur-jobs-2026_jobs-795444.html",
+   "source": "Sindh government ads",
+   "cat": "gov",
+   "region": "sindh",
+   "first_seen": "2026-12-21 19:59"
+  },
+  {
+   "title": "Livestock & Animal Husbandry Sanghar Jobs Notice 2026",
+   "link": "https://www.jobz.pk/livestock-animal-husbandry-sanghar-jobs-notice-2026_jobs-795442.html",
+   "source": "Sindh government ads",
+   "cat": "gov",
+   "region": "sindh",
+   "first_seen": "2026-12-21 19:59"
+  },
+  {
+   "title": "College Education Works Division Larkana Jobs 2026",
+   "link": "https://www.jobz.pk/college-education-works-division-larkana-jobs-2026_jobs-795441.html",
+   "source": "Sindh government ads",
+   "cat": "gov",
+   "region": "sindh",
+   "first_seen": "2026-12-21 19:59"
+  },
+  {
+   "title": "Public Health Engineering Circle Mirpur Khas Job Notice 2026",
+   "link": "https://www.jobz.pk/public-health-engineering-circle-mirpur-khas-job-notice-2026_jobs-795435.html",
+   "source": "Sindh government ads",
+   "cat": "gov",
+   "region": "sindh",
+   "first_seen": "2026-12-21 19:59"
+  },
+  {
+   "title": "Public Sector Organization Karachi Job Announcement 2026",
+   "link": "https://www.jobz.pk/public-sector-organization-karachi-job-announcement-2026_jobs-795432.html",
+   "source": "Sindh government ads",
+   "cat": "gov",
+   "region": "sindh",
+   "first_seen": "2026-12-21 19:59"
+  },
   {
    "title": "Director, National Counter Terrorism Authority-NACTA",
    "link": "https://www.njp.gov.pk/jobs/10759",
