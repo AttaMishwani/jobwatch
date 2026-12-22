@@ -21,9 +21,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Install notification library
+        run: pip install -q google-auth requests
       - name: Check sources and send alerts
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          FCM_SERVICE_ACCOUNT: ${{ secrets.FCM_SERVICE_ACCOUNT }}
           TZ: Asia/Karachi
         run: python watch.py
       - name: Save what has been seen

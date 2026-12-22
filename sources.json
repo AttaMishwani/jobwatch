@@ -4,7 +4,8 @@
    "name": "National Jobs Portal (official)",
    "url": "https://www.njp.gov.pk/jobs/live",
    "portal": true,
-   "live": true
+   "live": true,
+   "region": "federal"
   },
   {
    "name": "NADRA ads",

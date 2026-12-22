@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.attamishwani.sarkarinaukri",
+    "sha256_cert_fingerprints": [
+      "88:F6:8F:74:BB:0A:4D:77:A6:96:4B:AD:94:FE:0E:DE:DD:6D:EF:8E:2A:C9:D0:25:FC:FA:2B:2E:BB:C4:23:B3"
+    ]
+  }
+}]

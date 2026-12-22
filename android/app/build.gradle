@@ -1,0 +1,46 @@
+plugins { id "com.android.application" }
+// Firebase is switched on once google-services.json (from the Firebase console) is placed in this folder.
+def hasFirebase = file("google-services.json").exists()
+if (hasFirebase) { apply plugin: "com.google.gms.google-services" }
+
+// Signing details live outside the repo, in keystore.properties next to this project.
+def ksFile = rootProject.file("../../android-signing/keystore.properties")
+def ks = new Properties()
+if (ksFile.exists()) { ksFile.withInputStream { ks.load(it) } }
+
+android {
+    namespace "io.github.attamishwani.sarkarinaukri"
+    compileSdk = 36
+    defaultConfig {
+        applicationId "io.github.attamishwani.sarkarinaukri"
+        minSdk 26
+        targetSdk = 36
+        versionCode 1
+        versionName "1.0"
+        manifestPlaceholders = [hostName: "attamishwani.github.io", startUrl: "https://attamishwani.github.io/jobwatch/?source=app"]
+        buildConfigField "boolean", "HAS_FIREBASE", hasFirebase.toString()
+    }
+    buildFeatures { buildConfig true }
+    signingConfigs {
+        release {
+            if (ks["storeFile"]) {
+                storeFile rootProject.file("../../android-signing/" + ks["storeFile"])
+                storePassword ks["storePassword"]; keyAlias ks["keyAlias"]; keyPassword ks["keyPassword"]
+            }
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled true
+            proguardFiles getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro"
+            if (ks["storeFile"]) signingConfig signingConfigs.release
+        }
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+
+dependencies {
+    implementation "com.google.androidbrowserhelper:androidbrowserhelper:2.8.0"
+    implementation platform("com.google.firebase:firebase-bom:35.3.0")
+    implementation "com.google.firebase:firebase-messaging"
+}

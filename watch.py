@@ -29,6 +29,19 @@ LAW = re.compile(r"\bfia\b|federal investigation|police|constable|rangers|custom
                  r"frontier corps|\bmod\b|ministry of interior", re.I)
 NOT_LAW = re.compile(r"school|college|foundation", re.I)          # e.g. "ASF Public School" is a teaching job
 SINDH = re.compile(r"karachi|sindh|hyderabad|sukkur|larkana|mirpur ?khas|nawabshah|thatta|sanghar|khairpur|jacobabad|dadu|badin|tharparkar|malir", re.I)
+PROVINCES = [
+    ("sindh", SINDH),
+    ("punjab", re.compile(r"punjab|lahore|rawalpindi|multan|faisalabad|sargodha|gujranwala|sialkot|bahawalpur|sahiwal|jhelum|attock|okara|"
+                          r"kasur|sheikhupura|chakwal|khanewal|vehari|muzaffargarh|rahim yar khan|dera ghazi|\bd\.?g\.? khan|mianwali|bhakkar|layyah|kamra|pakpattan|hafizabad|narowal|mandi bahauddin|khushab|toba tek", re.I)),
+    ("kpk", re.compile(r"\bkpk?\b|khyber|pakhtunkhwa|peshawar|swabi|abbottabad|mardan|swat|nowshera|kohat|bannu|dera ismail|\bd\.?i\.? khan|haripur|"
+                       r"mansehra|charsadda|chitral|malakand|dir\b|buner|karak|lakki|hangu|tank\b|waziristan|bajaur|khyber", re.I)),
+    ("balochistan", re.compile(r"balochistan|baluchistan|quetta|gwadar|gawadar|turbat|khuzdar|sibi|zhob|chaman|taftan|gadani|hub\b|lasbela|loralai|panjgur|kech|mastung|nushki|kalat", re.I)),
+    ("ajkgb", re.compile(r"\bajk\b|azad|kashmir|muzaffarabad|mirpur(?! ?khas)|kotli|rawalakot|gilgit|baltistan|skardu|hunza|ghizer|diamer", re.I)),
+    ("federal", re.compile(r"islamabad|federal|\bict\b|ministry of|government of pakistan", re.I)),
+]
+EDU = re.compile(r"school|college|universit|teacher|lecturer|professor|educat|faculty|cadet college|\bacademy|instructor|\bnust\b|\bnuml\b|\biba\b|campus", re.I)
+HEALTH = re.compile(r"hospital|health|medical|nurs|doctor|\bmo\b|pharmac|\bdhq|\bthq|\brhc|\bbhu|surgeon|clinic|\bnicvd|siut|institute of child|polyclinic|paramedic|\blhv|\blhw|dispensar", re.I)
+BANK = re.compile(r"\bbank|\bnbp\b|\bztbl\b|state life|insurance|\bsecp\b|\bfbr\b|revenue|excise|taxation|finance|account|audit", re.I)
 OTHER = re.compile(r"punjab|lahore|rawalpindi|multan|faisalabad|sargodha|gujranwala|sialkot|bahawalpur|\bkpk?\b|khyber|"
                    r"peshawar|swabi|abbottabad|mardan|swat|quetta|balochistan|\bajk\b|azad|kashmir|gilgit|baltistan", re.I)
 SKIP = re.compile(r"result|admission|scholarship|free course|tender|merit list|roll no|answer key|syllabus|closed\b|internship|postgraduate|saudi", re.I)
@@ -148,15 +161,22 @@ def clean(title, src):
 
 
 def make_job(title, link, src, now):
-    cat = src.get("cat") or ("tech" if TECH.search(title) else "law" if LAW.search(title) and not NOT_LAW.search(title) else "gov")
+    return {"title": title, "link": link, "source": src["name"], "first_seen": now, **classify(title, src)}
+
+
+def classify(title, src):
+    """cat: law, tech, forces, edu, health, money or gov. region: a province, federal, or all (nationwide / not stated)."""
+    cat = src.get("cat") or ("tech" if TECH.search(title) else "law" if LAW.search(title) else "gov")
     if cat in ("law", "forces") and NOT_LAW.search(title): cat = "gov"      # teaching posts at force-run schools
-    region = "sindh" if SINDH.search(title) else "other" if OTHER.search(title) else "all" if re.search(r"islamabad", title, re.I) else src.get("region", "all")
-    return {"title": title, "link": link, "source": src["name"], "cat": cat, "region": region, "first_seen": now}
+    if cat == "gov":
+        cat = "edu" if EDU.search(title) else "health" if HEALTH.search(title) else "money" if BANK.search(title) else "gov"
+    region = next((name for name, rx in PROVINCES if rx.search(title)), src.get("region", "all"))
+    return {"cat": cat, "region": region}
 
 
 def wants_alert(j):
     """Phone alerts: law enforcement, NADRA and cyber posts outside other provinces, plus any Karachi/Sindh post."""
-    return j["region"] == "sindh" or (j["cat"] in ("law", "tech") and j["region"] != "other")
+    return j["region"] == "sindh" or (j["cat"] in ("law", "tech") and j["region"] in ("all", "federal"))
 
 
 def notify(title, body, click=None, high=False):
@@ -169,11 +189,36 @@ def notify(title, body, click=None, high=False):
     except Exception as e: print("  alert could not be sent:", str(e)[:80])
 
 
+def push_public(new):
+    """One Firebase notification per run for everyone who installed the app (topic "new_jobs")."""
+    key = os.environ.get("FCM_SERVICE_ACCOUNT", "").strip()
+    if not new: return
+    top = sorted(new, key=lambda j: (j["cat"] == "gov", j["region"] == "all"))[0]
+    title = f"{len(new)} new government job{'s' if len(new) > 1 else ''}"
+    body = top["title"][:110] + (f" and {len(new) - 1} more" if len(new) > 1 else "")
+    print("PUBLIC PUSH:", title, "|", body)
+    if DRY or not key: return
+    try:
+        from google.oauth2 import service_account
+        from google.auth.transport.requests import Request
+        info = json.loads(key)
+        cred = service_account.Credentials.from_service_account_info(info, scopes=["https://www.googleapis.com/auth/firebase.messaging"])
+        cred.refresh(Request())
+        msg = {"message": {"topic": "new_jobs", "notification": {"title": title, "body": body},
+                           "android": {"priority": "high", "notification": {"channel_id": "new_jobs", "click_action": "OPEN_JOBS"}},
+                           "data": {"count": str(len(new))}}}
+        req = urllib.request.Request(f"https://fcm.googleapis.com/v1/projects/{info['project_id']}/messages:send",
+                                     data=json.dumps(msg).encode(), method="POST",
+                                     headers={"Authorization": "Bearer " + cred.token, "Content-Type": "application/json"})
+        urllib.request.urlopen(req, timeout=30).read()
+    except Exception as e: print("  public push failed:", str(e)[:120])
+
+
 def main():
     state = json.loads(STATE_FILE.read_text(encoding="utf-8")) if STATE_FILE.exists() else {}
     if state.get("v") != 3: state = {"v": 3, "jobs": {}, "seen": {}, "titles": {}, "fails": {}, "init": [], "snap": {}}
     now = time.strftime("%Y-%m-%d %H:%M")
-    jobs, status, fresh, report = state["jobs"], {}, [], []
+    jobs, status, fresh, report, public = state["jobs"], {}, [], [], []
     active = [s for s in SOURCES if bool(s.get("local_only")) == PC]
 
     def attempt(s):
@@ -216,7 +261,9 @@ def main():
                 state["seen"].setdefault(k, now); continue
             state["seen"][k] = now; state["titles"][tk] = now
             jobs[k] = make_job(title, link, src, now); new += 1
-            if not first and wants_alert(jobs[k]): fresh.append(jobs[k])
+            if not first:
+                public.append(jobs[k])
+                if wants_alert(jobs[k]): fresh.append(jobs[k])
         if src.get("live"):                          # drop posts the official site no longer lists
             for k in [k for k, j in jobs.items() if j["source"] == name and k not in listed]: del jobs[k]
         status[name] = {"state": "ok", "note": f"{len(posts)} posts listed"}
@@ -228,10 +275,15 @@ def main():
         notify(place + j["title"][:80], f"{j['title']}\n{j['source']}", j["link"], high=j["cat"] != "gov")
     if len(fresh) > 12: notify("More new jobs", f"{len(fresh) - 12} more new posts. Open the Job Watch app to see them.")
 
+    push_public(public)
+
     cutoff = time.strftime("%Y-%m-%d %H:%M", time.localtime(time.time() - KEEP_DAYS * 86400))
     live = {s["name"] for s in active if s.get("live") or s.get("start")}
     names = {s["name"] for s in active}
     state["jobs"] = {k: j for k, j in jobs.items() if j["source"] in names and (j["source"] in live or j["first_seen"] > cutoff)}
+    by_name = {s["name"]: s for s in active}
+    for j in state["jobs"].values():                  # keep older entries in step with the current sorting rules
+        j.update(classify(j["title"], by_name[j["source"]]))
     if not DRY:
         OUT_FILE.parent.mkdir(exist_ok=True)
         out = sorted(state["jobs"].values(), key=lambda j: j["first_seen"], reverse=True)

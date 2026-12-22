@@ -3,78 +3,112 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#0f1419">
-<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0a6640">
+<meta name="description" content="Pakistan government jobs from the National Jobs Portal, public service commissions, police, armed forces and departments, in one list.">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon.png">
-<title>Job Watch</title>
+<title>Sarkari Naukri: Pakistan Govt Jobs</title>
 <style>
-  :root { --bg:#0f1419; --card:#18202a; --line:#2a3643; --text:#e8edf2; --mute:#95a4b3; --acc:#4cc38a; --warn:#f0b429; --bad:#ef6b6b; }
-  * { box-sizing:border-box; }
-  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
-  header { position:sticky; top:0; z-index:5; background:var(--bg); padding:calc(12px + env(safe-area-inset-top)) 16px 10px; border-bottom:1px solid var(--line); }
-  .in, main { max-width:720px; margin:0 auto; }
-  .top { display:flex; justify-content:space-between; align-items:center; gap:10px; }
-  h1 { margin:0; font-size:20px; }
-  .sub { color:var(--mute); font-size:13px; }
-  button { font:inherit; color:var(--text); cursor:pointer; }
-  :focus-visible { outline:2px solid var(--acc); outline-offset:2px; }
-  #refresh { border:1px solid var(--line); background:var(--card); border-radius:8px; min-height:40px; padding:0 14px; font-size:14px; }
-  #q { width:100%; margin-top:10px; padding:10px 12px; min-height:44px; border-radius:10px; border:1px solid var(--line); background:var(--card); color:var(--text); font:inherit; }
-  .chips { display:flex; gap:8px; margin:10px -16px 0; padding:0 16px 2px; overflow-x:auto; scrollbar-width:none; }
+  :root { --bg:#f3f5f4; --card:#fff; --line:#dfe5e2; --text:#15201b; --mute:#5c6b64; --brand:#0a6640; --brand2:#e3f2ea; --new:#c2410c; --newbg:#ffedd5; --tag:#eef1f0; --shadow:0 1px 2px rgba(0,0,0,.05); }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0e1412; --card:#17201c; --line:#26332d; --text:#e7efeb; --mute:#97a8a0; --brand:#34c27f; --brand2:#163326; --new:#fdba74; --newbg:#43260f; --tag:#222d28; --shadow:none; } }
+  * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  html { color-scheme:light dark; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  button, select, input { font:inherit; color:inherit; }
+  :focus-visible { outline:2px solid var(--brand); outline-offset:2px; }
+  .wrap { max-width:720px; margin:0 auto; }
+  header { position:sticky; top:0; z-index:5; background:var(--brand); color:#fff; padding:calc(10px + env(safe-area-inset-top)) 16px 12px; }
+  @media (prefers-color-scheme: dark) { header { background:#0b2a1d; } }
+  .top { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+  h1 { margin:0; font-size:20px; letter-spacing:.2px; }
+  .sub { font-size:13px; opacity:.85; }
+  #refresh { background:rgba(255,255,255,.16); border:0; border-radius:10px; min-height:40px; padding:0 14px; color:#fff; }
+  .search { display:flex; gap:8px; margin-top:10px; }
+  #q { flex:1; min-width:0; min-height:44px; border:0; border-radius:10px; padding:0 12px; background:#fff; color:#15201b; }
+  #prov { min-height:44px; border:0; border-radius:10px; padding:0 8px; background:#fff; color:#15201b; max-width:42%; }
+  .chips { display:flex; gap:8px; overflow-x:auto; scrollbar-width:none; padding:10px 16px 4px; }
   .chips::-webkit-scrollbar { display:none; }
-  .chip { flex:none; border:1px solid var(--line); background:var(--card); border-radius:999px; min-height:38px; padding:0 14px; font-size:14px; }
-  .chip.on { background:var(--acc); color:#06130c; border-color:var(--acc); font-weight:600; }
-  main { padding:12px 16px calc(40px + env(safe-area-inset-bottom)); }
-  .job { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px; margin-bottom:10px; }
-  .job a { color:var(--text); text-decoration:none; font-weight:600; display:block; overflow-wrap:anywhere; }
-  .job.done a { color:var(--mute); }
-  .meta { color:var(--mute); font-size:13px; margin-top:8px; display:flex; gap:6px 8px; flex-wrap:wrap; align-items:center; }
-  .tag { font-size:12px; padding:2px 8px; border-radius:999px; background:#26333f; color:var(--text); }
-  .tag.new { background:var(--acc); color:#06130c; font-weight:600; }
-  .tag.sindh { background:var(--warn); color:#241a00; font-weight:600; }
-  .row { display:flex; gap:8px; margin-top:12px; }
-  .row button { flex:1; border:1px solid var(--line); background:transparent; border-radius:8px; min-height:42px; font-size:14px; }
-  .empty { color:var(--mute); text-align:center; padding:40px 10px; }
-  #more { width:100%; min-height:46px; border:1px solid var(--line); background:var(--card); border-radius:10px; }
-  details { margin-top:24px; border-top:1px solid var(--line); padding-top:12px; }
-  summary { color:var(--mute); cursor:pointer; min-height:32px; }
-  .src { display:flex; justify-content:space-between; gap:12px; padding:8px 0; border-bottom:1px solid var(--line); font-size:14px; }
-  .dot { display:inline-block; width:9px; height:9px; border-radius:50%; margin-right:8px; background:var(--acc); }
-  .dot.fail { background:var(--bad); }
-  .note { color:var(--mute); font-size:13px; text-align:right; }
+  .chip { flex:none; border:1px solid var(--line); background:var(--card); border-radius:999px; min-height:36px; padding:0 13px; font-size:14px; }
+  .chip.on { background:var(--brand); border-color:var(--brand); color:#fff; font-weight:600; }
+  @media (prefers-color-scheme: dark) { .chip.on { color:#06150e; } }
+  main { padding:6px 16px calc(84px + env(safe-area-inset-bottom)); }
+  .count { color:var(--mute); font-size:13px; margin:6px 2px 10px; }
+  .job { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px; margin-bottom:10px; box-shadow:var(--shadow); }
+  .job a.t { color:var(--text); text-decoration:none; font-weight:650; display:block; overflow-wrap:anywhere; }
+  .tags { display:flex; flex-wrap:wrap; gap:6px; margin-top:8px; }
+  .tag { font-size:12px; padding:2px 9px; border-radius:999px; background:var(--tag); color:var(--text); }
+  .tag.p { background:var(--brand2); color:var(--brand); font-weight:600; }
+  .tag.n { background:var(--newbg); color:var(--new); font-weight:700; }
+  .meta { color:var(--mute); font-size:13px; margin-top:8px; overflow-wrap:anywhere; }
+  .acts { display:flex; gap:8px; margin-top:12px; }
+  .acts button, .acts a { flex:1; display:flex; align-items:center; justify-content:center; gap:6px; min-height:42px; border:1px solid var(--line); background:transparent; border-radius:10px; font-size:14px; color:var(--text); text-decoration:none; }
+  .acts .go { background:var(--brand); border-color:var(--brand); color:#fff; font-weight:600; }
+  @media (prefers-color-scheme: dark) { .acts .go { color:#06150e; } }
+  .acts button.on { color:var(--brand); border-color:var(--brand); font-weight:600; }
+  .empty { color:var(--mute); text-align:center; padding:48px 12px; }
+  #more { width:100%; min-height:48px; border:1px solid var(--line); background:var(--card); border-radius:12px; margin-top:4px; }
+  nav { position:fixed; left:0; right:0; bottom:0; z-index:6; background:var(--card); border-top:1px solid var(--line); padding-bottom:env(safe-area-inset-bottom); }
+  nav .wrap { display:flex; }
+  nav button { flex:1; border:0; background:none; min-height:58px; font-size:13px; color:var(--mute); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; }
+  nav button.on { color:var(--brand); font-weight:650; }
+  nav svg { width:22px; height:22px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px; margin-bottom:12px; }
+  .card h2 { font-size:17px; margin:0 0 8px; }
+  .card p { margin:0 0 10px; }
+  .card a { color:var(--brand); }
+  .note { border-left:4px solid var(--new); }
+  .src { display:flex; justify-content:space-between; gap:10px; padding:8px 0; border-bottom:1px solid var(--line); font-size:14px; }
+  .src:last-child { border-bottom:0; }
+  .dot { display:inline-block; width:8px; height:8px; border-radius:50%; background:#22a06b; margin-right:8px; }
+  .dot.fail { background:#e5484d; }
+  .seg { display:flex; gap:8px; margin:6px 0 12px; }
+  .seg button { flex:1; min-height:40px; border:1px solid var(--line); background:var(--card); border-radius:10px; }
+  .seg button.on { border-color:var(--brand); color:var(--brand); font-weight:650; }
+  .disc { font-size:12.5px; color:var(--mute); text-align:center; margin:14px 4px 0; }
+  .toast { position:fixed; left:50%; bottom:calc(76px + env(safe-area-inset-bottom)); transform:translateX(-50%); background:#15201b; color:#fff; padding:10px 16px; border-radius:10px; font-size:14px; opacity:0; transition:opacity .2s; pointer-events:none; }
+  .toast.show { opacity:1; }
 </style>
 </head>
 <body>
-<header><div class="in">
-  <div class="top"><div><h1>Job Watch</h1><div class="sub" id="sub">Loading jobs</div></div><button id="refresh">Refresh</button></div>
-  <input id="q" type="search" placeholder="Search job, department or city" aria-label="Search jobs">
-  <div class="chips" id="chips"></div>
+<header><div class="wrap">
+  <div class="top"><div><h1>Sarkari Naukri</h1><div class="sub" id="sub">Pakistan government jobs</div></div><button id="refresh" aria-label="Refresh jobs">Refresh</button></div>
+  <div class="search" id="searchrow">
+    <input id="q" type="search" placeholder="Search job, department, city" aria-label="Search jobs" enterkeyhint="search">
+    <select id="prov" aria-label="Province"></select>
+  </div>
 </div></header>
-<main>
-  <div id="list"></div>
-  <button id="more" hidden>Show more</button>
-  <details><summary id="srcsum">Sources</summary><div id="sources"></div></details>
-</main>
+<div class="wrap"><div class="chips" id="chips" role="toolbar" aria-label="Job field"></div></div>
+<main class="wrap" id="main"></main>
+<nav><div class="wrap">
+  <button data-tab="jobs" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/></svg>Jobs</button>
+  <button data-tab="saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12v18l-6-4-6 4z"/></svg>Saved</button>
+  <button data-tab="about"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>About</button>
+</div></nav>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script>
 const $ = id => document.getElementById(id);
 const store = {
   get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch (e) { return d; } },
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
 };
-const CATS = { law: "Police and law", tech: "NADRA and cyber", forces: "Armed forces", gov: "Government" };
-const FILTERS = [["all", "All"], ["law", "Police and law"], ["tech", "NADRA and cyber"], ["sindh", "Karachi / Sindh"],
-                 ["new", "New"], ["forces", "Armed forces"], ["gov", "Other govt"], ["applied", "Applied"], ["hidden", "Hidden"]];
-const PAGE = 40;
+const CATS = [["all", "All jobs"], ["law", "Police & Law"], ["tech", "NADRA & IT"], ["forces", "Armed Forces"], ["edu", "Education"], ["health", "Health"], ["money", "Banks & Finance"], ["gov", "Other Govt"]];
+const PROVS = [["any", "All Pakistan"], ["federal", "Federal / Islamabad"], ["sindh", "Sindh"], ["punjab", "Punjab"], ["kpk", "Khyber Pakhtunkhwa"], ["balochistan", "Balochistan"], ["ajkgb", "AJK & Gilgit-Baltistan"], ["all", "Nationwide / not stated"]];
+const PLACE = Object.fromEntries(PROVS);
+PLACE.all = "Pakistan";
+const CATNAME = Object.fromEntries(CATS);
+const PAGE = 30;
 const nowPk = () => new Date(Date.now() + 5 * 3600e3).toISOString().slice(0, 16).replace("T", " ");
 const lastVisit = store.get("lastVisit", "");
 const marks = store.get("marks", {});
-let data = { jobs: [], sources: {}, updated: "" }, filter = store.get("filter", "all"), shown = PAGE;
+let data = { jobs: [], sources: {}, updated: "" }, tab = "jobs", cat = store.get("cat", "all"), prov = store.get("prov", "any"), savedView = "saved", shown = PAGE;
 
-const esc = s => String(s).replace(/[&<>"']/g, c => "&#" + c.charCodeAt(0) + ";");
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => "&#" + c.charCodeAt(0) + ";");
 const safe = u => /^https?:\/\//i.test(u) ? u : "#";
 const isNew = j => lastVisit && j.first_seen > lastVisit;
+const nice = d => { const t = new Date(d.replace(" ", "T") + ":00+05:00"); const days = Math.floor((Date.now() - t) / 864e5); return days <= 0 ? "today" : days === 1 ? "yesterday" : days < 30 ? days + " days ago" : d.slice(0, 10); };
+
+function toast(msg) { const t = $("toast"); t.textContent = msg; t.classList.add("show"); clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove("show"), 1800); }
 
 async function load() {
   const jobs = [], sources = {}; let updated = "";
@@ -84,55 +118,115 @@ async function load() {
       if (!r.ok) continue;
       const d = await r.json();
       jobs.push(...d.jobs); Object.assign(sources, d.sources);
-      if (f === "jobs.json") updated = d.updated;
+      if (d.updated > updated) updated = d.updated;
     } catch (e) {}
   }
   if (!jobs.length && data.jobs.length) return;
-  const rank = j => (j.region === "sindh" ? 2 : 0) + (j.cat === "law" || j.cat === "tech" ? 3 : 0) - (j.region === "other" ? 4 : 0);
-  jobs.sort((a, b) => b.first_seen.slice(0, 10).localeCompare(a.first_seen.slice(0, 10)) || rank(b) - rank(a));
+  jobs.sort((a, b) => b.first_seen.slice(0, 10).localeCompare(a.first_seen.slice(0, 10)) || (a.cat === "gov") - (b.cat === "gov"));
   data = { jobs, sources, updated };
   render();
 }
 
-function match(j, f) {
+function visible(j) {
+  if (marks[j.link] === "hidden") return false;
+  if (cat !== "all" && j.cat !== cat) return false;
+  if (prov !== "any" && j.region !== prov) return false;
+  return true;
+}
+function searchHit(j) {
+  const words = $("q").value.toLowerCase().split(/\s+/).filter(Boolean);
+  const hay = (j.title + " " + j.source + " " + (PLACE[j.region] || "")).toLowerCase();
+  return words.every(w => hay.includes(w));
+}
+
+function card(j) {
   const m = marks[j.link];
-  if (f === "hidden") return m === "hidden";
-  if (m === "hidden") return false;
-  if (f === "applied") return m === "applied";
-  if (f === "sindh") return j.region === "sindh";
-  if (f === "new") return isNew(j);
-  return f === "all" || j.cat === f;
+  return `<article class="job">
+    <a class="t" href="${esc(safe(j.link))}" target="_blank" rel="noopener">${esc(j.title)}</a>
+    <div class="tags">${isNew(j) ? '<span class="tag n">NEW</span>' : ""}<span class="tag p">${esc(PLACE[j.region] || "Pakistan")}</span><span class="tag">${esc(CATNAME[j.cat] || "Government")}</span></div>
+    <div class="meta">From ${esc(j.source)} · found ${esc(nice(j.first_seen))}</div>
+    <div class="acts">
+      <a class="go" href="${esc(safe(j.link))}" target="_blank" rel="noopener">View advert</a>
+      <button data-act="save" data-l="${esc(j.link)}" class="${m === "saved" || m === "applied" ? "on" : ""}" aria-pressed="${m === "saved" || m === "applied"}">${m === "applied" ? "Applied" : m === "saved" ? "Saved" : "Save"}</button>
+      <button data-act="share" data-l="${esc(j.link)}">Share</button>
+    </div></article>`;
+}
+
+function renderJobs() {
+  $("chips").hidden = false; $("searchrow").hidden = false;
+  const base = data.jobs.filter(j => marks[j.link] !== "hidden" && (prov === "any" || j.region === prov));
+  $("chips").innerHTML = CATS.map(([k, l]) => `<button class="chip ${cat === k ? "on" : ""}" aria-pressed="${cat === k}" data-cat="${k}">${l} ${base.filter(j => k === "all" || j.cat === k).length}</button>`).join("");
+  const list = data.jobs.filter(j => visible(j) && searchHit(j));
+  const fresh = list.filter(isNew).length;
+  $("main").innerHTML = (data.jobs.length ? `<div class="count">${list.length} jobs${fresh ? `, ${fresh} new since your last visit` : ""}</div>` : "")
+    + (list.slice(0, shown).map(card).join("") || `<div class="empty">${data.jobs.length ? "No jobs match. Try another field or province." : "Jobs could not be loaded. Check your internet and tap Refresh."}</div>`)
+    + (list.length > shown ? '<button id="more">Show more jobs</button>' : "")
+    + '<p class="disc">Independent app, not run by the Government of Pakistan. Always confirm details on the official advert.</p>';
+}
+
+function renderSaved() {
+  $("chips").hidden = true; $("searchrow").hidden = true;
+  const want = savedView === "hidden" ? ["hidden"] : savedView === "applied" ? ["applied"] : ["saved", "applied"];
+  const list = data.jobs.filter(j => want.includes(marks[j.link]));
+  $("main").innerHTML = `<div class="seg">${[["saved", "Saved"], ["applied", "Applied"], ["hidden", "Hidden"]].map(([k, l]) => `<button data-seg="${k}" class="${savedView === k ? "on" : ""}">${l}</button>`).join("")}</div>`
+    + (list.map(j => card(j).replace("</article>", `<div class="acts">${savedView === "hidden" ? `<button data-act="unhide" data-l="${esc(j.link)}">Show again</button>` : `<button data-act="applied" data-l="${esc(j.link)}">${marks[j.link] === "applied" ? "Not applied yet" : "I applied"}</button><button data-act="hide" data-l="${esc(j.link)}">Hide</button>`}</div></article>`)).join("")
+    || `<div class="empty">${savedView === "hidden" ? "No hidden jobs." : savedView === "applied" ? "Jobs you mark as applied appear here." : "Tap Save on any job to keep it here."}</div>`);
+}
+
+function renderAbout() {
+  $("chips").hidden = true; $("searchrow").hidden = true;
+  const names = Object.keys(data.sources), bad = names.filter(n => data.sources[n].state === "fail").length;
+  $("main").innerHTML = `
+    <div class="card note"><h2>Not a government app</h2>
+      <p>Sarkari Naukri is an independent app. It is not affiliated with, endorsed by or run by the Government of Pakistan or any government department.</p>
+      <p>Jobs are collected from public websites listed below, such as the National Jobs Portal (njp.gov.pk) and the Sindh Public Service Commission (spsc.gov.pk). Always read the official advertisement before applying.</p>
+      <p><b>We never ask for money.</b> Real government jobs do not need a fee paid to anyone who contacts you. Only pay fees shown in the official advert, through the official channel.</p></div>
+    <div class="card"><h2>How it works</h2>
+      <p>The list is checked every 3 hours. Tap a job to open the original advert. Save jobs to keep them, share them on WhatsApp, and mark the ones you applied for.</p>
+      <p>New-job notifications can be turned on or off in your phone's settings for this app.</p></div>
+    <div class="card"><h2>Sources (${names.length - bad} of ${names.length} working)</h2>
+      ${names.map(n => `<div class="src"><span><span class="dot ${data.sources[n].state === "fail" ? "fail" : ""}"></span>${esc(n)}</span></div>`).join("") || "<p>Loading.</p>"}</div>
+    <div class="card"><h2>Privacy</h2><p>No account, no tracking, no ads. Saved jobs stay on your phone. <a href="privacy.html">Read the privacy policy</a>.</p></div>`;
 }
 
 function render() {
-  $("chips").innerHTML = FILTERS.map(([k, l]) =>
-    `<button class="chip ${filter === k ? "on" : ""}" aria-pressed="${filter === k}" data-f="${k}">${l} ${data.jobs.filter(j => match(j, k)).length}</button>`).join("");
-  const words = $("q").value.toLowerCase().split(/\s+/).filter(Boolean);
-  const jobs = data.jobs.filter(j => match(j, filter) && words.every(w => (j.title + " " + j.source).toLowerCase().includes(w)));
-  $("list").innerHTML = jobs.slice(0, shown).map(j => {
-    const m = marks[j.link];
-    return `<article class="job ${m === "applied" ? "done" : ""}"><a href="${esc(safe(j.link))}" target="_blank" rel="noopener">${esc(j.title)}</a>
-      <div class="meta">${isNew(j) ? '<span class="tag new">New</span>' : ""}${j.region === "sindh" ? '<span class="tag sindh">Karachi / Sindh</span>' : ""}<span class="tag">${CATS[j.cat] || "Government"}</span><span>${esc(j.source)}</span><span>Found ${esc(j.first_seen.slice(0, 10))}</span></div>
-      <div class="row"><button data-m="applied" data-l="${esc(j.link)}">${m === "applied" ? "Undo applied" : "Mark applied"}</button><button data-m="hidden" data-l="${esc(j.link)}">${m === "hidden" ? "Unhide" : "Hide"}</button></div></article>`;
-  }).join("") || `<div class="empty">${data.jobs.length ? "No jobs match this view." : "The job list could not be loaded. Check your connection and tap Refresh."}</div>`;
-  $("more").hidden = jobs.length <= shown;
-  const names = Object.keys(data.sources), bad = names.filter(n => data.sources[n].state === "fail").length;
-  $("srcsum").textContent = `Sources: ${names.length - bad} of ${names.length} working`;
-  $("sources").innerHTML = names.map(n => `<div class="src"><span><span class="dot ${data.sources[n].state === "fail" ? "fail" : ""}"></span>${esc(n)}</span><span class="note">${esc(data.sources[n].note)}</span></div>`).join("");
-  $("sub").textContent = data.updated ? `${data.jobs.length} jobs. Checked ${data.updated}` : "No job list yet";
+  $("sub").textContent = data.updated ? `${data.jobs.length} jobs · updated ${nice(data.updated)}` : "Pakistan government jobs";
+  document.querySelectorAll("nav button").forEach(b => b.classList.toggle("on", b.dataset.tab === tab));
+  ({ jobs: renderJobs, saved: renderSaved, about: renderAbout })[tab]();
 }
 
-$("chips").onclick = e => { const b = e.target.closest("[data-f]"); if (b) { filter = b.dataset.f; store.set("filter", filter); shown = PAGE; render(); } };
-$("list").onclick = e => {
-  const b = e.target.closest("button[data-m]"); if (!b) return;
-  if (marks[b.dataset.l] === b.dataset.m) delete marks[b.dataset.l]; else marks[b.dataset.l] = b.dataset.m;
-  store.set("marks", marks); render();
-};
+function setMark(link, val) {
+  if (marks[link] === val || val === null) delete marks[link]; else marks[link] = val;
+  store.set("marks", marks);
+}
+
+$("prov").innerHTML = PROVS.map(([k, l]) => `<option value="${k}">${l}</option>`).join("");
+$("prov").value = prov;
+$("prov").onchange = () => { prov = $("prov").value; store.set("prov", prov); shown = PAGE; render(); };
+$("chips").onclick = e => { const b = e.target.closest("[data-cat]"); if (b) { cat = b.dataset.cat; store.set("cat", cat); shown = PAGE; render(); } };
 $("q").oninput = () => { shown = PAGE; render(); };
-$("more").onclick = () => { shown += PAGE; render(); };
-$("refresh").onclick = async () => { $("sub").textContent = "Refreshing"; await load(); render(); };
+$("refresh").onclick = async () => { $("sub").textContent = "Refreshing"; await load(); toast("Job list updated"); };
+document.querySelector("nav").onclick = e => { const b = e.target.closest("[data-tab]"); if (b) { tab = b.dataset.tab; shown = PAGE; render(); window.scrollTo(0, 0); } };
+$("main").onclick = async e => {
+  if (e.target.id === "more") { shown += PAGE; render(); return; }
+  const s = e.target.closest("[data-seg]"); if (s) { savedView = s.dataset.seg; render(); return; }
+  const b = e.target.closest("button[data-act]"); if (!b) return;
+  const link = b.dataset.l, job = data.jobs.find(j => j.link === link), m = marks[link];
+  if (b.dataset.act === "save") { setMark(link, m === "saved" || m === "applied" ? null : "saved"); toast(marks[link] ? "Saved" : "Removed from saved"); }
+  if (b.dataset.act === "applied") setMark(link, m === "applied" ? "saved" : "applied");
+  if (b.dataset.act === "hide") { setMark(link, "hidden"); toast("Hidden. Find it under Saved > Hidden"); }
+  if (b.dataset.act === "unhide") setMark(link, null);
+  if (b.dataset.act === "share" && job) {
+    const text = `${job.title}\n${job.link}\n\nFound on Sarkari Naukri`;
+    try { if (navigator.share) await navigator.share({ title: job.title, text, url: job.link }); else location.href = "https://wa.me/?text=" + encodeURIComponent(text); }
+    catch (err) {}
+    return;
+  }
+  render();
+};
 load().then(() => store.set("lastVisit", nowPk()));
 document.addEventListener("visibilitychange", () => { if (!document.hidden) load(); });
+if (new URLSearchParams(location.search).get("tab") === "saved") tab = "saved";
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 </script>
 </body>
