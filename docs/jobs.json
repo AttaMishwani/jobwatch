@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 21:41",
+ "updated": "2026-12-23 03:58",
  "sources": {
   "National Jobs Portal (official)": {
    "state": "ok",
@@ -67,7 +67,7 @@
    "title": "Public Health Engineering Division PHED Sukkur Jobs 2027",
    "link": "https://www.jobz.pk/public-health-engineering-division-phed-sukkur-jobs-2027_jobs-795772.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "health",
    "region": "sindh",
    "first_seen": "2026-12-22 21:41"
   },
@@ -107,7 +107,7 @@
    "title": "Staff Required at Public Health Engineering Division",
    "link": "https://www.jobz.pk/staff-required-at-public-health-engineering-division_jobs-795728.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "health",
    "region": "sindh",
    "first_seen": "2026-12-22 21:41"
   },
@@ -123,7 +123,7 @@
    "title": "Accountant Required at Chhipa Welfare Association",
    "link": "https://www.jobz.pk/accountant-required-at-chhipa-welfare-association_jobs-795725.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "money",
    "region": "sindh",
    "first_seen": "2026-12-22 21:41"
   },
@@ -147,7 +147,7 @@
    "title": "Apply for Latest Daanish University Careers in 2027",
    "link": "https://www.jobz.pk/apply-for-latest-daanish-university-careers-in-2027_jobs-795721.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "edu",
    "region": "sindh",
    "first_seen": "2026-12-22 21:41"
   },
@@ -163,7 +163,7 @@
    "title": "Career at Pakistan Institute of Public Finance Accountants",
    "link": "https://www.jobz.pk/career-at-pakistan-institute-of-public-finance-accountants_jobs-795719.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "money",
    "region": "sindh",
    "first_seen": "2026-12-22 21:41"
   },
@@ -187,7 +187,7 @@
    "title": "Apply for Institute of Business Administration IBA Careers",
    "link": "https://www.jobz.pk/apply-for-institute-of-business-administration-iba-careers_jobs-795710.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "edu",
    "region": "sindh",
    "first_seen": "2026-12-22 21:41"
   },
@@ -219,7 +219,7 @@
    "title": "National Bank of Pakistan NBP Karachi Job Announcement 2026",
    "link": "https://www.jobz.pk/national-bank-of-pakistan-nbp-karachi-job-announcement-2026_jobs-795700.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "money",
    "region": "sindh",
    "first_seen": "2026-12-22 21:41"
   },
@@ -227,7 +227,7 @@
    "title": "Latest National Bank of Pakistan NBP Karachi Jobs 2026",
    "link": "https://www.jobz.pk/latest-national-bank-of-pakistan-nbp-karachi-jobs-2026_jobs-795686.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "money",
    "region": "sindh",
    "first_seen": "2026-12-22 21:41"
   },
@@ -251,7 +251,7 @@
    "title": "District Education Officer Shikarpur Jobs 2026",
    "link": "https://www.jobz.pk/district-education-officer-shikarpur-jobs-2026_jobs-795662.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "edu",
    "region": "sindh",
    "first_seen": "2026-12-22 21:41"
   },
@@ -259,7 +259,7 @@
    "title": "College Education Works Division Sukkur Jobs Notice 2026",
    "link": "https://www.jobz.pk/college-education-works-division-sukkur-jobs-notice-2026_jobs-795661.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "edu",
    "region": "sindh",
    "first_seen": "2026-12-22 21:41"
   },
@@ -275,7 +275,7 @@
    "title": "College Education Works Division Mirpurkhas Jobs 2026",
    "link": "https://www.jobz.pk/college-education-works-division-mirpurkhas-jobs-2026_jobs-795658.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "edu",
    "region": "sindh",
    "first_seen": "2026-12-22 21:41"
   },
@@ -299,15 +299,15 @@
    "title": "Assistant Manager Internal Audit, Ignite - National Technology Fund",
    "link": "https://www.njp.gov.pk/jobs/10844",
    "source": "National Jobs Portal (official)",
-   "cat": "gov",
-   "region": "all",
+   "cat": "money",
+   "region": "federal",
    "first_seen": "2026-12-22 11:37"
   },
   {
    "title": "Careers at College of Physicians and Surgeons Pakistan 2026",
    "link": "https://www.jobz.pk/careers-at-college-of-physicians-and-surgeons-pakistan-2026_jobs-795566.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "edu",
    "region": "sindh",
    "first_seen": "2026-12-22 03:34"
   },
@@ -339,7 +339,7 @@
    "title": "Latest Jobs at College Education Works in 2026",
    "link": "https://www.jobz.pk/latest-jobs-at-college-education-works-in-2026_jobs-795559.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "edu",
    "region": "sindh",
    "first_seen": "2026-12-22 03:34"
   },
@@ -348,7 +348,7 @@
    "link": "https://www.njp.gov.pk/jobs/10843",
    "source": "National Jobs Portal (official)",
    "cat": "gov",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-21 19:59"
   },
   {
@@ -356,7 +356,7 @@
    "link": "https://www.pakistanjobsbank.com/Jobs/75903/Constable-Jobs-in-Balochistan-Police-December-2026-Application-Form-Download-Latest/",
    "source": "Police ads",
    "cat": "law",
-   "region": "other",
+   "region": "balochistan",
    "first_seen": "2026-12-21 19:59"
   },
   {
@@ -372,7 +372,7 @@
    "link": "https://www.pakistanjobsbank.com/Jobs/75899/Directorate-General-of-Archaeology-Punjab-Jobs-December-2026-Apply-Online-Procurement-Specialists-Others-Latest/",
    "source": "Government ads",
    "cat": "gov",
-   "region": "other",
+   "region": "punjab",
    "first_seen": "2026-12-21 19:59"
   },
   {
@@ -387,15 +387,15 @@
    "title": "Maryam Nawaz Sharif Medical College Mianwali Jobs December 2026 Apply Online Teaching Faculty SMC",
    "link": "https://www.pakistanjobsbank.com/Jobs/75902/Maryam-Nawaz-Sharif-Medical-College-Mianwali-Jobs-December-2026-Apply-Online-Teaching-Faculty-SMC-Latest/",
    "source": "Government ads",
-   "cat": "gov",
-   "region": "all",
+   "cat": "edu",
+   "region": "punjab",
    "first_seen": "2026-12-21 19:59"
   },
   {
    "title": "Public Health Engineering Division Khairpur Mirs Jobs December 2026 Baildar, Sanitary Workers & Others",
    "link": "https://www.pakistanjobsbank.com/Jobs/75904/Public-Health-Engineering-Division-Khairpur-Mirs-Jobs-December-2026-Baildar-Sanitary-Workers-Others-Latest/",
    "source": "Government ads",
-   "cat": "gov",
+   "cat": "health",
    "region": "sindh",
    "first_seen": "2026-12-21 19:59"
   },
@@ -419,7 +419,7 @@
    "title": "State Life Insurance Corporation of Pakistan Karachi Job",
    "link": "https://www.jobz.pk/state-life-insurance-corporation-of-pakistan-karachi-job_jobs-795481.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "money",
    "region": "sindh",
    "first_seen": "2026-12-21 19:59"
   },
@@ -427,7 +427,7 @@
    "title": "Public Health Engineering Division Shikarpur Jobs Notice",
    "link": "https://www.jobz.pk/public-health-engineering-division-shikarpur-jobs-notice_jobs-795478.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "health",
    "region": "sindh",
    "first_seen": "2026-12-21 19:59"
   },
@@ -435,7 +435,7 @@
    "title": "Public Health Engineering Division Qambar Shahdadkot Jobs",
    "link": "https://www.jobz.pk/public-health-engineering-division-qambar-shahdadkot-jobs_jobs-795476.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "health",
    "region": "sindh",
    "first_seen": "2026-12-21 19:59"
   },
@@ -451,7 +451,7 @@
    "title": "Public Health Engineering Circle Mirpurkhas Jobs 2026",
    "link": "https://www.jobz.pk/public-health-engineering-circle-mirpurkhas-jobs-2026_jobs-795469.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "health",
    "region": "sindh",
    "first_seen": "2026-12-21 19:59"
   },
@@ -459,7 +459,7 @@
    "title": "College Education Work Circle Hyderabad Jobs 2026",
    "link": "https://www.jobz.pk/college-education-work-circle-hyderabad-jobs-2026_jobs-795467.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "edu",
    "region": "sindh",
    "first_seen": "2026-12-21 19:59"
   },
@@ -483,7 +483,7 @@
    "title": "College Education Works Division Hyderabad Jobs Notice 2026",
    "link": "https://www.jobz.pk/college-education-works-division-hyderabad-jobs-notice-2026_jobs-795464.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "edu",
    "region": "sindh",
    "first_seen": "2026-12-21 19:59"
   },
@@ -491,7 +491,7 @@
    "title": "Civil Hospital Sanghar Jobs Notice 2026",
    "link": "https://www.jobz.pk/civil-hospital-sanghar-jobs-notice-2026_jobs-795462.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "health",
    "region": "sindh",
    "first_seen": "2026-12-21 19:59"
   },
@@ -499,7 +499,7 @@
    "title": "Sindh Institute of Child Health & Neonatology Jobs Notice",
    "link": "https://www.jobz.pk/sindh-institute-of-child-health-neonatology-jobs-notice_jobs-795461.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "health",
    "region": "sindh",
    "first_seen": "2026-12-21 19:59"
   },
@@ -515,7 +515,7 @@
    "title": "Civil Hospital Shikarpur Job 2026",
    "link": "https://www.jobz.pk/civil-hospital-shikarpur-job-2026_jobs-795459.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "health",
    "region": "sindh",
    "first_seen": "2026-12-21 19:59"
   },
@@ -523,7 +523,7 @@
    "title": "Office of District Health Officer Shikarpur Jobs Notice 2026",
    "link": "https://www.jobz.pk/office-of-district-health-officer-shikarpur-jobs-notice-2026_jobs-795458.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "health",
    "region": "sindh",
    "first_seen": "2026-12-21 19:59"
   },
@@ -547,7 +547,7 @@
    "title": "Civil Hospital Sanghar Jobs 2026",
    "link": "https://www.jobz.pk/civil-hospital-sanghar-jobs-2026_jobs-795453.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "health",
    "region": "sindh",
    "first_seen": "2026-12-21 19:59"
   },
@@ -563,7 +563,7 @@
    "title": "Public Health Engineering Circle Mirpurkhas Jobs Notice 2026",
    "link": "https://www.jobz.pk/public-health-engineering-circle-mirpurkhas-jobs-notice-2026_jobs-795451.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "health",
    "region": "sindh",
    "first_seen": "2026-12-21 19:59"
   },
@@ -571,7 +571,7 @@
    "title": "Education Works Division Shikarpur Jobs 2026",
    "link": "https://www.jobz.pk/education-works-division-shikarpur-jobs-2026_jobs-795449.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "edu",
    "region": "sindh",
    "first_seen": "2026-12-21 19:59"
   },
@@ -587,7 +587,7 @@
    "title": "Public Health Engineering Division Mirpurkhas Jobs 2026",
    "link": "https://www.jobz.pk/public-health-engineering-division-mirpurkhas-jobs-2026_jobs-795447.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "health",
    "region": "sindh",
    "first_seen": "2026-12-21 19:59"
   },
@@ -627,7 +627,7 @@
    "title": "College Education Works Division Larkana Jobs 2026",
    "link": "https://www.jobz.pk/college-education-works-division-larkana-jobs-2026_jobs-795441.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "edu",
    "region": "sindh",
    "first_seen": "2026-12-21 19:59"
   },
@@ -635,7 +635,7 @@
    "title": "Public Health Engineering Circle Mirpur Khas Job Notice 2026",
    "link": "https://www.jobz.pk/public-health-engineering-circle-mirpur-khas-job-notice-2026_jobs-795435.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "health",
    "region": "sindh",
    "first_seen": "2026-12-21 19:59"
   },
@@ -652,7 +652,7 @@
    "link": "https://www.njp.gov.pk/jobs/10769",
    "source": "National Jobs Portal (official)",
    "cat": "law",
-   "region": "all",
+   "region": "balochistan",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -660,7 +660,7 @@
    "link": "https://www.njp.gov.pk/jobs/10771",
    "source": "National Jobs Portal (official)",
    "cat": "law",
-   "region": "all",
+   "region": "balochistan",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -668,7 +668,7 @@
    "link": "https://www.njp.gov.pk/jobs/10773",
    "source": "National Jobs Portal (official)",
    "cat": "law",
-   "region": "all",
+   "region": "balochistan",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -676,7 +676,7 @@
    "link": "https://www.njp.gov.pk/jobs/10774",
    "source": "National Jobs Portal (official)",
    "cat": "law",
-   "region": "all",
+   "region": "balochistan",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -684,7 +684,7 @@
    "link": "https://www.njp.gov.pk/jobs/10775",
    "source": "National Jobs Portal (official)",
    "cat": "law",
-   "region": "all",
+   "region": "balochistan",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -692,7 +692,7 @@
    "link": "https://www.njp.gov.pk/jobs/10776",
    "source": "National Jobs Portal (official)",
    "cat": "law",
-   "region": "all",
+   "region": "balochistan",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -700,7 +700,7 @@
    "link": "https://www.njp.gov.pk/jobs/10777",
    "source": "National Jobs Portal (official)",
    "cat": "law",
-   "region": "all",
+   "region": "balochistan",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -708,7 +708,7 @@
    "link": "https://www.njp.gov.pk/jobs/10778",
    "source": "National Jobs Portal (official)",
    "cat": "law",
-   "region": "all",
+   "region": "balochistan",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -716,7 +716,7 @@
    "link": "https://www.njp.gov.pk/jobs/10770",
    "source": "National Jobs Portal (official)",
    "cat": "law",
-   "region": "other",
+   "region": "balochistan",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -724,7 +724,7 @@
    "link": "https://www.njp.gov.pk/jobs/10772",
    "source": "National Jobs Portal (official)",
    "cat": "law",
-   "region": "other",
+   "region": "balochistan",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -732,7 +732,7 @@
    "link": "https://www.njp.gov.pk/jobs/10779",
    "source": "National Jobs Portal (official)",
    "cat": "law",
-   "region": "other",
+   "region": "balochistan",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -740,7 +740,7 @@
    "link": "https://www.njp.gov.pk/jobs/10780",
    "source": "National Jobs Portal (official)",
    "cat": "law",
-   "region": "other",
+   "region": "balochistan",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -748,7 +748,7 @@
    "link": "https://www.njp.gov.pk/jobs/10781",
    "source": "National Jobs Portal (official)",
    "cat": "gov",
-   "region": "all",
+   "region": "balochistan",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -756,7 +756,7 @@
    "link": "https://www.njp.gov.pk/jobs/10782",
    "source": "National Jobs Portal (official)",
    "cat": "tech",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -764,7 +764,7 @@
    "link": "https://www.njp.gov.pk/jobs/10783",
    "source": "National Jobs Portal (official)",
    "cat": "tech",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -772,7 +772,7 @@
    "link": "https://www.njp.gov.pk/jobs/10784",
    "source": "National Jobs Portal (official)",
    "cat": "tech",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -780,7 +780,7 @@
    "link": "https://www.njp.gov.pk/jobs/10785",
    "source": "National Jobs Portal (official)",
    "cat": "tech",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -788,7 +788,7 @@
    "link": "https://www.njp.gov.pk/jobs/10786",
    "source": "National Jobs Portal (official)",
    "cat": "tech",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -796,7 +796,7 @@
    "link": "https://www.njp.gov.pk/jobs/10787",
    "source": "National Jobs Portal (official)",
    "cat": "tech",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -804,7 +804,7 @@
    "link": "https://www.njp.gov.pk/jobs/10788",
    "source": "National Jobs Portal (official)",
    "cat": "tech",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -812,7 +812,7 @@
    "link": "https://www.njp.gov.pk/jobs/10789",
    "source": "National Jobs Portal (official)",
    "cat": "tech",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -820,15 +820,15 @@
    "link": "https://www.njp.gov.pk/jobs/10790",
    "source": "National Jobs Portal (official)",
    "cat": "tech",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
    "title": "Director - Domestic Debt, Finance Division, Government of Pakistan",
    "link": "https://www.njp.gov.pk/jobs/10791",
    "source": "National Jobs Portal (official)",
-   "cat": "gov",
-   "region": "all",
+   "cat": "money",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -836,7 +836,7 @@
    "link": "https://www.njp.gov.pk/jobs/10792",
    "source": "National Jobs Portal (official)",
    "cat": "law",
-   "region": "all",
+   "region": "balochistan",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -844,7 +844,7 @@
    "link": "https://www.njp.gov.pk/jobs/10793",
    "source": "National Jobs Portal (official)",
    "cat": "law",
-   "region": "all",
+   "region": "balochistan",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -852,7 +852,7 @@
    "link": "https://www.njp.gov.pk/jobs/10794",
    "source": "National Jobs Portal (official)",
    "cat": "law",
-   "region": "all",
+   "region": "balochistan",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -860,7 +860,7 @@
    "link": "https://www.njp.gov.pk/jobs/10795",
    "source": "National Jobs Portal (official)",
    "cat": "law",
-   "region": "all",
+   "region": "balochistan",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -868,7 +868,7 @@
    "link": "https://www.njp.gov.pk/jobs/10796",
    "source": "National Jobs Portal (official)",
    "cat": "law",
-   "region": "all",
+   "region": "balochistan",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -876,7 +876,7 @@
    "link": "https://www.njp.gov.pk/jobs/10797",
    "source": "National Jobs Portal (official)",
    "cat": "law",
-   "region": "all",
+   "region": "balochistan",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -884,7 +884,7 @@
    "link": "https://www.njp.gov.pk/jobs/10798",
    "source": "National Jobs Portal (official)",
    "cat": "law",
-   "region": "all",
+   "region": "balochistan",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -892,7 +892,7 @@
    "link": "https://www.njp.gov.pk/jobs/10799",
    "source": "National Jobs Portal (official)",
    "cat": "law",
-   "region": "all",
+   "region": "balochistan",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -900,7 +900,7 @@
    "link": "https://www.njp.gov.pk/jobs/10800",
    "source": "National Jobs Portal (official)",
    "cat": "law",
-   "region": "other",
+   "region": "balochistan",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -908,7 +908,7 @@
    "link": "https://www.njp.gov.pk/jobs/10801",
    "source": "National Jobs Portal (official)",
    "cat": "law",
-   "region": "other",
+   "region": "balochistan",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -916,7 +916,7 @@
    "link": "https://www.njp.gov.pk/jobs/10802",
    "source": "National Jobs Portal (official)",
    "cat": "law",
-   "region": "other",
+   "region": "balochistan",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -924,7 +924,7 @@
    "link": "https://www.njp.gov.pk/jobs/10803",
    "source": "National Jobs Portal (official)",
    "cat": "gov",
-   "region": "other",
+   "region": "balochistan",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -932,7 +932,7 @@
    "link": "https://www.njp.gov.pk/jobs/10804",
    "source": "National Jobs Portal (official)",
    "cat": "gov",
-   "region": "other",
+   "region": "balochistan",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -940,7 +940,7 @@
    "link": "https://www.njp.gov.pk/jobs/10805",
    "source": "National Jobs Portal (official)",
    "cat": "gov",
-   "region": "other",
+   "region": "balochistan",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -948,7 +948,7 @@
    "link": "https://www.njp.gov.pk/jobs/10806",
    "source": "National Jobs Portal (official)",
    "cat": "gov",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -956,7 +956,7 @@
    "link": "https://www.njp.gov.pk/jobs/10807",
    "source": "National Jobs Portal (official)",
    "cat": "gov",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -964,7 +964,7 @@
    "link": "https://www.njp.gov.pk/jobs/10808",
    "source": "National Jobs Portal (official)",
    "cat": "gov",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -972,7 +972,7 @@
    "link": "https://www.njp.gov.pk/jobs/10809",
    "source": "National Jobs Portal (official)",
    "cat": "gov",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -980,7 +980,7 @@
    "link": "https://www.njp.gov.pk/jobs/10810",
    "source": "National Jobs Portal (official)",
    "cat": "gov",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -988,7 +988,7 @@
    "link": "https://www.njp.gov.pk/jobs/10811",
    "source": "National Jobs Portal (official)",
    "cat": "gov",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -996,7 +996,7 @@
    "link": "https://www.njp.gov.pk/jobs/10812",
    "source": "National Jobs Portal (official)",
    "cat": "gov",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1004,7 +1004,7 @@
    "link": "https://www.njp.gov.pk/jobs/10813",
    "source": "National Jobs Portal (official)",
    "cat": "gov",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1012,7 +1012,7 @@
    "link": "https://www.njp.gov.pk/jobs/10814",
    "source": "National Jobs Portal (official)",
    "cat": "gov",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1020,15 +1020,15 @@
    "link": "https://www.njp.gov.pk/jobs/10815",
    "source": "National Jobs Portal (official)",
    "cat": "gov",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
    "title": "Manager Internal Audit, Pakistan Software Export Board (PSEB)",
    "link": "https://www.njp.gov.pk/jobs/10816",
    "source": "National Jobs Portal (official)",
-   "cat": "gov",
-   "region": "all",
+   "cat": "money",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1036,7 +1036,7 @@
    "link": "https://www.njp.gov.pk/jobs/10817",
    "source": "National Jobs Portal (official)",
    "cat": "gov",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1044,7 +1044,7 @@
    "link": "https://www.njp.gov.pk/jobs/10818",
    "source": "National Jobs Portal (official)",
    "cat": "gov",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1052,7 +1052,7 @@
    "link": "https://www.njp.gov.pk/jobs/10819",
    "source": "National Jobs Portal (official)",
    "cat": "gov",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1060,7 +1060,7 @@
    "link": "https://www.njp.gov.pk/jobs/10820",
    "source": "National Jobs Portal (official)",
    "cat": "gov",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1068,7 +1068,7 @@
    "link": "https://www.njp.gov.pk/jobs/10821",
    "source": "National Jobs Portal (official)",
    "cat": "gov",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1076,7 +1076,7 @@
    "link": "https://www.njp.gov.pk/jobs/10822",
    "source": "National Jobs Portal (official)",
    "cat": "gov",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1084,7 +1084,7 @@
    "link": "https://www.njp.gov.pk/jobs/10823",
    "source": "National Jobs Portal (official)",
    "cat": "gov",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1092,7 +1092,7 @@
    "link": "https://www.njp.gov.pk/jobs/10824",
    "source": "National Jobs Portal (official)",
    "cat": "gov",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1100,7 +1100,7 @@
    "link": "https://www.njp.gov.pk/jobs/10825",
    "source": "National Jobs Portal (official)",
    "cat": "gov",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1108,7 +1108,7 @@
    "link": "https://www.njp.gov.pk/jobs/10826",
    "source": "National Jobs Portal (official)",
    "cat": "gov",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1116,7 +1116,7 @@
    "link": "https://www.njp.gov.pk/jobs/10827",
    "source": "National Jobs Portal (official)",
    "cat": "gov",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1124,7 +1124,7 @@
    "link": "https://www.njp.gov.pk/jobs/10828",
    "source": "National Jobs Portal (official)",
    "cat": "gov",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1132,7 +1132,7 @@
    "link": "https://www.njp.gov.pk/jobs/10829",
    "source": "National Jobs Portal (official)",
    "cat": "gov",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1140,7 +1140,7 @@
    "link": "https://www.njp.gov.pk/jobs/10830",
    "source": "National Jobs Portal (official)",
    "cat": "gov",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1148,7 +1148,7 @@
    "link": "https://www.njp.gov.pk/jobs/10831",
    "source": "National Jobs Portal (official)",
    "cat": "gov",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1156,7 +1156,7 @@
    "link": "https://www.njp.gov.pk/jobs/10832",
    "source": "National Jobs Portal (official)",
    "cat": "gov",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1164,7 +1164,7 @@
    "link": "https://www.njp.gov.pk/jobs/10833",
    "source": "National Jobs Portal (official)",
    "cat": "gov",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1172,7 +1172,7 @@
    "link": "https://www.njp.gov.pk/jobs/10834",
    "source": "National Jobs Portal (official)",
    "cat": "gov",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1180,7 +1180,7 @@
    "link": "https://www.njp.gov.pk/jobs/10835",
    "source": "National Jobs Portal (official)",
    "cat": "gov",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1188,7 +1188,7 @@
    "link": "https://www.njp.gov.pk/jobs/10836",
    "source": "National Jobs Portal (official)",
    "cat": "gov",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1196,7 +1196,7 @@
    "link": "https://www.njp.gov.pk/jobs/10837",
    "source": "National Jobs Portal (official)",
    "cat": "gov",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1204,7 +1204,7 @@
    "link": "https://www.njp.gov.pk/jobs/10838",
    "source": "National Jobs Portal (official)",
    "cat": "gov",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1212,7 +1212,7 @@
    "link": "https://www.njp.gov.pk/jobs/10839",
    "source": "National Jobs Portal (official)",
    "cat": "gov",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1220,7 +1220,7 @@
    "link": "https://www.njp.gov.pk/jobs/10840",
    "source": "National Jobs Portal (official)",
    "cat": "gov",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1228,15 +1228,15 @@
    "link": "https://www.njp.gov.pk/jobs/10841",
    "source": "National Jobs Portal (official)",
    "cat": "gov",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
    "title": "Assistant Manager (Insurance & Claims), Pakistan National Shipping corporation (PNSC)",
    "link": "https://www.njp.gov.pk/jobs/10842",
    "source": "National Jobs Portal (official)",
-   "cat": "gov",
-   "region": "all",
+   "cat": "money",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1252,7 +1252,7 @@
    "link": "https://www.pakistanjobsbank.com/Jobs/75870/Punjab-Counter-Narcotics-Force-Jobs-December-2026-Lady-Constables-Drivers-Bawarchi-Others-CNF-Latest/",
    "source": "Police ads",
    "cat": "law",
-   "region": "other",
+   "region": "punjab",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1268,7 +1268,7 @@
    "link": "https://www.pakistanjobsbank.com/Jobs/74761/Special-Branch-Punjab-Police-Jobs-November-2026-Intelligence-Operators-Application-Form-Latest/",
    "source": "Police ads",
    "cat": "law",
-   "region": "other",
+   "region": "punjab",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1276,14 +1276,14 @@
    "link": "https://www.pakistanjobsbank.com/Jobs/74689/Islamabad-Police-Dolphin-Force-Jobs-November-2026-Apply-Online-Constables-ASI-Sub-Inspectors-Latest/",
    "source": "Police ads",
    "cat": "law",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
    "title": "ASF Public School and College Karachi Jobs December 2026 Teaching Faculty & Others",
    "link": "https://www.pakistanjobsbank.com/Jobs/75850/ASF-Public-School-and-College-Karachi-Jobs-December-2026-Teaching-Faculty-Others-Latest/",
    "source": "ASF ads",
-   "cat": "gov",
+   "cat": "edu",
    "region": "sindh",
    "first_seen": "2026-12-20 21:13"
   },
@@ -1300,15 +1300,15 @@
    "link": "https://www.pakistanjobsbank.com/Jobs/75852/603-Base-Workshop-EME-Lahore-Jobs-December-2026-Semi-Highly-Skilled-Technicians-Others-Latest/",
    "source": "Army ads",
    "cat": "forces",
-   "region": "other",
+   "region": "punjab",
    "first_seen": "2026-12-20 21:13"
   },
   {
    "title": "Fazaia Model Inter College Mushaf Sargodha Jobs December 2026 Computer Operators & Others",
    "link": "https://www.pakistanjobsbank.com/Jobs/75858/Fazaia-Model-Inter-College-Mushaf-Sargodha-Jobs-December-2026-Computer-Operators-Others-Latest/",
    "source": "Army ads",
-   "cat": "gov",
-   "region": "other",
+   "cat": "edu",
+   "region": "punjab",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1332,7 +1332,7 @@
    "link": "https://www.pakistanjobsbank.com/Jobs/75818/Field-Force-Staff-Jobs-in-PECTAA-December-2026-Punjab-Education-Curriculum-Training-and-Assessment-Authority-Latest/",
    "source": "Army ads",
    "cat": "forces",
-   "region": "other",
+   "region": "punjab",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1348,7 +1348,7 @@
    "link": "https://www.pakistanjobsbank.com/Jobs/75802/National-Defence-University-Islamabad-Jobs-November-2026-December-Apply-Online-Research-Associates-Others-NDU-Latest/",
    "source": "Army ads",
    "cat": "forces",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1356,7 +1356,7 @@
    "link": "https://www.pakistanjobsbank.com/Jobs/74803/NUMS-University-Rawalpindi-Jobs-November-2026-Apply-Online-Assistant-Managers-Others-Latest/",
    "source": "Army ads",
    "cat": "forces",
-   "region": "other",
+   "region": "punjab",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1372,7 +1372,7 @@
    "link": "https://www.pakistanjobsbank.com/Jobs/74791/Lahore-Garrison-Education-System-Jobs-November-2026-Application-Form-Teaching-Faculty-LGES-APSC-Latest/",
    "source": "Army ads",
    "cat": "forces",
-   "region": "other",
+   "region": "punjab",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1388,7 +1388,7 @@
    "link": "https://www.pakistanjobsbank.com/Jobs/74749/Cantt-Public-Education-Institutions-Lahore-Jobs-November-2026-Apply-Online-Teachers-Others-CPEI-Latest/",
    "source": "Army ads",
    "cat": "forces",
-   "region": "other",
+   "region": "punjab",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1435,15 +1435,15 @@
    "title": "Bahria College Islamabad Jobs December 2026 Teaching Faculty & Others",
    "link": "https://www.pakistanjobsbank.com/Jobs/75863/Bahria-College-Islamabad-Jobs-December-2026-Teaching-Faculty-Others-Latest/",
    "source": "Navy ads",
-   "cat": "gov",
-   "region": "all",
+   "cat": "edu",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
    "title": "Pakistan Navy Educational Trust Jobs December 2026 Teaching Faculty & Others PNET Bahria Colleges",
    "link": "https://www.pakistanjobsbank.com/Jobs/75822/Pakistan-Navy-Educational-Trust-Jobs-December-2026-Teaching-Faculty-Others-PNET-Bahria-Colleges-Latest/",
    "source": "Navy ads",
-   "cat": "gov",
+   "cat": "edu",
    "region": "all",
    "first_seen": "2026-12-20 21:13"
   },
@@ -1459,7 +1459,7 @@
    "title": "Saleem Nawaz Fazaia College Karachi Jobs November 2026 Teaching Faculty PAF Base Masroor",
    "link": "https://www.pakistanjobsbank.com/Jobs/74775/Saleem-Nawaz-Fazaia-College-Karachi-Jobs-November-2026-Teaching-Faculty-PAF-Base-Masroor-Latest/",
    "source": "Air Force ads",
-   "cat": "gov",
+   "cat": "edu",
    "region": "sindh",
    "first_seen": "2026-12-20 21:13"
   },
@@ -1483,16 +1483,16 @@
    "title": "Health and Population Department Punjab Jobs December 2026 NTS Apply Online Budget and Accounts Officers & Others",
    "link": "https://www.pakistanjobsbank.com/Jobs/75895/Health-and-Population-Department-Punjab-Jobs-December-2026-NTS-Apply-Online-Budget-and-Accounts-Officers-Others-Latest/",
    "source": "Government ads",
-   "cat": "gov",
-   "region": "other",
+   "cat": "health",
+   "region": "punjab",
    "first_seen": "2026-12-20 21:13"
   },
   {
    "title": "Karnal Sher Khan Cadet College Swabi Jobs December 2026 Lecturers, Clerks, Security Guards & Others",
    "link": "https://www.pakistanjobsbank.com/Jobs/75890/Karnal-Sher-Khan-Cadet-College-Swabi-Jobs-December-2026-Lecturers-Clerks-Security-Guards-Others-Latest/",
    "source": "Government ads",
-   "cat": "gov",
-   "region": "other",
+   "cat": "edu",
+   "region": "kpk",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1531,7 +1531,7 @@
    "title": "SIUT Hospital Karachi Jobs December 2026 Apply Online Resident Medical Officers, Staff Nurses & Others",
    "link": "https://www.pakistanjobsbank.com/Jobs/75878/SIUT-Hospital-Karachi-Jobs-December-2026-Apply-Online-Resident-Medical-Officers-Staff-Nurses-Others-Latest/",
    "source": "Government ads",
-   "cat": "gov",
+   "cat": "health",
    "region": "sindh",
    "first_seen": "2026-12-20 21:13"
   },
@@ -1539,7 +1539,7 @@
    "title": "Shaheed Mohtarma Benazir Bhutto Institute of Trauma Karachi Jobs December 2026 Apply Online SMBBIT",
    "link": "https://www.pakistanjobsbank.com/Jobs/75879/Shaheed-Mohtarma-Benazir-Bhutto-Institute-of-Trauma-Karachi-Jobs-December-2026-Apply-Online-SMBBIT-Latest/",
    "source": "Government ads",
-   "cat": "gov",
+   "cat": "health",
    "region": "sindh",
    "first_seen": "2026-12-20 21:13"
   },
@@ -1547,8 +1547,8 @@
    "title": "Daanish University Islamabad Jobs December 2026 Apply Online Teaching Faculty",
    "link": "https://www.pakistanjobsbank.com/Jobs/75886/Daanish-University-Islamabad-Jobs-December-2026-Apply-Online-Teaching-Faculty-Latest/",
    "source": "Government ads",
-   "cat": "gov",
-   "region": "all",
+   "cat": "edu",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1571,8 +1571,8 @@
    "title": "Deputy Director Jobs in Health and Population Department Punjab December 2026 Apply Online CDC",
    "link": "https://www.pakistanjobsbank.com/Jobs/75885/Deputy-Director-Jobs-in-Health-and-Population-Department-Punjab-December-2026-Apply-Online-CDC-Latest/",
    "source": "Government ads",
-   "cat": "gov",
-   "region": "other",
+   "cat": "health",
+   "region": "punjab",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1580,31 +1580,31 @@
    "link": "https://www.pakistanjobsbank.com/Jobs/75881/Social-Welfare-and-Bait-ul-Maal-Department-Punjab-Jobs-December-2026-Assistant-Managers-Others-Latest/",
    "source": "Government ads",
    "cat": "gov",
-   "region": "other",
+   "region": "punjab",
    "first_seen": "2026-12-20 21:13"
   },
   {
    "title": "Punjab Healthcare Commission Jobs December 2026 Apply Online Field Officers, Census Managers & Others PHC",
    "link": "https://www.pakistanjobsbank.com/Jobs/75882/Punjab-Healthcare-Commission-Jobs-December-2026-Apply-Online-Field-Officers-Census-Managers-Others-PHC-Latest/",
    "source": "Government ads",
-   "cat": "gov",
-   "region": "other",
+   "cat": "health",
+   "region": "punjab",
    "first_seen": "2026-12-20 21:13"
   },
   {
    "title": "Health and Population Department Punjab Jobs December 2026 Apply Online Analytical Chemist & Others",
    "link": "https://www.pakistanjobsbank.com/Jobs/75883/Health-and-Population-Department-Punjab-Jobs-December-2026-Apply-Online-Analytical-Chemist-Others-Latest/",
    "source": "Government ads",
-   "cat": "gov",
-   "region": "other",
+   "cat": "health",
+   "region": "punjab",
    "first_seen": "2026-12-20 21:13"
   },
   {
    "title": "Health and Population Department Punjab Jobs December 2026 Apply Online Medical Officers, Computer Operators & Others",
    "link": "https://www.pakistanjobsbank.com/Jobs/75884/Health-and-Population-Department-Punjab-Jobs-December-2026-Apply-Online-Medical-Officers-Computer-Operators-Others-Latest/",
    "source": "Government ads",
-   "cat": "gov",
-   "region": "other",
+   "cat": "health",
+   "region": "punjab",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1612,14 +1612,14 @@
    "link": "https://www.pakistanjobsbank.com/Jobs/75893/Sugarcane-Research-Institute-Faisalabad-Jobs-December-2026-Baildar-Chowkidar-Mali-Driver-Mazdoor-Latest/",
    "source": "Government ads",
    "cat": "gov",
-   "region": "other",
+   "region": "punjab",
    "first_seen": "2026-12-20 21:13"
   },
   {
    "title": "Relationship Manager Jobs in National Bank of Pakistan December 2026 Apply Online NBP",
    "link": "https://www.pakistanjobsbank.com/Jobs/75871/Relationship-Manager-Jobs-in-National-Bank-of-Pakistan-December-2026-Apply-Online-NBP-Latest/",
    "source": "Government ads",
-   "cat": "gov",
+   "cat": "money",
    "region": "all",
    "first_seen": "2026-12-20 21:13"
   },
@@ -1627,7 +1627,7 @@
    "title": "Regional Support Manager Jobs in National Bank of Pakistan December 2026 Apply Online NBP",
    "link": "https://www.pakistanjobsbank.com/Jobs/75891/Regional-Support-Manager-Jobs-in-National-Bank-of-Pakistan-December-2026-Apply-Online-NBP-Latest/",
    "source": "Government ads",
-   "cat": "gov",
+   "cat": "money",
    "region": "all",
    "first_seen": "2026-12-20 21:13"
   },
@@ -1643,7 +1643,7 @@
    "title": "Sindh Institute of Child Health and Neonatology Sukkur Jobs December 2026 Apply Online Medical Officers & Others",
    "link": "https://www.pakistanjobsbank.com/Jobs/75862/Sindh-Institute-of-Child-Health-and-Neonatology-Sukkur-Jobs-December-2026-Apply-Online-Medical-Officers-Others-Latest/",
    "source": "Government ads",
-   "cat": "gov",
+   "cat": "health",
    "region": "sindh",
    "first_seen": "2026-12-20 21:13"
   },
@@ -1652,14 +1652,14 @@
    "link": "https://www.pakistanjobsbank.com/Jobs/75864/Wildlife-and-Parks-Department-Punjab-Jobs-December-2026-Survey-Assistants-Hatchery-Operators-Drivers-Latest/",
    "source": "Government ads",
    "cat": "gov",
-   "region": "other",
+   "region": "punjab",
    "first_seen": "2026-12-20 21:13"
   },
   {
    "title": "Public Health Engineering Division Sanghar December 2026 Pump Operators, Chowkidar, Baildar & Others",
    "link": "https://www.pakistanjobsbank.com/Jobs/75867/Public-Health-Engineering-Division-Sanghar-December-2026-Pump-Operators-Chowkidar-Baildar-Others-Latest/",
    "source": "Government ads",
-   "cat": "gov",
+   "cat": "health",
    "region": "sindh",
    "first_seen": "2026-12-20 21:13"
   },
@@ -1667,7 +1667,7 @@
    "title": "Sindh Institute of Child Health and Neonatology Mirpur Mathelo Jobs December 2026 Apply Online Medical Officers & Others",
    "link": "https://www.pakistanjobsbank.com/Jobs/75868/Sindh-Institute-of-Child-Health-and-Neonatology-Mirpur-Mathelo-Jobs-December-2026-Apply-Online-Medical-Officers-Others-Latest/",
    "source": "Government ads",
-   "cat": "gov",
+   "cat": "health",
    "region": "sindh",
    "first_seen": "2026-12-20 21:13"
   },
@@ -1675,23 +1675,23 @@
    "title": "Ayub Medical College Abbottabad Jobs December 2026 Application Form Teaching Faculty & Others Ayub College of Dentistry",
    "link": "https://www.pakistanjobsbank.com/Jobs/75856/Ayub-Medical-College-Abbottabad-Jobs-December-2026-Application-Form-Teaching-Faculty-Others-Ayub-College-of-Dentistry-Latest/",
    "source": "Government ads",
-   "cat": "gov",
-   "region": "other",
+   "cat": "edu",
+   "region": "kpk",
    "first_seen": "2026-12-20 21:13"
   },
   {
    "title": "Kinnaird College for Women Lahore Jobs December 2026 Assistant Managers & Others KCW",
    "link": "https://www.pakistanjobsbank.com/Jobs/75857/Kinnaird-College-for-Women-Lahore-Jobs-December-2026-Assistant-Managers-Others-KCW-Latest/",
    "source": "Government ads",
-   "cat": "gov",
-   "region": "other",
+   "cat": "edu",
+   "region": "punjab",
    "first_seen": "2026-12-20 21:13"
   },
   {
    "title": "Branch Manager Jobs in National Bank of Pakistan December 2026 Apply Online NBP",
    "link": "https://www.pakistanjobsbank.com/Jobs/75844/Branch-Manager-Jobs-in-National-Bank-of-Pakistan-December-2026-Apply-Online-NBP-Latest/",
    "source": "Government ads",
-   "cat": "gov",
+   "cat": "money",
    "region": "all",
    "first_seen": "2026-12-20 21:13"
   },
@@ -1707,7 +1707,7 @@
    "title": "Research Assistant Jobs in Public Health Engineering & Rural Development Department Sindh December 2026 STS Apply Online",
    "link": "https://www.pakistanjobsbank.com/Jobs/75849/Research-Assistant-Jobs-in-Public-Health-Engineering-Rural-Development-Department-Sindh-December-2026-STS-Apply-Online-Latest/",
    "source": "Government ads",
-   "cat": "gov",
+   "cat": "health",
    "region": "sindh",
    "first_seen": "2026-12-20 21:13"
   },
@@ -1723,8 +1723,8 @@
    "title": "FBR Jobs December 2026 Apply Online Clerks, Stenotypists, Data Entry Operators & Others Balochistan Quota",
    "link": "https://www.pakistanjobsbank.com/Jobs/75828/FBR-Jobs-December-2026-Apply-Online-Clerks-Stenotypists-Data-Entry-Operators-Others-Balochistan-Quota-Latest/",
    "source": "Government ads",
-   "cat": "gov",
-   "region": "other",
+   "cat": "money",
+   "region": "balochistan",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1732,15 +1732,15 @@
    "link": "https://www.pakistanjobsbank.com/Jobs/75830/Punjab-Social-Protection-Authority-Jobs-December-2026-Apply-Online-Research-Associates-Analysts-Others-PSPA-Latest/",
    "source": "Government ads",
    "cat": "gov",
-   "region": "other",
+   "region": "punjab",
    "first_seen": "2026-12-20 21:13"
   },
   {
    "title": "University of Rasul Mandi Bahauddin Jobs December 2026 Apply Online Teaching Faculty",
    "link": "https://www.pakistanjobsbank.com/Jobs/75831/University-of-Rasul-Mandi-Bahauddin-Jobs-December-2026-Apply-Online-Teaching-Faculty-Latest/",
    "source": "Government ads",
-   "cat": "gov",
-   "region": "all",
+   "cat": "edu",
+   "region": "punjab",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1755,7 +1755,7 @@
    "title": "KSSL Jobs December 2026 Apply Online ZTBL Kissan Support Services Pvt Ltd",
    "link": "https://www.pakistanjobsbank.com/Jobs/75838/KSSL-Jobs-December-2026-Apply-Online-ZTBL-Kissan-Support-Services-Pvt-Ltd-Latest/",
    "source": "Government ads, page 2",
-   "cat": "gov",
+   "cat": "money",
    "region": "all",
    "first_seen": "2026-12-20 21:13"
   },
@@ -1763,7 +1763,7 @@
    "title": "ZTBL Jobs December 2026 Apply Online Zarai Taraqiati Bank Limited",
    "link": "https://www.pakistanjobsbank.com/Jobs/75840/ZTBL-Jobs-December-2026-Apply-Online-Zarai-Taraqiati-Bank-Limited-Latest/",
    "source": "Government ads, page 2",
-   "cat": "gov",
+   "cat": "money",
    "region": "all",
    "first_seen": "2026-12-20 21:13"
   },
@@ -1771,8 +1771,8 @@
    "title": "NUST University Islamabad Jobs December 2026 Trainees, IC Designers & Others Chip Design Centre",
    "link": "https://www.pakistanjobsbank.com/Jobs/75821/NUST-University-Islamabad-Jobs-December-2026-Trainees-IC-Designers-Others-Chip-Design-Centre-Latest/",
    "source": "Government ads, page 2",
-   "cat": "gov",
-   "region": "all",
+   "cat": "edu",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1787,8 +1787,8 @@
    "title": "Ministry of Federal Education and Professional Training Islamabad Jobs December 2026 Apply Online",
    "link": "https://www.pakistanjobsbank.com/Jobs/75814/Ministry-of-Federal-Education-and-Professional-Training-Islamabad-Jobs-December-2026-Apply-Online-Latest/",
    "source": "Government ads, page 2",
-   "cat": "gov",
-   "region": "all",
+   "cat": "edu",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1803,7 +1803,7 @@
    "title": "Sukkur IBA University Jobs December 2026 Apply Online Assistant Managers, Instructors & Others",
    "link": "https://www.pakistanjobsbank.com/Jobs/75816/Sukkur-IBA-University-Jobs-December-2026-Apply-Online-Assistant-Managers-Instructors-Others-Latest/",
    "source": "Government ads, page 2",
-   "cat": "gov",
+   "cat": "edu",
    "region": "sindh",
    "first_seen": "2026-12-20 21:13"
   },
@@ -1811,7 +1811,7 @@
    "title": "NICVD Karachi Jobs December 2026 NTS Apply Online Nursing Supervisor, Trainee Technicians & Others",
    "link": "https://www.pakistanjobsbank.com/Jobs/75824/NICVD-Karachi-Jobs-December-2026-NTS-Apply-Online-Nursing-Supervisor-Trainee-Technicians-Others-Latest/",
    "source": "Government ads, page 2",
-   "cat": "gov",
+   "cat": "health",
    "region": "sindh",
    "first_seen": "2026-12-20 21:13"
   },
@@ -1827,8 +1827,8 @@
    "title": "Sargodha Medical College Jobs December 2026 Apply Online Teaching Faculty",
    "link": "https://www.pakistanjobsbank.com/Jobs/75836/Sargodha-Medical-College-Jobs-December-2026-Apply-Online-Teaching-Faculty-Latest/",
    "source": "Government ads, page 2",
-   "cat": "gov",
-   "region": "other",
+   "cat": "edu",
+   "region": "punjab",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1843,7 +1843,7 @@
    "title": "Air University Kharian Campus Jobs November 2026 December Apply Online HR / Admin Assistants & Others",
    "link": "https://www.pakistanjobsbank.com/Jobs/75810/Air-University-Kharian-Campus-Jobs-November-2026-December-Apply-Online-HR-Admin-Assistants-Others-Latest/",
    "source": "Government ads, page 2",
-   "cat": "gov",
+   "cat": "edu",
    "region": "all",
    "first_seen": "2026-12-20 21:13"
   },
@@ -1851,7 +1851,7 @@
    "title": "Air University Kharian Campus Jobs November 2026 December Apply Online Drivers, Sanitary Workers & Others",
    "link": "https://www.pakistanjobsbank.com/Jobs/75811/Air-University-Kharian-Campus-Jobs-November-2026-December-Apply-Online-Drivers-Sanitary-Workers-Others-Latest/",
    "source": "Government ads, page 2",
-   "cat": "gov",
+   "cat": "edu",
    "region": "all",
    "first_seen": "2026-12-20 21:13"
   },
@@ -1867,15 +1867,15 @@
    "title": "Teller Jobs in Bank of Punjab November 2026 December Apply Online BOP Cash Counter Services Officers",
    "link": "https://www.pakistanjobsbank.com/Jobs/75788/Teller-Jobs-in-Bank-of-Punjab-November-2026-December-Apply-Online-BOP-Cash-Counter-Services-Officers-Latest/",
    "source": "Government ads, page 2",
-   "cat": "gov",
-   "region": "other",
+   "cat": "money",
+   "region": "punjab",
    "first_seen": "2026-12-20 21:13"
   },
   {
    "title": "Relationship Manager Jobs in National Bank of Pakistan November 2026 December Apply Online NBP",
    "link": "https://www.pakistanjobsbank.com/Jobs/75789/Relationship-Manager-Jobs-in-National-Bank-of-Pakistan-November-2026-December-Apply-Online-NBP-Latest/",
    "source": "Government ads, page 2",
-   "cat": "gov",
+   "cat": "money",
    "region": "all",
    "first_seen": "2026-12-20 21:13"
   },
@@ -1892,7 +1892,7 @@
    "link": "https://www.pakistanjobsbank.com/Jobs/75790/Punjab-Safe-Cities-Authority-Jobs-November-2026-December-Apply-Online-Executive-Officers-Others-PSCA-PPIC3-Latest/",
    "source": "Government ads, page 2",
    "cat": "gov",
-   "region": "other",
+   "region": "punjab",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1916,7 +1916,7 @@
    "link": "https://www.pakistanjobsbank.com/Jobs/75804/NEPRA-Jobs-November-2026-December-Walk-in-Interviews-Balochistan-Quota-WAPDA-Latest/",
    "source": "Government ads, page 2",
    "cat": "gov",
-   "region": "other",
+   "region": "balochistan",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -1947,23 +1947,23 @@
    "title": "Health and Population Department Punjab Jobs November 2026 Apply Online Clinical Quality Control Officers & Others",
    "link": "https://www.pakistanjobsbank.com/Jobs/74802/Health-and-Population-Department-Punjab-Jobs-November-2026-Apply-Online-Clinical-Quality-Control-Officers-Others-Latest/",
    "source": "Government ads, page 2",
-   "cat": "gov",
-   "region": "other",
+   "cat": "health",
+   "region": "punjab",
    "first_seen": "2026-12-20 21:13"
   },
   {
    "title": "University of Health Sciences Lahore Jobs November 2026 Apply Online Teaching Faculty & Others UHS",
    "link": "https://www.pakistanjobsbank.com/Jobs/74804/University-of-Health-Sciences-Lahore-Jobs-November-2026-Apply-Online-Teaching-Faculty-Others-UHS-Latest/",
    "source": "Government ads, page 2",
-   "cat": "gov",
-   "region": "other",
+   "cat": "edu",
+   "region": "punjab",
    "first_seen": "2026-12-20 21:13"
   },
   {
    "title": "KSSL Jobs November 2026 ZTBL Kissan Support Services Pvt Ltd",
    "link": "https://www.pakistanjobsbank.com/Jobs/74808/KSSL-Jobs-November-2026-ZTBL-Kissan-Support-Services-Pvt-Ltd-Latest/",
    "source": "Government ads, page 2",
-   "cat": "gov",
+   "cat": "money",
    "region": "all",
    "first_seen": "2026-12-20 21:13"
   },
@@ -1987,7 +1987,7 @@
    "title": "Public Sector Organization Jobs November 2026 Apply Online Assistant Managers & Others IBA Karachi",
    "link": "https://www.pakistanjobsbank.com/Jobs/75785/Public-Sector-Organization-Jobs-November-2026-Apply-Online-Assistant-Managers-Others-IBA-Karachi-Latest/",
    "source": "Government ads, page 2",
-   "cat": "gov",
+   "cat": "edu",
    "region": "sindh",
    "first_seen": "2026-12-20 21:13"
   },
@@ -1995,7 +1995,7 @@
    "title": "PSDF Digital Skills Program November 2026 Apply Online for Rural Educated Women",
    "link": "https://www.pakistanjobsbank.com/Jobs/74784/PSDF-Digital-Skills-Program-November-2026-Apply-Online-for-Rural-Educated-Women-Latest/",
    "source": "Government ads, page 2",
-   "cat": "gov",
+   "cat": "edu",
    "region": "all",
    "first_seen": "2026-12-20 21:13"
   },
@@ -2003,16 +2003,16 @@
    "title": "NUML University Islamabad Jobs November 2026 Application Form Teaching Faculty",
    "link": "https://www.pakistanjobsbank.com/Jobs/74786/NUML-University-Islamabad-Jobs-November-2026-Application-Form-Teaching-Faculty-Latest/",
    "source": "Government ads, page 2",
-   "cat": "gov",
-   "region": "all",
+   "cat": "edu",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
    "title": "NUML University Multan Jobs November 2026 Application Form Teaching Faculty",
    "link": "https://www.pakistanjobsbank.com/Jobs/74787/NUML-University-Multan-Jobs-November-2026-Application-Form-Teaching-Faculty-Latest/",
    "source": "Government ads, page 2",
-   "cat": "gov",
-   "region": "other",
+   "cat": "edu",
+   "region": "punjab",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -2028,7 +2028,7 @@
    "link": "https://www.jobz.pk/office-boy-job-khanna-pul-ghauri-town-islamabad_jobs-787990.html",
    "source": "Sindh government ads",
    "cat": "gov",
-   "region": "all",
+   "region": "federal",
    "first_seen": "2026-12-20 21:13"
   },
   {
@@ -2051,7 +2051,7 @@
    "title": "Job Vacancies at Public Health Engineering Division",
    "link": "https://www.jobz.pk/job-vacancies-at-public-health-engineering-division_jobs-795184.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "health",
    "region": "sindh",
    "first_seen": "2026-12-20 21:13"
   },
@@ -2067,7 +2067,7 @@
    "title": "Training Scheme at State Life Insurance Corporation",
    "link": "https://www.jobz.pk/training-scheme-at-state-life-insurance-corporation_jobs-795151.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "money",
    "region": "sindh",
    "first_seen": "2026-12-20 21:13"
   },
@@ -2083,7 +2083,7 @@
    "title": "College of Physicians & Surgeons Pakistan Karachi Job 2026",
    "link": "https://www.jobz.pk/college-of-physicians-surgeons-pakistan-karachi-job-2026_jobs-795099.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "edu",
    "region": "sindh",
    "first_seen": "2026-12-20 21:13"
   },
@@ -2115,7 +2115,7 @@
    "title": "Public Health Engineering & Rural Development Department Job",
    "link": "https://www.jobz.pk/public-health-engineering-rural-development-department-job_jobs-795040.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "health",
    "region": "sindh",
    "first_seen": "2026-12-20 21:13"
   },
@@ -2131,7 +2131,7 @@
    "title": "College Education Works Division Karachi Jobs Notice 2026",
    "link": "https://www.jobz.pk/college-education-works-division-karachi-jobs-notice-2026_jobs-795034.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "edu",
    "region": "sindh",
    "first_seen": "2026-12-20 21:13"
   },
@@ -2163,7 +2163,7 @@
    "title": "Jobs Vacant at Public Health Engineering Circle",
    "link": "https://www.jobz.pk/jobs-vacant-at-public-health-engineering-circle_jobs-795023.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "health",
    "region": "sindh",
    "first_seen": "2026-12-20 21:13"
   },
@@ -2171,7 +2171,7 @@
    "title": "Situations Vacant at Public Health Engineering Circle",
    "link": "https://www.jobz.pk/situations-vacant-at-public-health-engineering-circle_jobs-795022.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "health",
    "region": "sindh",
    "first_seen": "2026-12-20 21:13"
   },
@@ -2195,7 +2195,7 @@
    "title": "Public Health Engineering Division Dadu Job 2026",
    "link": "https://www.jobz.pk/public-health-engineering-division-dadu-job-2026_jobs-795019.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "health",
    "region": "sindh",
    "first_seen": "2026-12-20 21:13"
   },
@@ -2203,7 +2203,7 @@
    "title": "Vacancy Available at National Bank of Pakistan NBP",
    "link": "https://www.jobz.pk/vacancy-available-at-national-bank-of-pakistan-nbp_jobs-795012.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "money",
    "region": "sindh",
    "first_seen": "2026-12-20 21:13"
   },
@@ -2211,7 +2211,7 @@
    "title": "Job Vacancies at Institute of Business Administration IBA",
    "link": "https://www.jobz.pk/job-vacancies-at-institute-of-business-administration-iba_jobs-795009.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "edu",
    "region": "sindh",
    "first_seen": "2026-12-20 21:13"
   },
@@ -2219,7 +2219,7 @@
    "title": "Daanish University Karachi Jobs 2026",
    "link": "https://www.jobz.pk/daanish-university-karachi-jobs-2026_jobs-795007.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "edu",
    "region": "sindh",
    "first_seen": "2026-12-20 21:13"
   },
@@ -2235,7 +2235,7 @@
    "title": "Job Post at College of Physicians and Surgeons Pakistan",
    "link": "https://www.jobz.pk/job-post-at-college-of-physicians-and-surgeons-pakistan_jobs-794993.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "edu",
    "region": "sindh",
    "first_seen": "2026-12-20 21:13"
   },
@@ -2251,7 +2251,7 @@
    "title": "Shaheed Mohtarma Benazir Bhutto Institute of Trauma Jobs",
    "link": "https://www.jobz.pk/shaheed-mohtarma-benazir-bhutto-institute-of-trauma-jobs_jobs-794987.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "health",
    "region": "sindh",
    "first_seen": "2026-12-20 21:13"
   },
@@ -2259,7 +2259,7 @@
    "title": "Institute of Business Administration IBA Karachi Jobs 2026",
    "link": "https://www.jobz.pk/institute-of-business-administration-iba-karachi-jobs-2026_jobs-794985.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "edu",
    "region": "sindh",
    "first_seen": "2026-12-20 21:13"
   },
@@ -2267,7 +2267,7 @@
    "title": "Job Opportunity at Public Health Engineering & Rural",
    "link": "https://www.jobz.pk/job-opportunity-at-public-health-engineering-rural_jobs-794984.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "health",
    "region": "sindh",
    "first_seen": "2026-12-20 21:13"
   },
@@ -2283,7 +2283,7 @@
    "title": "Job Position at Pakistan Institute of Public Finance",
    "link": "https://www.jobz.pk/job-position-at-pakistan-institute-of-public-finance_jobs-794982.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "money",
    "region": "sindh",
    "first_seen": "2026-12-20 21:13"
   },
@@ -2307,7 +2307,7 @@
    "title": "Right Bank Tubewell Division Rattodera Jobs 2026",
    "link": "https://www.jobz.pk/right-bank-tubewell-division-rattodera-jobs-2026_jobs-794979.html",
    "source": "Sindh government ads",
-   "cat": "gov",
+   "cat": "money",
    "region": "sindh",
    "first_seen": "2026-12-20 21:13"
   },
