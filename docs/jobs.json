@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-22 03:34",
+ "updated": "2026-12-22 11:37",
  "sources": {
   "National Jobs Portal (official)": {
    "state": "ok",
-   "note": "75 posts listed"
+   "note": "76 posts listed"
   },
   "NADRA ads": {
    "state": "ok",
@@ -63,6 +63,14 @@
   }
  },
  "jobs": [
+  {
+   "title": "Assistant Manager Internal Audit, Ignite - National Technology Fund",
+   "link": "https://www.njp.gov.pk/jobs/10844",
+   "source": "National Jobs Portal (official)",
+   "cat": "gov",
+   "region": "all",
+   "first_seen": "2026-12-22 11:37"
+  },
   {
    "title": "Careers at College of Physicians and Surgeons Pakistan 2026",
    "link": "https://www.jobz.pk/careers-at-college-of-physicians-and-surgeons-pakistan-2026_jobs-795566.html",
