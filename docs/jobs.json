@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 10:52",
+ "updated": "2026-12-23 18:37",
  "sources": {
   "National Jobs Portal (official)": {
    "state": "ok",
@@ -58,11 +58,107 @@
    "note": "36 posts listed"
   },
   "Sindh Public Service Commission (official)": {
-   "state": "ok",
-   "note": "2 posts listed"
+   "state": "fail",
+   "note": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostn"
   }
  },
  "jobs": [
+  {
+   "title": "Office of the Municipal Committee Shahdadpur Jobs 2026",
+   "link": "https://www.jobz.pk/office-of-the-municipal-committee-shahdadpur-jobs-2026_jobs-795896.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-23 18:37",
+   "cat": "gov",
+   "region": "sindh"
+  },
+  {
+   "title": "Agriculture Extension Sindh Jamshoro Jobs 2026",
+   "link": "https://www.jobz.pk/agriculture-extension-sindh-jamshoro-jobs-2026_jobs-795895.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-23 18:37",
+   "cat": "gov",
+   "region": "sindh"
+  },
+  {
+   "title": "College Education Works Division Nawabshah Jobs",
+   "link": "https://www.jobz.pk/college-education-works-division-nawabshah-jobs_jobs-795886.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-23 18:37",
+   "cat": "edu",
+   "region": "sindh"
+  },
+  {
+   "title": "University of Engineering Science & Technology Nawabshah Job",
+   "link": "https://www.jobz.pk/university-of-engineering-science-technology-nawabshah-job_jobs-795883.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-23 18:37",
+   "cat": "edu",
+   "region": "sindh"
+  },
+  {
+   "title": "Regional Directorate of College Sukkur Jobs 2026",
+   "link": "https://www.jobz.pk/regional-directorate-of-college-sukkur-jobs-2026_jobs-795882.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-23 18:37",
+   "cat": "edu",
+   "region": "sindh"
+  },
+  {
+   "title": "Health Department Karachi Jobs 2026",
+   "link": "https://www.jobz.pk/health-department-karachi-jobs-2026_jobs-795881.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-23 18:37",
+   "cat": "health",
+   "region": "sindh"
+  },
+  {
+   "title": "Directorate of Fisheries Larkana Jobs 2026",
+   "link": "https://www.jobz.pk/directorate-of-fisheries-larkana-jobs-2026_jobs-795880.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-23 18:37",
+   "cat": "gov",
+   "region": "sindh"
+  },
+  {
+   "title": "Latest Institute of Business Administration IBA Karachi Job",
+   "link": "https://www.jobz.pk/latest-institute-of-business-administration-iba-karachi-job_jobs-795869.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-23 18:37",
+   "cat": "edu",
+   "region": "sindh"
+  },
+  {
+   "title": "Public Health Engineering Division Sukkur Jobs Notice 2026",
+   "link": "https://www.jobz.pk/public-health-engineering-division-sukkur-jobs-notice-2026_jobs-795867.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-23 18:37",
+   "cat": "health",
+   "region": "sindh"
+  },
+  {
+   "title": "District Education Officer Shikarpur Jobs Notice 2026",
+   "link": "https://www.jobz.pk/district-education-officer-shikarpur-jobs-notice-2026_jobs-795857.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-23 18:37",
+   "cat": "edu",
+   "region": "sindh"
+  },
+  {
+   "title": "Public Health Engineering Division Sukkur Jobs 2026",
+   "link": "https://www.jobz.pk/public-health-engineering-division-sukkur-jobs-2026_jobs-795855.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-23 18:37",
+   "cat": "health",
+   "region": "sindh"
+  },
+  {
+   "title": "Education Works Division Shangahr Jobs 2026",
+   "link": "https://www.jobz.pk/education-works-division-shangahr-jobs-2026_jobs-795835.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-23 18:37",
+   "cat": "edu",
+   "region": "sindh"
+  },
   {
    "title": "Assistant, District Health Office-DHO Islamabad",
    "link": "https://www.njp.gov.pk/jobs/10852",
