@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 18:37",
+ "updated": "2026-12-24 01:38",
  "sources": {
   "National Jobs Portal (official)": {
    "state": "ok",
@@ -58,8 +58,8 @@
    "note": "36 posts listed"
   },
   "Sindh Public Service Commission (official)": {
-   "state": "fail",
-   "note": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostn"
+   "state": "ok",
+   "note": "2 posts listed"
   }
  },
  "jobs": [
