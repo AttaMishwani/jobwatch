@@ -2264,6 +2264,94 @@
    "cat": "gov",
    "region": "sindh",
    "first_seen": "2026-12-22 21:41"
+  },
+  "4cef1c98be6cb986": {
+   "title": "Assistant, District Health Office-DHO Islamabad",
+   "link": "https://www.njp.gov.pk/jobs/10852",
+   "source": "National Jobs Portal (official)",
+   "first_seen": "2026-12-23 10:52",
+   "cat": "health",
+   "region": "federal"
+  },
+  "4bf25e7a2a3f4ff9": {
+   "title": "Statistical Assistant, District Health Office-DHO Islamabad",
+   "link": "https://www.njp.gov.pk/jobs/10853",
+   "source": "National Jobs Portal (official)",
+   "first_seen": "2026-12-23 10:52",
+   "cat": "health",
+   "region": "federal"
+  },
+  "da0c181fb307416e": {
+   "title": "Steno Typist, District Health Office-DHO Islamabad",
+   "link": "https://www.njp.gov.pk/jobs/10854",
+   "source": "National Jobs Portal (official)",
+   "first_seen": "2026-12-23 10:52",
+   "cat": "health",
+   "region": "federal"
+  },
+  "8fe90502106c26c4": {
+   "title": "Lower Division Clerk, District Health Office-DHO Islamabad",
+   "link": "https://www.njp.gov.pk/jobs/10855",
+   "source": "National Jobs Portal (official)",
+   "first_seen": "2026-12-23 10:52",
+   "cat": "health",
+   "region": "federal"
+  },
+  "08301e2e029dee49": {
+   "title": "Lady Health Worker, District Health Office-DHO Islamabad",
+   "link": "https://www.njp.gov.pk/jobs/10856",
+   "source": "National Jobs Portal (official)",
+   "first_seen": "2026-12-23 10:52",
+   "cat": "health",
+   "region": "federal"
+  },
+  "fa61e424a4336c43": {
+   "title": "Fog Machine Operator, District Health Office-DHO Islamabad",
+   "link": "https://www.njp.gov.pk/jobs/10857",
+   "source": "National Jobs Portal (official)",
+   "first_seen": "2026-12-23 10:52",
+   "cat": "health",
+   "region": "federal"
+  },
+  "5b9288fd04c999e0": {
+   "title": "Driver, District Health Office-DHO Islamabad",
+   "link": "https://www.njp.gov.pk/jobs/10858",
+   "source": "National Jobs Portal (official)",
+   "first_seen": "2026-12-23 10:52",
+   "cat": "health",
+   "region": "federal"
+  },
+  "4934551400351504": {
+   "title": "Aya/Female Helper, District Health Office-DHO Islamabad",
+   "link": "https://www.njp.gov.pk/jobs/10859",
+   "source": "National Jobs Portal (official)",
+   "first_seen": "2026-12-23 10:52",
+   "cat": "health",
+   "region": "federal"
+  },
+  "6e3ed012c01e2ced": {
+   "title": "Sindh Integrated Health & Population Project SIHPP Jobs 2027",
+   "link": "https://www.jobz.pk/sindh-integrated-health-population-project-sihpp-jobs-2027_jobs-795803.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-23 10:52",
+   "cat": "health",
+   "region": "sindh"
+  },
+  "a31652be1c963237": {
+   "title": "Quaid e Awam University of Engineering QUEST Jobs 2027",
+   "link": "https://www.jobz.pk/quaid-e-awam-university-of-engineering-quest-jobs-2027_jobs-795801.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-23 10:52",
+   "cat": "edu",
+   "region": "sindh"
+  },
+  "2b80a742271ada2a": {
+   "title": "Education Works Division Sanghar Jobs 2027 for Drivers",
+   "link": "https://www.jobz.pk/education-works-division-sanghar-jobs-2027-for-drivers_jobs-795799.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-23 10:52",
+   "cat": "edu",
+   "region": "sindh"
   }
  },
  "seen": {
@@ -2578,7 +2666,18 @@
   "5ead1cdc552bbc8f": "2026-12-22 21:41",
   "20177dc8aa6865f0": "2026-12-22 21:41",
   "477d8151e83ea01c": "2026-12-22 21:41",
-  "56b1b2353ab7d3df": "2026-12-22 21:41"
+  "56b1b2353ab7d3df": "2026-12-22 21:41",
+  "4cef1c98be6cb986": "2026-12-23 10:52",
+  "4bf25e7a2a3f4ff9": "2026-12-23 10:52",
+  "da0c181fb307416e": "2026-12-23 10:52",
+  "8fe90502106c26c4": "2026-12-23 10:52",
+  "08301e2e029dee49": "2026-12-23 10:52",
+  "fa61e424a4336c43": "2026-12-23 10:52",
+  "5b9288fd04c999e0": "2026-12-23 10:52",
+  "4934551400351504": "2026-12-23 10:52",
+  "6e3ed012c01e2ced": "2026-12-23 10:52",
+  "a31652be1c963237": "2026-12-23 10:52",
+  "2b80a742271ada2a": "2026-12-23 10:52"
  },
  "titles": {
   "0ec167645849aa36": "2026-12-20 21:13",
@@ -2881,7 +2980,18 @@
   "af43d5c74378c443": "2026-12-22 21:41",
   "5a7f990716b2dd2f": "2026-12-22 21:41",
   "60f3837764fe69c2": "2026-12-22 21:41",
-  "ee54ef599e18edaa": "2026-12-22 21:41"
+  "ee54ef599e18edaa": "2026-12-22 21:41",
+  "30df1b9a5e718e2f": "2026-12-23 10:52",
+  "a4d28f846c048439": "2026-12-23 10:52",
+  "c5281334550f16f3": "2026-12-23 10:52",
+  "6ec825527f4e000d": "2026-12-23 10:52",
+  "896ea112ca11af44": "2026-12-23 10:52",
+  "b9391533088de256": "2026-12-23 10:52",
+  "695759911baeddce": "2026-12-23 10:52",
+  "d29c3bc8e838a398": "2026-12-23 10:52",
+  "f280a276bf0d1252": "2026-12-23 10:52",
+  "a57bda4b8da9d19b": "2026-12-23 10:52",
+  "f8cd1b3cbfe0b76f": "2026-12-23 10:52"
  },
  "fails": {
   "National Jobs Portal (official)": 0,
