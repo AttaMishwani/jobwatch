@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 21:20",
+ "updated": "2026-12-24 21:34",
  "sources": {
   "National Jobs Portal (official)": {
    "state": "ok",
@@ -62,12 +62,12 @@
    "note": "2 posts listed"
   },
   "Punjab Public Service Commission (official)": {
-   "state": "ok",
-   "note": "13 posts listed"
+   "state": "fail",
+   "note": "<urlopen error timed out>"
   },
   "Punjab Jobs Portal (official)": {
-   "state": "ok",
-   "note": "5 posts listed"
+   "state": "fail",
+   "note": "<urlopen error timed out>"
   },
   "Balochistan Public Service Commission (official)": {
    "state": "ok",
