@@ -5,7 +5,8 @@
    "url": "https://www.njp.gov.pk/jobs/live",
    "portal": true,
    "live": true,
-   "region": "federal"
+   "region": "federal",
+   "official": true
   },
   {
    "name": "NADRA ads",
@@ -103,7 +104,78 @@
    "text": "^advertisement \\d+/\\d+",
    "prefix": "SPSC",
    "region": "sindh",
+   "live": true,
+   "official": true
+  },
+  {
+   "name": "Punjab Public Service Commission (official)",
+   "url": "https://www.ppsc.gop.pk/Jobs.aspx",
+   "ppsc": true,
+   "live": true,
+   "official": true,
+   "region": "punjab"
+  },
+  {
+   "name": "Punjab Jobs Portal (official)",
+   "url": "https://jobs.punjab.gov.pk/",
+   "punjab": true,
+   "official": true,
+   "region": "punjab"
+  },
+  {
+   "name": "Balochistan Public Service Commission (official)",
+   "url": "https://bpsc.gob.pk/BPSC/pages?jobs",
+   "text": "^advertisement no",
+   "prefix": "BPSC",
+   "official": true,
+   "region": "balochistan",
+   "live": true,
+   "rows": true
+  },
+  {
+   "name": "KP Public Service Commission (official)",
+   "url": "https://www.kppsc.gov.pk/advertisement",
+   "text": "^adv(ertisement|t)?\\.? ?no",
+   "prefix": "KPPSC",
+   "official": true,
+   "region": "kpk",
    "live": true
+  },
+  {
+   "name": "Punjab government ads",
+   "url": "https://www.jobz.pk/government-jobs-in-punjab.html",
+   "link": "_jobs-\\d+",
+   "region": "punjab",
+   "min": 1
+  },
+  {
+   "name": "Punjab ads",
+   "url": "https://www.pakistanjobsbank.com/Loc/Punjab/",
+   "link": "/Jobs/\\d+/",
+   "dated": true,
+   "region": "punjab",
+   "min": 3
+  },
+  {
+   "name": "KPK ads",
+   "url": "https://www.pakistanjobsbank.com/Loc/KPK/",
+   "link": "/Jobs/\\d+/",
+   "dated": true,
+   "region": "kpk"
+  },
+  {
+   "name": "Balochistan government ads",
+   "url": "https://www.jobz.pk/government-jobs-in-balochistan.html",
+   "link": "_jobs-\\d+",
+   "region": "balochistan",
+   "min": 1
+  },
+  {
+   "name": "Islamabad government ads",
+   "url": "https://www.jobz.pk/government-jobs-in-islamabad.html",
+   "link": "_jobs-\\d+",
+   "region": "federal",
+   "min": 1
   },
   {
    "name": "NADRA careers (official)",
@@ -116,7 +188,8 @@
    "end": "Address",
    "empty": [
     "no more jobs to load"
-   ]
+   ],
+   "official": true
   },
   {
    "name": "NCCIA applications (official)",
@@ -129,7 +202,8 @@
    "end": "Public Notice",
    "empty": [
     "currently no jobs available"
-   ]
+   ],
+   "official": true
   },
   {
    "name": "Sindh Police (official)",
@@ -139,7 +213,8 @@
    "text": "recruit|vacanc|\\bjobs?\\b",
    "prefix": "Sindh Police",
    "cat": "law",
-   "region": "sindh"
+   "region": "sindh",
+   "official": true
   }
  ]
 }

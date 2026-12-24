@@ -9,6 +9,7 @@ import concurrent.futures, hashlib, html, json, os, re, ssl, time
 import urllib.parse, urllib.request
 from html.parser import HTMLParser
 from pathlib import Path
+from details import read_details, EDU_LEVELS, levels
 
 HERE = Path(__file__).parent
 PC = os.environ.get("LOCAL_ONLY") == "1"
@@ -17,7 +18,8 @@ TOPIC = os.environ.get("NTFY_TOPIC", "").strip()
 SOURCES = json.loads((HERE / "sources.json").read_text(encoding="utf-8"))["sources"]
 STATE_FILE = HERE / ("state_pc.json" if PC else "state.json")
 OUT_FILE = HERE / "docs" / ("jobs_pc.json" if PC else "jobs.json")
-KEEP_DAYS = 45
+KEEP_DAYS = 30          # adverts with no known last date leave the app after this many days
+DETAIL_LIMIT = int(os.environ.get("DETAIL_LIMIT", 80))      # advert pages read per run (new ones first)
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
       "Chrome/124.0 Safari/537.36")
 
@@ -28,19 +30,21 @@ LAW = re.compile(r"\bfia\b|federal investigation|police|constable|rangers|custom
                  r"coast guard|\banf\b|narcotics|\blevies\b|\bctd\b|counter terrorism|intelligence bureau|prison|\bjail|"
                  r"frontier corps|\bmod\b|ministry of interior", re.I)
 NOT_LAW = re.compile(r"school|college|foundation", re.I)          # e.g. "ASF Public School" is a teaching job
-SINDH = re.compile(r"karachi|sindh|hyderabad|sukkur|larkana|mirpur ?khas|nawabshah|thatta|sanghar|khairpur|jacobabad|dadu|badin|tharparkar|malir", re.I)
+SINDH = re.compile(r"karachi|sindh|hyderabad|sukkur|larkana|mirpur ?khas|nawabshah|benazirabad|thatta|sanghar|khairpur|jacobabad|dadu|badin|tharparkar|\bthar\b|malir|"
+                   r"shikarpur|ghotki|kashmore|kandhkot|jamshoro|matiari|tando|umerkot|naushahro|qambar|shahdadkot|sujawal|gambat|rohri|mithi|sehwan|korangi", re.I)
 PROVINCES = [
     ("sindh", SINDH),
     ("punjab", re.compile(r"punjab|lahore|rawalpindi|multan|faisalabad|sargodha|gujranwala|sialkot|bahawalpur|sahiwal|jhelum|attock|okara|"
                           r"kasur|sheikhupura|chakwal|khanewal|vehari|muzaffargarh|rahim yar khan|dera ghazi|\bd\.?g\.? khan|mianwali|bhakkar|layyah|kamra|pakpattan|hafizabad|narowal|mandi bahauddin|khushab|toba tek", re.I)),
     ("kpk", re.compile(r"\bkpk?\b|khyber|pakhtunkhwa|peshawar|swabi|abbottabad|mardan|swat|nowshera|kohat|bannu|dera ismail|\bd\.?i\.? khan|haripur|"
-                       r"mansehra|charsadda|chitral|malakand|dir\b|buner|karak|lakki|hangu|tank\b|waziristan|bajaur|khyber", re.I)),
-    ("balochistan", re.compile(r"balochistan|baluchistan|quetta|gwadar|gawadar|turbat|khuzdar|sibi|zhob|chaman|taftan|gadani|hub\b|lasbela|loralai|panjgur|kech|mastung|nushki|kalat", re.I)),
+                       r"mansehra|charsadda|chitral|malakand|\bdir\b|\bbuner|\bkarak\b|lakki|hangu|\btank\b|waziristan|bajaur|battagram|shangla|kurram|orakzai|mohmand", re.I)),
+    ("balochistan", re.compile(r"balochistan|baluchistan|quetta|gwadar|gawadar|turbat|khuzdar|\bsibi\b|\bzhob\b|chaman|taftan|gadani|\bhub\b|lasbela|loralai|panjgur|\bkech\b|mastung|nushki|\bkalat\b|jaffarabad|nasirabad|dera bugti|kohlu|pishin|killa", re.I)),
     ("ajkgb", re.compile(r"\bajk\b|azad|kashmir|muzaffarabad|mirpur(?! ?khas)|kotli|rawalakot|gilgit|baltistan|skardu|hunza|ghizer|diamer", re.I)),
-    ("federal", re.compile(r"islamabad|federal|\bict\b|ministry of|government of pakistan", re.I)),
+    ("federal", re.compile(r"islamabad|federal|\bict\b|ministry of|government of pakistan|\bfpsc\b|\bnjp\b", re.I)),
 ]
 EDU = re.compile(r"school|college|universit|teacher|lecturer|professor|educat|faculty|cadet college|\bacademy|instructor|\bnust\b|\bnuml\b|\biba\b|campus", re.I)
 HEALTH = re.compile(r"hospital|health|medical|nurs|doctor|\bmo\b|pharmac|\bdhq|\bthq|\brhc|\bbhu|surgeon|clinic|\bnicvd|siut|institute of child|polyclinic|paramedic|\blhv|\blhw|dispensar", re.I)
+ENG = re.compile(r"engineer|works division|\bwapda\b|irrigation|\bphed\b|public health engineering|drainage|highway|\bnha\b|building division|electric|\bpaec\b|\bsuparco\b|\bpower\b|\bgas\b|\bsngpl|\bssgc|\bmepco|\blesco|\biesco|\bfesco|\bhesco|\bpesco|\bkesc|k-electric|railway", re.I)
 BANK = re.compile(r"\bbank|\bnbp\b|\bztbl\b|state life|insurance|\bsecp\b|\bfbr\b|revenue|excise|taxation|finance|account|audit", re.I)
 OTHER = re.compile(r"punjab|lahore|rawalpindi|multan|faisalabad|sargodha|gujranwala|sialkot|bahawalpur|\bkpk?\b|khyber|"
                    r"peshawar|swabi|abbottabad|mardan|swat|quetta|balochistan|\bajk\b|azad|kashmir|gilgit|baltistan", re.I)
@@ -95,8 +99,10 @@ def fetch_browser(url, wait_ms=6000):
 
 
 def read(src):
-    """Return (posts, snapshot). posts = [(link, title)]; snapshot = text of a marked page section, or None."""
+    """Return (posts, snapshot). posts = [(link, title, facts)]; snapshot = text of a marked page section, or None."""
     if src.get("portal"): return read_portal(src)
+    if src.get("ppsc"): return read_ppsc(src)
+    if src.get("punjab"): return read_punjab(src)
     if src.get("browser"):
         text, body = fetch_browser(src["url"])
     else:
@@ -108,15 +114,21 @@ def read(src):
         b = text.find(src["end"], a)
         return [], re.sub(r"\s+", " ", text[a:b if b > 0 else a + 1500]).strip()
     p = Links(); p.feed(body)
+    pairs = p.out
+    if src.get("rows"):                              # tables where the title cell and the download link are apart
+        pairs = [(h, html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", t))).strip())
+                 for t, h in re.findall(r'<tr>\s*<td>(.*?)</td>\s*<td>\s*<a[^>]+href="([^"]+)"', body, re.S | re.I)]
     seen, out = set(), []
-    for href, t in p.out:
+    for href, t in pairs:
         link = urllib.parse.urljoin(src["url"], href)
+        if src.get("key_title"):                     # adverts without their own address: tell them apart by title
+            link = src["url"] + "#" + re.sub(r"\W+", "-", t.lower()).strip("-")[:80]
         if link in seen: continue
         if src.get("link") and not re.search(src["link"], link): continue
         if src.get("text") and not re.search(src["text"], t, re.I): continue
         if SKIP.search(t) or len(t) < 5: continue
         if src.get("dated") and not recent(t): continue
-        seen.add(link); out.append((link, t))
+        seen.add(link); out.append((link, t, {}))
     if src.get("min") and len(out) < src["min"]: raise RuntimeError("no posts could be read, the page may have changed")
     return out, None
 
@@ -151,7 +163,44 @@ def read_portal(src):
             out[m[1]] = title + (f", {dept}" if dept else "")
         if len(out) == before: break
     if not out: raise RuntimeError("no posts could be read, the page may have changed")
-    return list(out.items()), None
+    return [(k, v, {}) for k, v in out.items()], None
+
+
+def ddmmyyyy(s):
+    m = re.match(r"(\d\d)-(\d\d)-(20\d\d)", s or "")
+    return f"{m[3]}-{m[2]}-{m[1]}" if m else None
+
+
+def read_ppsc(src):
+    """Punjab Public Service Commission: one table row per post, with the closing date."""
+    from details import flat
+    t = flat(fetch(src["url"], False))
+    row = re.compile(r"\|\s*([A-Z][^|]{2,160}?)\s*\|\s*\d+\s*\|\s*([^|]{3,160}?)\s*\|\s*(\d\d-\d\d-20\d\d)\s*\|\s*(\d\d-\d\d-20\d\d)\s*\|\s*\d+\s*\|\s*(\d+/20\d\d)\s*\|\s*(\w+)\s*(?=\|)")
+    out = []
+    for m in row.finditer(t):
+        post, dept, start, end, adv, case = (x.strip() for x in m.groups())
+        title = f"{post.title()}, {dept.title()} (PPSC Advt {adv})"
+        facts = {"posted": ddmmyyyy(start), "deadline": ddmmyyyy(end), "dept": dept.title(), "posts": post.title(),
+                 "official": src["url"], "place": "Punjab", "detailed": True}
+        out.append((src["url"] + "#" + case, title, facts))
+    if not out and "no record" not in t.lower(): raise RuntimeError("no posts could be read, the page may have changed")
+    return out, None
+
+
+def read_punjab(src):
+    """Punjab Jobs Portal: the home page shows the newest posts; each has its own page."""
+    body = fetch(src["url"], False)
+    out = []
+    for link in dict.fromkeys(re.findall(r'https://jobs\.punjab\.gov\.pk/new_recruit/job_detail/[a-z0-9-]+', body)):
+        try: page = fetch(link, False)
+        except Exception: continue
+        from details import flat
+        t = flat(page)
+        m = re.search(r"\|\s*([^|]{3,120}?)\s*\|\s*([^|]{3,120}?)\s*\|\s*(?:-->\s*\|\s*)?Job Details", t)
+        title = f"{m[1].strip()}, {m[2].replace(', PAKISTAN', '').strip()}" if m else link.rsplit("/", 1)[1].replace("-", " ").title()
+        out.append((link, title, {}))
+    if not out: raise RuntimeError("no posts could be read, the page may have changed")
+    return out, None
 
 
 def clean(title, src):
@@ -160,18 +209,29 @@ def clean(title, src):
     return t[:200]
 
 
-def make_job(title, link, src, now):
-    return {"title": title, "link": link, "source": src["name"], "first_seen": now, **classify(title, src)}
+def make_job(title, link, src, now, facts=None):
+    j = {"title": title, "link": link, "source": src["name"], "first_seen": now, "official_src": bool(src.get("official"))}
+    j.update(facts or {})
+    j.update(classify(title, src, j))
+    return j
 
 
-def classify(title, src):
+def classify(title, src, j=None):
     """cat: law, tech, forces, edu, health, money or gov. region: a province, federal, or all (nationwide / not stated)."""
     cat = src.get("cat") or ("tech" if TECH.search(title) else "law" if LAW.search(title) else "gov")
     if cat in ("law", "forces") and NOT_LAW.search(title): cat = "gov"      # teaching posts at force-run schools
     if cat == "gov":
-        cat = "edu" if EDU.search(title) else "health" if HEALTH.search(title) else "money" if BANK.search(title) else "gov"
-    region = next((name for name, rx in PROVINCES if rx.search(title)), src.get("region", "all"))
-    return {"cat": cat, "region": region}
+        cat = ("health" if HEALTH.search(title) else "edu" if EDU.search(title) else "money" if BANK.search(title)
+               else "eng" if ENG.search(title) else "gov")
+    j = j or {}
+    extra = " ".join(str(j.get(k, "")) for k in ("place", "dept"))
+    if cat == "gov" and extra.strip():
+        cat = ("health" if HEALTH.search(extra) else "edu" if EDU.search(extra) else "money" if BANK.search(extra)
+               else "eng" if ENG.search(extra) else "law" if LAW.search(extra) else "gov")
+    region = (next((name for name, rx in PROVINCES if rx.search(title)), None)
+              or next((name for name, rx in PROVINCES if rx.search(extra)), None) or src.get("region", "all"))
+    edu = j.get("edu") or levels(title + " " + str(j.get("posts", "")))
+    return {"cat": cat, "region": region, "edu": edu}
 
 
 def wants_alert(j):
@@ -189,14 +249,31 @@ def notify(title, body, click=None, high=False):
     except Exception as e: print("  alert could not be sent:", str(e)[:80])
 
 
+def fcm_send(cred, project, msg):
+    req = urllib.request.Request(f"https://fcm.googleapis.com/v1/projects/{project}/messages:send",
+                                 data=json.dumps({"message": msg}).encode(), method="POST",
+                                 headers={"Authorization": "Bearer " + cred.token, "Content-Type": "application/json"})
+    urllib.request.urlopen(req, timeout=30).read()
+
+
 def push_public(new):
-    """One Firebase notification per run for everyone who installed the app (topic "new_jobs")."""
+    """App alerts. Each phone subscribes to its province (p_sindh ... or p_any) and fields (c_law ... or c_any),
+    so one message per province and field reaches only the people who asked for it."""
     key = os.environ.get("FCM_SERVICE_ACCOUNT", "").strip()
     if not new: return
-    top = sorted(new, key=lambda j: (j["cat"] == "gov", j["region"] == "all"))[0]
-    title = f"{len(new)} new government job{'s' if len(new) > 1 else ''}"
-    body = top["title"][:110] + (f" and {len(new) - 1} more" if len(new) > 1 else "")
-    print("PUBLIC PUSH:", title, "|", body)
+    groups = {}
+    for j in new: groups.setdefault((j["region"], j["cat"]), []).append(j)
+    msgs = []
+    for (region, cat), js in sorted(groups.items(), key=lambda g: -len(g[1]))[:20]:
+        where = "" if region in ("all", "federal") else f"{PLACE_NAMES[region]}: "
+        title = f"{where}{len(js)} new {FIELD_NAMES[cat]} job{'s' if len(js) > 1 else ''}"
+        body = js[0]["title"][:110] + (f" and {len(js) - 1} more" if len(js) > 1 else "")
+        c = f"('c_{cat}' in topics || 'c_any' in topics)"
+        cond = c if region in ("all", "federal") else f"('p_{region}' in topics || 'p_any' in topics) && {c}"
+        msgs.append({"condition": cond, "notification": {"title": title, "body": body},
+                     "android": {"priority": "high", "notification": {"channel_id": "new_jobs", "click_action": "OPEN_JOBS"}},
+                     "data": {"count": str(len(js)), "region": region, "cat": cat}})
+        print("APP ALERT:", cond, "|", title, "|", body)
     if DRY or not key: return
     try:
         from google.oauth2 import service_account
@@ -204,14 +281,34 @@ def push_public(new):
         info = json.loads(key)
         cred = service_account.Credentials.from_service_account_info(info, scopes=["https://www.googleapis.com/auth/firebase.messaging"])
         cred.refresh(Request())
-        msg = {"message": {"topic": "new_jobs", "notification": {"title": title, "body": body},
-                           "android": {"priority": "high", "notification": {"channel_id": "new_jobs", "click_action": "OPEN_JOBS"}},
-                           "data": {"count": str(len(new))}}}
-        req = urllib.request.Request(f"https://fcm.googleapis.com/v1/projects/{info['project_id']}/messages:send",
-                                     data=json.dumps(msg).encode(), method="POST",
-                                     headers={"Authorization": "Bearer " + cred.token, "Content-Type": "application/json"})
-        urllib.request.urlopen(req, timeout=30).read()
-    except Exception as e: print("  public push failed:", str(e)[:120])
+        for m in msgs: fcm_send(cred, info["project_id"], m)
+    except Exception as e: print("  app alert failed:", str(e)[:160])
+
+
+PLACE_NAMES = {"sindh": "Sindh", "punjab": "Punjab", "kpk": "KPK", "balochistan": "Balochistan", "ajkgb": "AJK & GB", "federal": "Federal", "all": "Pakistan"}
+FIELD_NAMES = {"law": "police & law", "tech": "NADRA & IT", "forces": "armed forces", "edu": "education", "health": "health",
+               "money": "bank & finance", "eng": "engineering", "gov": "government"}
+
+
+def add_details(jobs):
+    """Open the advert page of jobs not read yet and add last date, posts, education and the advert picture."""
+    todo = sorted((k for k, j in jobs.items() if not j.get("detailed") and j.get("tries", 0) < 3),
+                  key=lambda k: jobs[k]["first_seen"], reverse=True)[:DETAIL_LIMIT]
+    def one(k):
+        try: return k, read_details(jobs[k]["link"], fetch)
+        except Exception as e: return k, e
+    ok = 0
+    with concurrent.futures.ThreadPoolExecutor(6) as ex:
+        for k, d in ex.map(one, todo):
+            j = jobs[k]
+            if isinstance(d, Exception): j["tries"] = j.get("tries", 0) + 1; continue
+            j.update(d); j["detailed"] = True; j.pop("tries", None); ok += 1
+    print(f"details: {ok} of {len(todo)} advert pages read")
+
+
+def still_open(j, today, cutoff):
+    if j.get("deadline"): return j["deadline"] >= today
+    return (j.get("posted") or j["first_seen"][:10]) >= cutoff
 
 
 def main():
@@ -254,13 +351,15 @@ def main():
             report.append(f"ok   {name}: {'no jobs open' if empty else 'openings listed'}")
             continue
         listed, new = set(), 0
-        for link, text in posts:
+        for link, text, facts in posts:
             k = key(link); listed.add(k)
             title = clean(text, src); tk = key(re.sub(r"\W+", "", title.lower()))
             if k in state["seen"] or tk in state["titles"]:
-                state["seen"].setdefault(k, now); continue
+                state["seen"].setdefault(k, now)
+                if facts and k in jobs: jobs[k].update(facts)       # keep closing dates current
+                continue
             state["seen"][k] = now; state["titles"][tk] = now
-            jobs[k] = make_job(title, link, src, now); new += 1
+            jobs[k] = make_job(title, link, src, now, facts); new += 1
             if not first:
                 public.append(jobs[k])
                 if wants_alert(jobs[k]): fresh.append(jobs[k])
@@ -269,21 +368,29 @@ def main():
         status[name] = {"state": "ok", "note": f"{len(posts)} posts listed"}
         report.append(f"ok   {name}: {len(posts)} listed, {new} new" + (" (first run, no alerts)" if first else ""))
 
+    add_details(jobs)
+    today = time.strftime("%Y-%m-%d")
+    cutoff = time.strftime("%Y-%m-%d", time.localtime(time.time() - KEEP_DAYS * 86400))
+    live = {s["name"] for s in active if s.get("live") or s.get("start")}
+    names = {s["name"] for s in active}
+    state["jobs"] = {k: j for k, j in jobs.items() if j["source"] in names and
+                     (still_open(j, today, cutoff) if not (j["source"] in live and not j.get("deadline")) else True)}
+    by_name = {s["name"]: s for s in active}
+    for k, j in state["jobs"].items():                # keep older entries in step with the current sorting rules
+        j.update(classify(j["title"], by_name[j["source"]], j)); j["id"] = k
+        j["official"] = j.get("official") or (j["link"] if re.search(r"\.(gov|gob|gop)\.pk/", j["link"]) else None)
+        if not j["official"]: j.pop("official")
     print("\n".join(report))
+    fresh = [j for j in fresh if j.get("id") in state["jobs"] or j["source"] in {x["name"] for x in active if x.get("start")}]
+    public = [j for j in public if j.get("id") in state["jobs"]]
     for j in fresh[:12]:
         place = "Karachi / Sindh: " if j["region"] == "sindh" else ""
         notify(place + j["title"][:80], f"{j['title']}\n{j['source']}", j["link"], high=j["cat"] != "gov")
     if len(fresh) > 12: notify("More new jobs", f"{len(fresh) - 12} more new posts. Open the Job Watch app to see them.")
 
     push_public(public)
+    print("app alerts sent for", len(public), "new posts")
 
-    cutoff = time.strftime("%Y-%m-%d %H:%M", time.localtime(time.time() - KEEP_DAYS * 86400))
-    live = {s["name"] for s in active if s.get("live") or s.get("start")}
-    names = {s["name"] for s in active}
-    state["jobs"] = {k: j for k, j in jobs.items() if j["source"] in names and (j["source"] in live or j["first_seen"] > cutoff)}
-    by_name = {s["name"]: s for s in active}
-    for j in state["jobs"].values():                  # keep older entries in step with the current sorting rules
-        j.update(classify(j["title"], by_name[j["source"]]))
     if not DRY:
         OUT_FILE.parent.mkdir(exist_ok=True)
         out = sorted(state["jobs"].values(), key=lambda j: j["first_seen"], reverse=True)
