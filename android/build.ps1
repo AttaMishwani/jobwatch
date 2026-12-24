@@ -21,5 +21,5 @@ if (-not (Test-Path "$tools\sdk\platforms\android-36")) {
 "sdk.dir=$($tools -replace '\\','/')/sdk" | Out-File (Join-Path $PSScriptRoot "local.properties") -Encoding ascii
 
 Write-Log "Building ($Task)..."
-& gradle.bat --no-daemon --console=plain $Task 2>&1 | ForEach-Object { Write-Log "$_" }
+& gradle.bat --no-daemon --console=plain ($Task -split " ") 2>&1 | ForEach-Object { Write-Log "$_" }
 Write-Log "EXIT $LASTEXITCODE"
