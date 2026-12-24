@@ -311,6 +311,29 @@ def still_open(j, today, cutoff):
     return (j.get("posted") or j["first_seen"][:10]) >= cutoff
 
 
+def pc_jobs_to_alert(state, today):
+    """The PC check reads sites that block GitHub (NADRA, NCCIA, Sindh Police, PPSC ...) but has no Firebase key.
+    It publishes docs/jobs_pc.json; this GitHub run sends the app alerts for jobs in it that were not alerted yet.
+    The first time, it only records what is already there, so nobody gets alerts for old jobs."""
+    f = HERE / "docs" / "jobs_pc.json"
+    try: pc = json.loads(f.read_text(encoding="utf-8")).get("jobs", [])
+    except Exception: return []
+    first = "pc_alerted" not in state
+    done = state.setdefault("pc_alerted", {})
+    out = []
+    for j in pc:
+        k = j.get("id") or key(j["link"])
+        if k in done: continue
+        done[k] = today
+        if first or k in state["jobs"]: continue           # old, or already alerted as a GitHub job
+        if j.get("deadline") and j["deadline"] < today: continue
+        out.append(j)
+    cutoff = time.strftime("%Y-%m-%d", time.localtime(time.time() - 90 * 86400))
+    for k in [k for k, d in done.items() if d < cutoff]: del done[k]
+    print(f"PC list: {len(pc)} jobs, {len(out)} new for app alerts" + (" (first run, recorded only)" if first else ""))
+    return out
+
+
 def main():
     state = json.loads(STATE_FILE.read_text(encoding="utf-8")) if STATE_FILE.exists() else {}
     if state.get("v") != 3: state = {"v": 3, "jobs": {}, "seen": {}, "titles": {}, "fails": {}, "init": [], "snap": {}}
@@ -388,6 +411,7 @@ def main():
         notify(place + j["title"][:80], f"{j['title']}\n{j['source']}", j["link"], high=j["cat"] != "gov")
     if len(fresh) > 12: notify("More new jobs", f"{len(fresh) - 12} more new posts. Open the Job Watch app to see them.")
 
+    if not PC: public += pc_jobs_to_alert(state, today)
     push_public(public)
     print("app alerts sent for", len(public), "new posts")
 
