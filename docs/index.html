@@ -251,8 +251,9 @@ async function load() {
     } catch (e) {}
   }
   if (!jobs.length && data.jobs.length) return;
-  const td = today();
-  data = { jobs: jobs.filter(j => !j.deadline || j.deadline >= td), sources, updated };
+  const td = today(), seen = new Set();
+  const uniq = jobs.filter(j => { const k = jid(j); if (seen.has(k)) return false; seen.add(k); return true; });   // a job can be in both lists
+  data = { jobs: uniq.filter(j => !j.deadline || j.deadline >= td), sources, updated };
   byId = Object.fromEntries(data.jobs.map(j => [jid(j), j]));
   for (const id in keep) if (byId[id]) keep[id] = byId[id];      // keep saved copies current
   store.set("keep", keep);

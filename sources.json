@@ -113,14 +113,16 @@
    "ppsc": true,
    "live": true,
    "official": true,
-   "region": "punjab"
+   "region": "punjab",
+   "local_only": true
   },
   {
    "name": "Punjab Jobs Portal (official)",
    "url": "https://jobs.punjab.gov.pk/",
    "punjab": true,
    "official": true,
-   "region": "punjab"
+   "region": "punjab",
+   "local_only": true
   },
   {
    "name": "Balochistan Public Service Commission (official)",
