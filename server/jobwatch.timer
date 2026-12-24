@@ -1,0 +1,10 @@
+[Unit]
+Description=Run the Sarkari Naukri job check every 3 hours
+
+[Timer]
+OnCalendar=*-*-* 00/3:40:00
+Persistent=true
+RandomizedDelaySec=120
+
+[Install]
+WantedBy=timers.target

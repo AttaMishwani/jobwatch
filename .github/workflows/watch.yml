@@ -3,7 +3,12 @@ name: Job watch
 on:
   schedule:
     - cron: "11 */3 * * *"   # every 3 hours (UTC)
-  workflow_dispatch: {}      # lets you press "Run workflow" to test
+  workflow_dispatch:         # lets you press "Run workflow" to test
+    inputs:
+      test_alert:
+        description: "Only send a test alert to test builds of the app"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -28,8 +33,10 @@ jobs:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           FCM_SERVICE_ACCOUNT: ${{ secrets.FCM_SERVICE_ACCOUNT }}
           TZ: Asia/Karachi
+          TEST_ALERT: ${{ inputs.test_alert && '1' || '' }}
         run: python watch.py
       - name: Save what has been seen
+        if: ${{ !inputs.test_alert }}
         run: |
           git config user.name "jobwatch"
           git config user.email "jobwatch@users.noreply.github.com"

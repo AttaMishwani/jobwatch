@@ -48,6 +48,7 @@ public class App extends Application {
         want.add("p_" + (p.isEmpty() ? "any" : p));
         for (String c : cats.split(",")) { String v = clean(c); if (!v.isEmpty()) want.add("c_" + v); }
         if (want.size() == 1) want.add("c_any");
+        if (BuildConfig.DEBUG) want.add("debug_test");      // test builds also get the "send test alert" message
         Set<String> had = new HashSet<>(sp.getStringSet("topics", new HashSet<>()));
         sp.edit().putString("prov", prov).putString("cats", cats).putStringSet("topics", want).apply();
         if (!BuildConfig.HAS_FIREBASE) return;

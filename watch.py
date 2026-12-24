@@ -9,7 +9,7 @@ import concurrent.futures, hashlib, html, json, os, re, ssl, time
 import urllib.parse, urllib.request
 from html.parser import HTMLParser
 from pathlib import Path
-from details import read_details, EDU_LEVELS, levels
+from details import read_details, EDU_LEVELS, levels, official_image
 
 HERE = Path(__file__).parent
 PC = os.environ.get("LOCAL_ONLY") == "1"
@@ -334,7 +334,23 @@ def pc_jobs_to_alert(state, today):
     return out
 
 
+def send_test_alert():
+    """TEST_ALERT=1: send one message to test builds of the app only (topic debug_test), then stop."""
+    key = os.environ.get("FCM_SERVICE_ACCOUNT", "").strip()
+    if not key: print("TEST ALERT: no FCM_SERVICE_ACCOUNT secret, nothing sent"); return
+    from google.oauth2 import service_account
+    from google.auth.transport.requests import Request
+    info = json.loads(key)
+    cred = service_account.Credentials.from_service_account_info(info, scopes=["https://www.googleapis.com/auth/firebase.messaging"])
+    cred.refresh(Request())
+    fcm_send(cred, info["project_id"], {"topic": "debug_test",
+             "notification": {"title": "Sarkari Naukri test alert", "body": "Alerts work. Tap to open the app."},
+             "android": {"priority": "high", "notification": {"channel_id": "new_jobs", "click_action": "OPEN_JOBS"}}})
+    print("TEST ALERT: sent to test builds")
+
+
 def main():
+    if os.environ.get("TEST_ALERT") == "1": return send_test_alert()
     state = json.loads(STATE_FILE.read_text(encoding="utf-8")) if STATE_FILE.exists() else {}
     if state.get("v") != 3: state = {"v": 3, "jobs": {}, "seen": {}, "titles": {}, "fails": {}, "init": [], "snap": {}}
     now = time.strftime("%Y-%m-%d %H:%M")
@@ -402,6 +418,7 @@ def main():
     for k, j in state["jobs"].items():                # keep older entries in step with the current sorting rules
         j.update(classify(j["title"], by_name[j["source"]], j)); j["id"] = k
         j["official"] = j.get("official") or (j["link"] if re.search(r"\.(gov|gob|gop)\.pk/", j["link"]) else None)
+        if not official_image(j.get("image")): j.pop("image", None)      # only government-hosted advert pictures
         if not j["official"]: j.pop("official")
     print("\n".join(report))
     fresh = [j for j in fresh if j.get("id") in state["jobs"] or j["source"] in {x["name"] for x in active if x.get("start")}]

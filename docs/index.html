@@ -413,7 +413,7 @@ function renderJob(id) {
       ${on ? `<button data-act="applied" data-id="${esc(id)}">${m === "applied" ? t("notapplied") : t("applied")}</button>` : ""}
       <button data-act="${m === "hidden" ? "unhide" : "hide"}" data-id="${esc(id)}">${m === "hidden" ? t("unhide") : t("hide")}</button>
     </div>
-    ${j.image ? `<h3 class="grp">${t("advert")}</h3><a href="${esc(safe(j.image))}" target="_blank" rel="noopener"><img class="adimg" src="${esc(safe(j.image))}" alt="${esc(t("advert"))}" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('a').hidden=true"></a><p class="disc" style="text-align:start">${t("adnote")}</p>` : ""}
+    ${j.image && /\.(gov|gob|gop)\.pk$/i.test(new URL(safe(j.image), location.href).hostname) ? `<h3 class="grp">${t("advert")}</h3><a href="${esc(safe(j.image))}" target="_blank" rel="noopener"><img class="adimg" src="${esc(safe(j.image))}" alt="${esc(t("advert"))}" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('a').hidden=true"></a><p class="disc" style="text-align:start">${t("adnote")}</p>` : ""}
     <div class="card alert"><h2>${t("scamh")}</h2><p style="margin:0">${t("scam")}</p></div>
     <p class="disc">${t("disc")}</p>`;
 }

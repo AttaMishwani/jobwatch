@@ -1,0 +1,10 @@
+[Unit]
+Description=Sarkari Naukri job check (sites that block GitHub)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=jobwatch
+ExecStart=/opt/jobwatch/run.sh
+TimeoutStartSec=20min

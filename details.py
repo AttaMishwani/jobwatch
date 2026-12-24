@@ -186,7 +186,14 @@ def read_details(url, fetch):
     if not reader: return {}
     body = fetch(url, host != "www.njp.gov.pk")
     d = reader(body, url)
+    if not official_image(d.get("image")): d.pop("image", None)
     return {k: v for k, v in d.items() if v not in (None, "", [])}
+
+
+def official_image(u):
+    """Advert pictures on private job sites belong to those sites and the newspapers, so only government-hosted ones are kept."""
+    host = (urllib.parse.urlparse(u or "").hostname or "").lower()
+    return bool(re.search(r"\.(gov|gob|gop)\.pk$", host))
 
 
 if __name__ == "__main__":                               # quick check: python details.py <advert address>
