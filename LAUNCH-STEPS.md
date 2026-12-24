@@ -4,7 +4,11 @@ Work through these in order. Each step says what is already done and what only y
 
 ---
 
-## 1. Turn on app alerts and test them on a real phone
+## 1. Turn on app alerts and test them on a real phone: DONE (24 Dec 2026)
+
+The FCM_SERVICE_ACCOUNT secret is on GitHub, and the test alert arrived on a real phone (Infinix SMART 9)
+and on the emulator. To test again later, use **Run workflow** with the test alert box ticked.
+The steps below are kept for reference.
 
 Already done: the app signs up for alerts by province and field, the job checker sends them, and the
 "Run workflow" button has a **test alert** option that reaches only test builds of the app.
