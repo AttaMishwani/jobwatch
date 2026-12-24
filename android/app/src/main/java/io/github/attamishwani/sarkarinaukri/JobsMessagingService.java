@@ -31,7 +31,7 @@ public class JobsMessagingService extends FirebaseMessagingService {
     }
 
     @Override public void onNewToken(String token) {
-        // Topic messages need no server-side token list; re-joining the topic is enough.
-        if (BuildConfig.HAS_FIREBASE) com.google.firebase.messaging.FirebaseMessaging.getInstance().subscribeToTopic(App.TOPIC);
+        // Topic messages need no server-side token list; re-joining the chosen topics is enough.
+        App.resubscribe(this);
     }
 }

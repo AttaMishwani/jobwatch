@@ -4,5 +4,6 @@
     <string name="start_url" translatable="false">https://attamishwani.github.io/jobwatch/?source=app</string>
     <string name="channel_name">New jobs</string>
     <string name="channel_desc">A message when new government jobs are added</string>
+    <string name="alerts_updated">Job alerts updated for your choices</string>
     <string name="asset_statements" translatable="false">[{ \"relation\": [\"delegate_permission/common.handle_all_urls\"], \"target\": { \"namespace\": \"web\", \"site\": \"https://attamishwani.github.io\" } }]</string>
 </resources>

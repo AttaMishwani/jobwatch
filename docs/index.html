@@ -4,111 +4,240 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0a6640">
-<meta name="description" content="Pakistan government jobs from the National Jobs Portal, public service commissions, police, armed forces and departments, in one list.">
+<meta name="description" content="Pakistan government jobs with last dates, posts and education, from the National Jobs Portal, public service commissions, police, armed forces and departments.">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon.png">
 <title>Sarkari Naukri: Pakistan Govt Jobs</title>
 <style>
-  :root { --bg:#f3f5f4; --card:#fff; --line:#dfe5e2; --text:#15201b; --mute:#5c6b64; --brand:#0a6640; --brand2:#e3f2ea; --new:#c2410c; --newbg:#ffedd5; --tag:#eef1f0; --shadow:0 1px 2px rgba(0,0,0,.05); }
-  @media (prefers-color-scheme: dark) { :root { --bg:#0e1412; --card:#17201c; --line:#26332d; --text:#e7efeb; --mute:#97a8a0; --brand:#34c27f; --brand2:#163326; --new:#fdba74; --newbg:#43260f; --tag:#222d28; --shadow:none; } }
+  :root { --bg:#f3f5f4; --card:#fff; --line:#dfe5e2; --text:#15201b; --mute:#5c6b64; --brand:#0a6640; --brand2:#e3f2ea; --on:#fff;
+          --new:#c2410c; --newbg:#ffedd5; --warn:#b42318; --warnbg:#fee4e2; --tag:#eef1f0; --gold:#8a5a00; --goldbg:#fdf3d7; --shadow:0 1px 2px rgba(0,0,0,.05); }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0e1412; --card:#17201c; --line:#26332d; --text:#e7efeb; --mute:#97a8a0; --brand:#34c27f; --brand2:#163326; --on:#06150e;
+          --new:#fdba74; --newbg:#43260f; --warn:#fda29b; --warnbg:#3d1512; --tag:#222d28; --gold:#f5c66b; --goldbg:#3a2c0c; --shadow:none; } }
   * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
   html { color-scheme:light dark; }
-  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Naskh Arabic","Noto Nastaliq Urdu",sans-serif; }
+  [dir=rtl] body { line-height:1.7; }
   button, select, input { font:inherit; color:inherit; }
+  button { cursor:pointer; }
   :focus-visible { outline:2px solid var(--brand); outline-offset:2px; }
+  [hidden] { display:none !important; }
   .wrap { max-width:720px; margin:0 auto; }
   header { position:sticky; top:0; z-index:5; background:var(--brand); color:#fff; padding:calc(10px + env(safe-area-inset-top)) 16px 12px; }
   @media (prefers-color-scheme: dark) { header { background:#0b2a1d; } }
   .top { display:flex; align-items:center; justify-content:space-between; gap:12px; }
-  h1 { margin:0; font-size:20px; letter-spacing:.2px; }
+  h1 { margin:0; font-size:20px; }
   .sub { font-size:13px; opacity:.85; }
-  #refresh { background:rgba(255,255,255,.16); border:0; border-radius:10px; min-height:40px; padding:0 14px; color:#fff; }
+  .hbtn { background:rgba(255,255,255,.16); border:0; border-radius:10px; min-height:40px; padding:0 12px; color:#fff; font-size:14px; }
   .search { display:flex; gap:8px; margin-top:10px; }
   #q { flex:1; min-width:0; min-height:44px; border:0; border-radius:10px; padding:0 12px; background:#fff; color:#15201b; }
-  #prov { min-height:44px; border:0; border-radius:10px; padding:0 8px; background:#fff; color:#15201b; max-width:42%; }
+  #filt { min-height:44px; border:0; border-radius:10px; padding:0 12px; background:#fff; color:#15201b; display:flex; align-items:center; gap:6px; }
+  #filt b { background:var(--brand); color:#fff; border-radius:999px; font-size:12px; min-width:20px; padding:0 6px; }
   .chips { display:flex; gap:8px; overflow-x:auto; scrollbar-width:none; padding:10px 16px 4px; }
   .chips::-webkit-scrollbar { display:none; }
   .chip { flex:none; border:1px solid var(--line); background:var(--card); border-radius:999px; min-height:36px; padding:0 13px; font-size:14px; }
-  .chip.on { background:var(--brand); border-color:var(--brand); color:#fff; font-weight:600; }
-  @media (prefers-color-scheme: dark) { .chip.on { color:#06150e; } }
+  .chip.on { background:var(--brand); border-color:var(--brand); color:var(--on); font-weight:600; }
   main { padding:6px 16px calc(84px + env(safe-area-inset-bottom)); }
-  .count { color:var(--mute); font-size:13px; margin:6px 2px 10px; }
-  .job { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px; margin-bottom:10px; box-shadow:var(--shadow); }
-  .job a.t { color:var(--text); text-decoration:none; font-weight:650; display:block; overflow-wrap:anywhere; }
-  .tags { display:flex; flex-wrap:wrap; gap:6px; margin-top:8px; }
-  .tag { font-size:12px; padding:2px 9px; border-radius:999px; background:var(--tag); color:var(--text); }
+  .count { color:var(--mute); font-size:13px; margin:6px 2px 4px; }
+  h3.grp { font-size:13px; text-transform:uppercase; letter-spacing:.5px; color:var(--mute); margin:16px 2px 8px; }
+  [dir=rtl] h3.grp { letter-spacing:0; }
+  .job { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:12px 14px; margin-bottom:8px; box-shadow:var(--shadow); display:flex; gap:10px; }
+  .job .body { flex:1; min-width:0; }
+  .job .t { all:unset; display:block; font-weight:650; overflow-wrap:anywhere; cursor:pointer; text-align:start; }
+  .job.big .t { font-size:16.5px; }
+  .tags { display:flex; flex-wrap:wrap; gap:6px; margin-top:6px; }
+  .tag { font-size:12px; padding:2px 9px; border-radius:999px; background:var(--tag); color:var(--text); white-space:nowrap; }
   .tag.p { background:var(--brand2); color:var(--brand); font-weight:600; }
   .tag.n { background:var(--newbg); color:var(--new); font-weight:700; }
-  .meta { color:var(--mute); font-size:13px; margin-top:8px; overflow-wrap:anywhere; }
-  .acts { display:flex; gap:8px; margin-top:12px; }
-  .acts button, .acts a { flex:1; display:flex; align-items:center; justify-content:center; gap:6px; min-height:42px; border:1px solid var(--line); background:transparent; border-radius:10px; font-size:14px; color:var(--text); text-decoration:none; }
-  .acts .go { background:var(--brand); border-color:var(--brand); color:#fff; font-weight:600; }
-  @media (prefers-color-scheme: dark) { .acts .go { color:#06150e; } }
-  .acts button.on { color:var(--brand); border-color:var(--brand); font-weight:600; }
-  .empty { color:var(--mute); text-align:center; padding:48px 12px; }
+  .tag.w { background:var(--warnbg); color:var(--warn); font-weight:700; }
+  .tag.o { background:var(--goldbg); color:var(--gold); font-weight:700; }
+  .meta { color:var(--mute); font-size:13px; margin-top:6px; overflow-wrap:anywhere; }
+  .side { display:flex; flex-direction:column; gap:6px; }
+  .ib { width:42px; height:42px; border:1px solid var(--line); background:transparent; border-radius:10px; display:flex; align-items:center; justify-content:center; color:var(--mute); }
+  .ib.on { color:var(--brand); border-color:var(--brand); }
+  .ib svg { width:20px; height:20px; }
+  .empty { color:var(--mute); text-align:center; padding:40px 12px; }
   #more { width:100%; min-height:48px; border:1px solid var(--line); background:var(--card); border-radius:12px; margin-top:4px; }
   nav { position:fixed; left:0; right:0; bottom:0; z-index:6; background:var(--card); border-top:1px solid var(--line); padding-bottom:env(safe-area-inset-bottom); }
   nav .wrap { display:flex; }
-  nav button { flex:1; border:0; background:none; min-height:58px; font-size:13px; color:var(--mute); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; }
+  nav button { flex:1; border:0; background:none; min-height:58px; font-size:12.5px; color:var(--mute); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; position:relative; }
   nav button.on { color:var(--brand); font-weight:650; }
   nav svg { width:22px; height:22px; }
+  nav .dotn { position:absolute; top:8px; margin-left:22px; min-width:18px; height:18px; border-radius:9px; background:var(--new); color:#fff; font-size:11px; line-height:18px; padding:0 5px; }
   .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px; margin-bottom:12px; }
   .card h2 { font-size:17px; margin:0 0 8px; }
   .card p { margin:0 0 10px; }
   .card a { color:var(--brand); }
-  .note { border-left:4px solid var(--new); }
+  .note { border-inline-start:4px solid var(--new); }
+  .alert { border-inline-start:4px solid var(--warn); }
+  .banner { display:flex; align-items:center; gap:10px; background:var(--goldbg); color:var(--gold); border-radius:12px; padding:10px 12px; margin:8px 0; font-size:14px; font-weight:600; border:0; width:100%; text-align:start; }
   .src { display:flex; justify-content:space-between; gap:10px; padding:8px 0; border-bottom:1px solid var(--line); font-size:14px; }
   .src:last-child { border-bottom:0; }
-  .dot { display:inline-block; width:8px; height:8px; border-radius:50%; background:#22a06b; margin-right:8px; }
+  .dot { display:inline-block; width:8px; height:8px; border-radius:50%; background:#22a06b; margin-inline-end:8px; }
   .dot.fail { background:#e5484d; }
   .seg { display:flex; gap:8px; margin:6px 0 12px; }
   .seg button { flex:1; min-height:40px; border:1px solid var(--line); background:var(--card); border-radius:10px; }
   .seg button.on { border-color:var(--brand); color:var(--brand); font-weight:650; }
   .disc { font-size:12.5px; color:var(--mute); text-align:center; margin:14px 4px 0; }
-  .toast { position:fixed; left:50%; bottom:calc(76px + env(safe-area-inset-bottom)); transform:translateX(-50%); background:#15201b; color:#fff; padding:10px 16px; border-radius:10px; font-size:14px; opacity:0; transition:opacity .2s; pointer-events:none; }
+  .toast { position:fixed; left:50%; bottom:calc(76px + env(safe-area-inset-bottom)); transform:translateX(-50%); background:#15201b; color:#fff; padding:10px 16px; border-radius:10px; font-size:14px; opacity:0; transition:opacity .2s; pointer-events:none; z-index:20; max-width:90vw; }
   .toast.show { opacity:1; }
+  /* detail page */
+  .dhead { display:flex; align-items:center; gap:8px; margin:4px 0 10px; }
+  .back { min-height:40px; border:1px solid var(--line); background:var(--card); border-radius:10px; padding:0 12px; }
+  .dt { font-size:20px; margin:4px 0 8px; overflow-wrap:anywhere; }
+  .facts { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin:12px 0; }
+  .fact { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:10px 12px; min-width:0; }
+  .fact.wide { grid-column:1 / -1; }
+  .fact small { display:block; color:var(--mute); font-size:12px; }
+  .fact b { display:block; font-size:15px; overflow-wrap:anywhere; }
+  .fact.hot { border-color:var(--warn); }
+  .fact.hot b { color:var(--warn); }
+  .adimg { display:block; width:100%; border-radius:12px; border:1px solid var(--line); background:#fff; }
+  .btns { display:grid; gap:8px; margin:12px 0; }
+  .btns a, .btns button { display:flex; align-items:center; justify-content:center; gap:8px; min-height:48px; border:1px solid var(--line); background:var(--card); border-radius:12px; font-size:15px; color:var(--text); text-decoration:none; text-align:center; padding:0 12px; }
+  .btns .go { background:var(--brand); border-color:var(--brand); color:var(--on); font-weight:650; }
+  .btns .on { border-color:var(--brand); color:var(--brand); font-weight:650; }
+  .row2 { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+  /* sheets */
+  .sheet { position:fixed; inset:0; z-index:15; background:rgba(0,0,0,.45); display:flex; align-items:flex-end; justify-content:center; }
+  .sheet .in { background:var(--bg); width:100%; max-width:720px; max-height:92vh; overflow:auto; border-radius:18px 18px 0 0; padding:18px 16px calc(18px + env(safe-area-inset-bottom)); }
+  .sheet h2 { margin:0 0 4px; font-size:20px; }
+  .sheet .lead { color:var(--mute); margin:0 0 12px; font-size:14px; }
+  .sheet h4 { margin:16px 0 8px; font-size:14px; }
+  .opts { display:flex; flex-wrap:wrap; gap:8px; }
+  .opt { border:1px solid var(--line); background:var(--card); border-radius:999px; min-height:40px; padding:0 14px; font-size:14px; }
+  .opt.on { background:var(--brand); border-color:var(--brand); color:var(--on); font-weight:600; }
+  .sheet .done { width:100%; min-height:50px; border:0; border-radius:12px; background:var(--brand); color:var(--on); font-weight:700; margin-top:18px; font-size:16px; }
+  .sheet .skip { width:100%; min-height:44px; border:0; background:none; color:var(--mute); margin-top:6px; }
+  .pill { display:inline-flex; gap:4px; }
+  ul.tips { margin:0; padding-inline-start:20px; }
+  ul.tips li { margin-bottom:6px; }
 </style>
 </head>
 <body>
 <header><div class="wrap">
-  <div class="top"><div><h1>Sarkari Naukri</h1><div class="sub" id="sub">Pakistan government jobs</div></div><button id="refresh" aria-label="Refresh jobs">Refresh</button></div>
+  <div class="top"><div><h1 id="appname">Sarkari Naukri</h1><div class="sub" id="sub"></div></div>
+    <div class="pill"><button class="hbtn" id="lang" aria-label="Language">اردو</button><button class="hbtn" id="refresh"></button></div></div>
   <div class="search" id="searchrow">
-    <input id="q" type="search" placeholder="Search job, department, city" aria-label="Search jobs" enterkeyhint="search">
-    <select id="prov" aria-label="Province"></select>
+    <input id="q" type="search" enterkeyhint="search">
+    <button id="filt"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M7 12h10M10 18h4"/></svg><span id="filtl"></span><b id="filtn" hidden></b></button>
   </div>
 </div></header>
-<div class="wrap"><div class="chips" id="chips" role="toolbar" aria-label="Job field"></div></div>
+<div class="wrap"><div class="chips" id="chips" role="toolbar"></div></div>
 <main class="wrap" id="main"></main>
-<nav><div class="wrap">
-  <button data-tab="jobs" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/></svg>Jobs</button>
-  <button data-tab="saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12v18l-6-4-6 4z"/></svg>Saved</button>
-  <button data-tab="about"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>About</button>
-</div></nav>
+<nav><div class="wrap" id="nav"></div></nav>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div id="sheet"></div>
 <script>
 const $ = id => document.getElementById(id);
 const store = {
   get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch (e) { return d; } },
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
 };
-const CATS = [["all", "All jobs"], ["law", "Police & Law"], ["tech", "NADRA & IT"], ["forces", "Armed Forces"], ["edu", "Education"], ["health", "Health"], ["money", "Banks & Finance"], ["gov", "Other Govt"]];
-const PROVS = [["any", "All Pakistan"], ["federal", "Federal / Islamabad"], ["sindh", "Sindh"], ["punjab", "Punjab"], ["kpk", "Khyber Pakhtunkhwa"], ["balochistan", "Balochistan"], ["ajkgb", "AJK & Gilgit-Baltistan"], ["all", "Nationwide / not stated"]];
-const PLACE = Object.fromEntries(PROVS);
-PLACE.all = "Pakistan";
-const CATNAME = Object.fromEntries(CATS);
-const PAGE = 30;
-const nowPk = () => new Date(Date.now() + 5 * 3600e3).toISOString().slice(0, 16).replace("T", " ");
+const params = new URLSearchParams(location.search);
+if (params.get("source") === "app") store.set("inApp", true);
+const IN_APP = store.get("inApp", false) || document.referrer.startsWith("android-app://");
+
+/* ---------- words in both languages ---------- */
+const T = {
+  en: {
+    appname: "Sarkari Naukri", tagline: "Pakistan government jobs", refresh: "Refresh", search: "Search job, department, city", filters: "Filters",
+    foryou: "For you", all: "All jobs", saved: "Saved", more: "More",
+    jobs: n => `${n} jobs`, open: n => `${n} open jobs`, updated: t => `updated ${t}`, newsince: n => `${n} new since your last visit`,
+    today: "today", yesterday: "yesterday", daysago: n => `${n} days ago`,
+    g_closing: "Closing soon", g_today: "New today", g_week: "This week", g_older: "Earlier", g_later: "Later", g_nodate: "Last date not given",
+    closes0: "Closes today", closes1: "Closes tomorrow", closesn: n => `${n} days left`, closed: "Closed", lastdate: "Last date",
+    official: "Official", isnew: "NEW", seats: n => `${n} seat${n > 1 ? "s" : ""}`,
+    c_all: "All fields", c_law: "Police & Law", c_tech: "NADRA & IT", c_forces: "Armed Forces", c_edu: "Education", c_health: "Health", c_money: "Banks & Finance", c_eng: "Engineering", c_gov: "Other Govt",
+    p_any: "All Pakistan", p_federal: "Federal / Islamabad", p_sindh: "Sindh", p_punjab: "Punjab", p_kpk: "Khyber Pakhtunkhwa", p_balochistan: "Balochistan", p_ajkgb: "AJK & Gilgit-Baltistan", p_all: "Pakistan",
+    e_any: "Any education", e_primary: "Primary", e_middle: "Middle", e_matric: "Matric", e_inter: "Inter / FA / FSc", e_bachelor: "Bachelor", e_master: "Master", e_phd: "PhD",
+    s_new: "Newest first", s_close: "Closing soonest", sort: "Sort", province: "Province", education: "My education", fields: "Fields", onlyofficial: "Official sources only", withdate: "Only jobs with a last date",
+    apply: "Apply / official page", viewad: "View original advert", save: "Save", unsave: "Saved", share: "Share", remind: "Add reminder to calendar", applied: "I applied", notapplied: "Not applied yet", hide: "Hide", unhide: "Show again",
+    back: "Back", posts: "Posts", bps: "Pay scale", edu: "Education", age: "Age limit", place: "Location", dept: "Department", paper: "Newspaper", posted: "Advert date", found: "Found", source: "Source", vacancies: "Vacancies",
+    advert: "Advert picture", adnote: "Tap the picture to open it full size. If the last date is not shown above, read it in the advert.",
+    scamh: "Stay safe", scam: "Real government jobs never ask you to pay money to a person, agent or WhatsApp number. Pay fees only as written in the official advert, through a bank or the official website.",
+    gone: "This job is closed or was removed from the source.", nodata: "Jobs could not be loaded. Check your internet and tap Refresh.", nomatch: "No jobs match. Try fewer filters.",
+    fy_empty: "No open jobs match your choices right now. Change your choices or look at All jobs.", editprefs: "Change my choices",
+    banner: n => `${n} saved job${n > 1 ? "s" : ""} close${n > 1 ? "" : "s"} within 3 days`,
+    disc: "Independent app, not run by the Government of Pakistan. Always confirm details on the official advert.",
+    s_saved: "Saved", s_applied: "Applied", s_hidden: "Hidden", e_saved: "Tap the bookmark on any job to keep it here. Saved jobs stay on your phone, even offline.", e_applied: "Jobs you mark as applied appear here.", e_hidden: "No hidden jobs.",
+    setup_t: "Find your jobs", setup_l: "Tell us what you are looking for. You can change this anytime in More.", setup_p: "Where do you want to work?", setup_e: "Your highest education", setup_f: "Which fields? (pick any)", setup_go: "Show my jobs", setup_skip: "Skip, show all jobs",
+    alerts_h: "Job alerts", alerts_p: "The app sends a notification when new jobs match your province and fields. You can turn alerts off in your phone settings for this app.", alerts_web: "Alerts work in the Android app.",
+    settings: "Settings", language: "Language", compact: "Compact list", prep: "Test preparation and official sites", howto: "How to apply safely",
+    tips: ["Read the full advert: last date, age limit, domicile and required documents.", "Apply only on the official website or the address in the advert.", "Keep copies of your CNIC, domicile, degrees and photos ready.", "Pay fees only through the bank or method written in the advert.", "Note your application number and save the receipt."],
+    notgov: "Not a government app", notgov_p: "Sarkari Naukri is an independent app. It is not affiliated with, endorsed by or run by the Government of Pakistan or any department. Jobs are collected from the public websites listed below.",
+    sources: (a, b) => `Sources (${a} of ${b} working)`, coverage: "Coverage note: few Khyber Pakhtunkhwa adverts are available right now. More sources are being added.",
+    privacy: "Privacy", privacy_p: "No account, no tracking, no ads. Saved jobs and your choices stay on your phone.", readpolicy: "Read the privacy policy",
+    toast_saved: "Saved", toast_unsaved: "Removed from saved", toast_hidden: "Hidden. Find it under Saved, Hidden", toast_updated: "Job list updated", toast_prefs: "Your choices are saved",
+    titles_note: "", refreshing: "Refreshing"
+  },
+  ur: {
+    appname: "سرکاری نوکری", tagline: "پاکستان کی سرکاری نوکریاں", refresh: "تازہ کریں", search: "نوکری، محکمہ یا شہر تلاش کریں", filters: "فلٹر",
+    foryou: "آپ کے لیے", all: "تمام نوکریاں", saved: "محفوظ", more: "مزید",
+    jobs: n => `${n} نوکریاں`, open: n => `${n} کھلی نوکریاں`, updated: t => `اپ ڈیٹ ${t}`, newsince: n => `پچھلی بار کے بعد ${n} نئی`,
+    today: "آج", yesterday: "کل", daysago: n => `${n} دن پہلے`,
+    g_closing: "جلد بند ہونے والی", g_today: "آج کی نئی", g_week: "اس ہفتے", g_older: "پہلے کی", g_later: "بعد میں", g_nodate: "آخری تاریخ درج نہیں",
+    closes0: "آج آخری دن", closes1: "کل آخری دن", closesn: n => `${n} دن باقی`, closed: "بند", lastdate: "آخری تاریخ",
+    official: "سرکاری", isnew: "نئی", seats: n => `${n} آسامیاں`,
+    c_all: "تمام شعبے", c_law: "پولیس اور قانون", c_tech: "نادرا اور آئی ٹی", c_forces: "مسلح افواج", c_edu: "تعلیم", c_health: "صحت", c_money: "بینک اور مالیات", c_eng: "انجینئرنگ", c_gov: "دیگر سرکاری",
+    p_any: "پورا پاکستان", p_federal: "وفاقی / اسلام آباد", p_sindh: "سندھ", p_punjab: "پنجاب", p_kpk: "خیبر پختونخوا", p_balochistan: "بلوچستان", p_ajkgb: "آزاد کشمیر اور گلگت بلتستان", p_all: "پاکستان",
+    e_any: "کوئی بھی تعلیم", e_primary: "پرائمری", e_middle: "مڈل", e_matric: "میٹرک", e_inter: "انٹر / ایف اے / ایف ایس سی", e_bachelor: "بیچلر", e_master: "ماسٹر", e_phd: "پی ایچ ڈی",
+    s_new: "نئی پہلے", s_close: "جلد بند ہونے والی پہلے", sort: "ترتیب", province: "صوبہ", education: "میری تعلیم", fields: "شعبے", onlyofficial: "صرف سرکاری ذرائع", withdate: "صرف آخری تاریخ والی نوکریاں",
+    apply: "درخواست / سرکاری صفحہ", viewad: "اصل اشتہار دیکھیں", save: "محفوظ کریں", unsave: "محفوظ ہے", share: "شیئر کریں", remind: "کیلنڈر میں یاد دہانی لگائیں", applied: "میں نے درخواست دے دی", notapplied: "ابھی درخواست نہیں دی", hide: "چھپائیں", unhide: "دوبارہ دکھائیں",
+    back: "واپس", posts: "عہدے", bps: "اسکیل", edu: "تعلیم", age: "عمر کی حد", place: "مقام", dept: "محکمہ", paper: "اخبار", posted: "اشتہار کی تاریخ", found: "ملی", source: "ذریعہ", vacancies: "آسامیاں",
+    advert: "اشتہار کی تصویر", adnote: "پوری تصویر دیکھنے کے لیے اس پر ٹیپ کریں۔ اگر اوپر آخری تاریخ نہیں ہے تو اشتہار میں دیکھیں۔",
+    scamh: "محتاط رہیں", scam: "اصل سرکاری نوکری کے لیے کبھی کسی شخص، ایجنٹ یا واٹس ایپ نمبر کو پیسے نہیں دیے جاتے۔ فیس صرف سرکاری اشتہار میں لکھے طریقے سے، بینک یا سرکاری ویب سائٹ کے ذریعے جمع کریں۔",
+    gone: "یہ نوکری بند ہو چکی ہے یا ذریعے سے ہٹا دی گئی ہے۔", nodata: "نوکریاں لوڈ نہیں ہو سکیں۔ انٹرنیٹ چیک کریں اور تازہ کریں دبائیں۔", nomatch: "کوئی نوکری نہیں ملی۔ فلٹر کم کریں۔",
+    fy_empty: "ابھی آپ کی پسند کے مطابق کوئی کھلی نوکری نہیں۔ اپنی پسند بدلیں یا تمام نوکریاں دیکھیں۔", editprefs: "اپنی پسند بدلیں",
+    banner: n => `${n} محفوظ نوکریاں 3 دن میں بند ہو رہی ہیں`,
+    disc: "یہ آزاد ایپ ہے، حکومت پاکستان کی نہیں۔ درخواست سے پہلے سرکاری اشتہار ضرور دیکھیں۔",
+    s_saved: "محفوظ", s_applied: "درخواست دی", s_hidden: "چھپی ہوئی", e_saved: "کسی بھی نوکری پر نشان دبا کر اسے یہاں محفوظ کریں۔ محفوظ نوکریاں فون پر رہتی ہیں، انٹرنیٹ کے بغیر بھی۔", e_applied: "جن نوکریوں پر آپ درخواست دے دیں وہ یہاں آئیں گی۔", e_hidden: "کوئی چھپی ہوئی نوکری نہیں۔",
+    setup_t: "اپنی نوکریاں تلاش کریں", setup_l: "بتائیں آپ کیا ڈھونڈ رہے ہیں۔ یہ بعد میں 'مزید' میں بدل سکتے ہیں۔", setup_p: "آپ کہاں کام کرنا چاہتے ہیں؟", setup_e: "آپ کی سب سے زیادہ تعلیم", setup_f: "کون سے شعبے؟ (کوئی بھی چنیں)", setup_go: "میری نوکریاں دکھائیں", setup_skip: "چھوڑیں، سب نوکریاں دکھائیں",
+    alerts_h: "نوکری کے الرٹ", alerts_p: "جب آپ کے صوبے اور شعبے کی نئی نوکری آئے تو ایپ اطلاع بھیجتی ہے۔ الرٹ فون کی سیٹنگز میں بند کیے جا سکتے ہیں۔", alerts_web: "الرٹ اینڈرائیڈ ایپ میں کام کرتے ہیں۔",
+    settings: "سیٹنگز", language: "زبان", compact: "مختصر فہرست", prep: "ٹیسٹ کی تیاری اور سرکاری ویب سائٹس", howto: "محفوظ طریقے سے درخواست کیسے دیں",
+    tips: ["پورا اشتہار پڑھیں: آخری تاریخ، عمر کی حد، ڈومیسائل اور ضروری کاغذات۔", "درخواست صرف سرکاری ویب سائٹ یا اشتہار میں دیے پتے پر دیں۔", "شناختی کارڈ، ڈومیسائل، ڈگریوں اور تصاویر کی کاپیاں تیار رکھیں۔", "فیس صرف اشتہار میں لکھے بینک یا طریقے سے جمع کریں۔", "اپنا درخواست نمبر نوٹ کریں اور رسید سنبھال کر رکھیں۔"],
+    notgov: "یہ سرکاری ایپ نہیں", notgov_p: "سرکاری نوکری ایک آزاد ایپ ہے۔ اس کا حکومت پاکستان یا کسی محکمے سے کوئی تعلق نہیں۔ نوکریاں نیچے دی گئی عوامی ویب سائٹس سے جمع کی جاتی ہیں۔",
+    sources: (a, b) => `ذرائع (${b} میں سے ${a} کام کر رہے ہیں)`, coverage: "نوٹ: ابھی خیبر پختونخوا کے اشتہار کم دستیاب ہیں۔ مزید ذرائع شامل کیے جا رہے ہیں۔",
+    privacy: "پرائیویسی", privacy_p: "نہ اکاؤنٹ، نہ ٹریکنگ، نہ اشتہارات۔ محفوظ نوکریاں اور آپ کی پسند آپ کے فون پر رہتی ہیں۔", readpolicy: "پرائیویسی پالیسی پڑھیں",
+    toast_saved: "محفوظ ہو گئی", toast_unsaved: "محفوظ سے ہٹا دی", toast_hidden: "چھپا دی۔ محفوظ میں 'چھپی ہوئی' میں ملے گی", toast_updated: "فہرست اپ ڈیٹ ہو گئی", toast_prefs: "آپ کی پسند محفوظ ہو گئی",
+    titles_note: "نوکریوں کے نام اصل اشتہار کی زبان میں دکھائے جاتے ہیں۔", refreshing: "تازہ ہو رہا ہے"
+  }
+};
+let lang = store.get("lang", "en");
+const t = (k, ...a) => { const v = T[lang][k] ?? T.en[k]; return typeof v === "function" ? v(...a) : v; };
+
+const CATS = ["all", "law", "tech", "forces", "edu", "health", "money", "eng", "gov"];
+const PROVS = ["any", "federal", "sindh", "punjab", "kpk", "balochistan", "ajkgb"];
+const EDUS = ["any", "primary", "middle", "matric", "inter", "bachelor", "master", "phd"];
+const RANK = Object.fromEntries(EDUS.slice(1).map((e, i) => [e, i]));
+const OFFICIAL_SITES = [
+  ["Federal Public Service Commission (FPSC)", "https://www.fpsc.gov.pk/"], ["Punjab Public Service Commission (PPSC)", "https://www.ppsc.gop.pk/"],
+  ["Sindh Public Service Commission (SPSC)", "https://spsc.gov.pk/"], ["KP Public Service Commission (KPPSC)", "https://www.kppsc.gov.pk/"],
+  ["Balochistan Public Service Commission (BPSC)", "https://bpsc.gob.pk/"], ["National Jobs Portal", "https://www.njp.gov.pk/"],
+  ["Punjab Jobs Portal", "https://jobs.punjab.gov.pk/"], ["National Testing Service (NTS)", "https://www.nts.org.pk/"], ["Pakistan Testing Service (PTS)", "https://pts.org.pk/"]];
+const PAGE = 40;
+const pkNow = () => new Date(Date.now() + 5 * 3600e3);
+const today = () => pkNow().toISOString().slice(0, 10);
+const nowStamp = () => pkNow().toISOString().slice(0, 16).replace("T", " ");
 const lastVisit = store.get("lastVisit", "");
-const marks = store.get("marks", {});
-let data = { jobs: [], sources: {}, updated: "" }, tab = "jobs", cat = store.get("cat", "all"), prov = store.get("prov", "any"), savedView = "saved", shown = PAGE;
+const marks = store.get("marks", {});            // id -> saved | applied | hidden
+const keep = store.get("keep", {});              // id -> job copy, so saved jobs work offline and after they close
+let prefs = store.get("prefs", null);            // {prov, edu, cats[]}
+let opts = Object.assign({ prov: "any", edu: "any", cat: "all", sort: "new", official: false, dated: false, compact: true }, store.get("opts", {}));
+let data = { jobs: [], sources: {}, updated: "" }, tab = prefs ? "foryou" : "all", savedView = "saved", shown = PAGE, byId = {};
 
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => "&#" + c.charCodeAt(0) + ";");
-const safe = u => /^https?:\/\//i.test(u) ? u : "#";
+const safe = u => /^https?:\/\//i.test(u || "") ? u : "#";
+const jid = j => j.id || j.link;
 const isNew = j => lastVisit && j.first_seen > lastVisit;
-const nice = d => { const t = new Date(d.replace(" ", "T") + ":00+05:00"); const days = Math.floor((Date.now() - t) / 864e5); return days <= 0 ? "today" : days === 1 ? "yesterday" : days < 30 ? days + " days ago" : d.slice(0, 10); };
+const daysLeft = j => j.deadline ? Math.round((Date.parse(j.deadline) - Date.parse(today())) / 864e5) : null;
+const isOfficial = j => !!(j.official || j.official_src);
+const ago = d => { const days = Math.floor((Date.parse(today()) - Date.parse(d.slice(0, 10))) / 864e5); return days <= 0 ? t("today") : days === 1 ? t("yesterday") : t("daysago", days); };
+const fmtDate = d => { try { return new Date(d + "T00:00:00").toLocaleDateString(lang === "ur" ? "ur-PK" : "en-GB", { day: "numeric", month: "short", year: "numeric" }); } catch (e) { return d; } };
+const fitsEdu = (j, e) => e === "any" || !j.edu || !j.edu.length || j.edu.some(x => RANK[x] <= RANK[e]);
+const eduText = j => (j.edu || []).map(e => t("e_" + e)).join(", ");
 
-function toast(msg) { const t = $("toast"); t.textContent = msg; t.classList.add("show"); clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove("show"), 1800); }
+function toast(msg) { const el = $("toast"); el.textContent = msg; el.classList.add("show"); clearTimeout(toast.h); toast.h = setTimeout(() => el.classList.remove("show"), 2000); }
 
 async function load() {
   const jobs = [], sources = {}; let updated = "";
@@ -122,111 +251,299 @@ async function load() {
     } catch (e) {}
   }
   if (!jobs.length && data.jobs.length) return;
-  jobs.sort((a, b) => b.first_seen.slice(0, 10).localeCompare(a.first_seen.slice(0, 10)) || (a.cat === "gov") - (b.cat === "gov"));
-  data = { jobs, sources, updated };
-  render();
+  const td = today();
+  data = { jobs: jobs.filter(j => !j.deadline || j.deadline >= td), sources, updated };
+  byId = Object.fromEntries(data.jobs.map(j => [jid(j), j]));
+  for (const id in keep) if (byId[id]) keep[id] = byId[id];      // keep saved copies current
+  store.set("keep", keep);
+  route();
 }
 
-function visible(j) {
-  if (marks[j.link] === "hidden") return false;
-  if (cat !== "all" && j.cat !== cat) return false;
-  if (prov !== "any" && j.region !== prov) return false;
+/* ---------- lists ---------- */
+function matches(j, o) {
+  if (marks[jid(j)] === "hidden") return false;
+  if (o.cats && o.cats.length && !o.cats.includes("all") && !o.cats.includes(j.cat)) return false;
+  if (o.prov !== "any" && !(j.region === o.prov || (o.forYou && (j.region === "all" || j.region === "federal")))) return false;
+  if (!fitsEdu(j, o.edu)) return false;
+  if (o.official && !isOfficial(j)) return false;
+  if (o.dated && !j.deadline) return false;
   return true;
 }
 function searchHit(j) {
   const words = $("q").value.toLowerCase().split(/\s+/).filter(Boolean);
-  const hay = (j.title + " " + j.source + " " + (PLACE[j.region] || "")).toLowerCase();
+  if (!words.length) return true;
+  const hay = [j.title, j.source, j.posts, j.dept, j.place, t("p_" + j.region), t("c_" + j.cat)].join(" ").toLowerCase();
   return words.every(w => hay.includes(w));
 }
+function sorted(list) {
+  if (opts.sort === "close") return list.slice().sort((a, b) => (a.deadline || "9999").localeCompare(b.deadline || "9999") || b.first_seen.localeCompare(a.first_seen));
+  return list.slice().sort((a, b) => b.first_seen.slice(0, 10).localeCompare(a.first_seen.slice(0, 10)) || isOfficial(b) - isOfficial(a) || (a.deadline || "9999").localeCompare(b.deadline || "9999"));
+}
+function groupOf(j) {
+  if (opts.sort === "close") { const d = daysLeft(j); return d === null ? "g_nodate" : d <= 3 ? "g_closing" : d <= 7 ? "g_week" : "g_later"; }
+  const age = Math.floor((Date.parse(today()) - Date.parse(j.first_seen.slice(0, 10))) / 864e5);
+  return age <= 0 ? "g_today" : age <= 7 ? "g_week" : "g_older";
+}
 
+const ICON = {
+  save: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12v18l-6-4-6 4z"/></svg>',
+  saved: '<svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2"><path d="M6 3h12v18l-6-4-6 4z"/></svg>',
+  share: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>'
+};
+
+function dueTag(j) {
+  const d = daysLeft(j);
+  if (d === null) return "";
+  if (d < 0) return `<span class="tag w">${t("closed")}</span>`;
+  if (d <= 3) return `<span class="tag w">${d === 0 ? t("closes0") : d === 1 ? t("closes1") : t("closesn", d)}</span>`;
+  return `<span class="tag">${t("lastdate")} ${esc(fmtDate(j.deadline))}</span>`;
+}
 function card(j) {
-  const m = marks[j.link];
-  return `<article class="job">
-    <a class="t" href="${esc(safe(j.link))}" target="_blank" rel="noopener">${esc(j.title)}</a>
-    <div class="tags">${isNew(j) ? '<span class="tag n">NEW</span>' : ""}<span class="tag p">${esc(PLACE[j.region] || "Pakistan")}</span><span class="tag">${esc(CATNAME[j.cat] || "Government")}</span></div>
-    <div class="meta">From ${esc(j.source)} · found ${esc(nice(j.first_seen))}</div>
-    <div class="acts">
-      <a class="go" href="${esc(safe(j.link))}" target="_blank" rel="noopener">View advert</a>
-      <button data-act="save" data-l="${esc(j.link)}" class="${m === "saved" || m === "applied" ? "on" : ""}" aria-pressed="${m === "saved" || m === "applied"}">${m === "applied" ? "Applied" : m === "saved" ? "Saved" : "Save"}</button>
-      <button data-act="share" data-l="${esc(j.link)}">Share</button>
+  const id = jid(j), m = marks[id], on = m === "saved" || m === "applied";
+  const bits = [j.place || t("p_" + j.region), j.bps, j.seats ? t("seats", j.seats) : "", eduText(j)].filter(Boolean);
+  return `<article class="job ${opts.compact ? "" : "big"}">
+    <div class="body">
+      <button class="t" data-open="${esc(id)}">${esc(j.title)}</button>
+      <div class="tags">${isOfficial(j) ? `<span class="tag o">✓ ${t("official")}</span>` : ""}${isNew(j) ? `<span class="tag n">${t("isnew")}</span>` : ""}${dueTag(j)}<span class="tag p">${esc(t("c_" + j.cat))}</span></div>
+      <div class="meta">${esc(bits.join(" · "))}</div>
+      ${opts.compact ? "" : `<div class="meta">${esc(j.source)} · ${t("found")} ${esc(ago(j.first_seen))}</div>`}
+    </div>
+    <div class="side">
+      <button class="ib ${on ? "on" : ""}" data-act="save" data-id="${esc(id)}" aria-pressed="${on}" aria-label="${t("save")}">${on ? ICON.saved : ICON.save}</button>
+      <button class="ib" data-act="share" data-id="${esc(id)}" aria-label="${t("share")}">${ICON.share}</button>
     </div></article>`;
 }
-
-function renderJobs() {
-  $("chips").hidden = false; $("searchrow").hidden = false;
-  const base = data.jobs.filter(j => marks[j.link] !== "hidden" && (prov === "any" || j.region === prov));
-  $("chips").innerHTML = CATS.map(([k, l]) => `<button class="chip ${cat === k ? "on" : ""}" aria-pressed="${cat === k}" data-cat="${k}">${l} ${base.filter(j => k === "all" || j.cat === k).length}</button>`).join("");
-  const list = data.jobs.filter(j => visible(j) && searchHit(j));
-  const fresh = list.filter(isNew).length;
-  $("main").innerHTML = (data.jobs.length ? `<div class="count">${list.length} jobs${fresh ? `, ${fresh} new since your last visit` : ""}</div>` : "")
-    + (list.slice(0, shown).map(card).join("") || `<div class="empty">${data.jobs.length ? "No jobs match. Try another field or province." : "Jobs could not be loaded. Check your internet and tap Refresh."}</div>`)
-    + (list.length > shown ? '<button id="more">Show more jobs</button>' : "")
-    + '<p class="disc">Independent app, not run by the Government of Pakistan. Always confirm details on the official advert.</p>';
-}
-
-function renderSaved() {
-  $("chips").hidden = true; $("searchrow").hidden = true;
-  const want = savedView === "hidden" ? ["hidden"] : savedView === "applied" ? ["applied"] : ["saved", "applied"];
-  const list = data.jobs.filter(j => want.includes(marks[j.link]));
-  $("main").innerHTML = `<div class="seg">${[["saved", "Saved"], ["applied", "Applied"], ["hidden", "Hidden"]].map(([k, l]) => `<button data-seg="${k}" class="${savedView === k ? "on" : ""}">${l}</button>`).join("")}</div>`
-    + (list.map(j => card(j).replace("</article>", `<div class="acts">${savedView === "hidden" ? `<button data-act="unhide" data-l="${esc(j.link)}">Show again</button>` : `<button data-act="applied" data-l="${esc(j.link)}">${marks[j.link] === "applied" ? "Not applied yet" : "I applied"}</button><button data-act="hide" data-l="${esc(j.link)}">Hide</button>`}</div></article>`)).join("")
-    || `<div class="empty">${savedView === "hidden" ? "No hidden jobs." : savedView === "applied" ? "Jobs you mark as applied appear here." : "Tap Save on any job to keep it here."}</div>`);
-}
-
-function renderAbout() {
-  $("chips").hidden = true; $("searchrow").hidden = true;
-  const names = Object.keys(data.sources), bad = names.filter(n => data.sources[n].state === "fail").length;
-  $("main").innerHTML = `
-    <div class="card note"><h2>Not a government app</h2>
-      <p>Sarkari Naukri is an independent app. It is not affiliated with, endorsed by or run by the Government of Pakistan or any government department.</p>
-      <p>Jobs are collected from public websites listed below, such as the National Jobs Portal (njp.gov.pk) and the Sindh Public Service Commission (spsc.gov.pk). Always read the official advertisement before applying.</p>
-      <p><b>We never ask for money.</b> Real government jobs do not need a fee paid to anyone who contacts you. Only pay fees shown in the official advert, through the official channel.</p></div>
-    <div class="card"><h2>How it works</h2>
-      <p>The list is checked every 3 hours. Tap a job to open the original advert. Save jobs to keep them, share them on WhatsApp, and mark the ones you applied for.</p>
-      <p>New-job notifications can be turned on or off in your phone's settings for this app.</p></div>
-    <div class="card"><h2>Sources (${names.length - bad} of ${names.length} working)</h2>
-      ${names.map(n => `<div class="src"><span><span class="dot ${data.sources[n].state === "fail" ? "fail" : ""}"></span>${esc(n)}</span></div>`).join("") || "<p>Loading.</p>"}</div>
-    <div class="card"><h2>Privacy</h2><p>No account, no tracking, no ads. Saved jobs stay on your phone. <a href="privacy.html">Read the privacy policy</a>.</p></div>`;
-}
-
-function render() {
-  $("sub").textContent = data.updated ? `${data.jobs.length} jobs · updated ${nice(data.updated)}` : "Pakistan government jobs";
-  document.querySelectorAll("nav button").forEach(b => b.classList.toggle("on", b.dataset.tab === tab));
-  ({ jobs: renderJobs, saved: renderSaved, about: renderAbout })[tab]();
-}
-
-function setMark(link, val) {
-  if (marks[link] === val || val === null) delete marks[link]; else marks[link] = val;
-  store.set("marks", marks);
-}
-
-$("prov").innerHTML = PROVS.map(([k, l]) => `<option value="${k}">${l}</option>`).join("");
-$("prov").value = prov;
-$("prov").onchange = () => { prov = $("prov").value; store.set("prov", prov); shown = PAGE; render(); };
-$("chips").onclick = e => { const b = e.target.closest("[data-cat]"); if (b) { cat = b.dataset.cat; store.set("cat", cat); shown = PAGE; render(); } };
-$("q").oninput = () => { shown = PAGE; render(); };
-$("refresh").onclick = async () => { $("sub").textContent = "Refreshing"; await load(); toast("Job list updated"); };
-document.querySelector("nav").onclick = e => { const b = e.target.closest("[data-tab]"); if (b) { tab = b.dataset.tab; shown = PAGE; render(); window.scrollTo(0, 0); } };
-$("main").onclick = async e => {
-  if (e.target.id === "more") { shown += PAGE; render(); return; }
-  const s = e.target.closest("[data-seg]"); if (s) { savedView = s.dataset.seg; render(); return; }
-  const b = e.target.closest("button[data-act]"); if (!b) return;
-  const link = b.dataset.l, job = data.jobs.find(j => j.link === link), m = marks[link];
-  if (b.dataset.act === "save") { setMark(link, m === "saved" || m === "applied" ? null : "saved"); toast(marks[link] ? "Saved" : "Removed from saved"); }
-  if (b.dataset.act === "applied") setMark(link, m === "applied" ? "saved" : "applied");
-  if (b.dataset.act === "hide") { setMark(link, "hidden"); toast("Hidden. Find it under Saved > Hidden"); }
-  if (b.dataset.act === "unhide") setMark(link, null);
-  if (b.dataset.act === "share" && job) {
-    const text = `${job.title}\n${job.link}\n\nFound on Sarkari Naukri`;
-    try { if (navigator.share) await navigator.share({ title: job.title, text, url: job.link }); else location.href = "https://wa.me/?text=" + encodeURIComponent(text); }
-    catch (err) {}
-    return;
+function listHtml(list, grouped = true) {
+  let html = "", last = "";
+  for (const j of list.slice(0, shown)) {
+    if (grouped) { const g = groupOf(j); if (g !== last) { html += `<h3 class="grp">${t(g)}</h3>`; last = g; } }
+    html += card(j);
   }
-  render();
-};
-load().then(() => store.set("lastVisit", nowPk()));
+  if (list.length > shown) html += `<button id="more">${lang === "ur" ? "مزید دکھائیں" : "Show more jobs"}</button>`;
+  return html;
+}
+function savedSoon() {
+  return Object.keys(marks).filter(id => marks[id] === "saved" && byId[id] && daysLeft(byId[id]) !== null && daysLeft(byId[id]) >= 0 && daysLeft(byId[id]) <= 3);
+}
+
+/* ---------- screens ---------- */
+function chrome(showSearch, showChips) {
+  $("searchrow").hidden = !showSearch; $("chips").hidden = !showChips;
+}
+function renderForYou() {
+  chrome(true, false);
+  if (!prefs) { openSetup(); return renderAll(); }
+  const o = { prov: prefs.prov, edu: prefs.edu, cats: prefs.cats, forYou: true, official: opts.official, dated: opts.dated };
+  const list = sorted(data.jobs.filter(j => matches(j, o) && searchHit(j)));
+  const soon = savedSoon();
+  const chosen = [t("p_" + prefs.prov), prefs.edu !== "any" ? t("e_" + prefs.edu) : "", ...(prefs.cats.includes("all") ? [] : prefs.cats.map(c => t("c_" + c)))].filter(Boolean).join(" · ");
+  const fresh = list.filter(isNew).length;
+  $("main").innerHTML = (soon.length ? `<button class="banner" data-goto="saved">⏰ ${t("banner", soon.length)}</button>` : "")
+    + `<div class="count">${esc(chosen)} · <a href="#" data-act="prefs" style="color:var(--brand)">${t("editprefs")}</a></div>`
+    + (data.jobs.length ? `<div class="count">${t("open", list.length)}${fresh ? " · " + t("newsince", fresh) : ""}</div>` : "")
+    + (listHtml(list) || `<div class="empty">${data.jobs.length ? t("fy_empty") : t("nodata")}</div>`)
+    + `<p class="disc">${t("disc")}</p>`;
+}
+function renderAll() {
+  chrome(true, true);
+  const o = { prov: opts.prov, edu: opts.edu, cats: [opts.cat], official: opts.official, dated: opts.dated };
+  const base = data.jobs.filter(j => matches(j, { ...o, cats: [] }));
+  $("chips").innerHTML = CATS.map(k => `<button class="chip ${opts.cat === k ? "on" : ""}" aria-pressed="${opts.cat === k}" data-cat="${k}">${t("c_" + k)} ${base.filter(j => k === "all" || j.cat === k).length}</button>`).join("");
+  const list = sorted(data.jobs.filter(j => matches(j, o) && searchHit(j)));
+  const fresh = list.filter(isNew).length;
+  $("main").innerHTML = (data.jobs.length ? `<div class="count">${t("open", list.length)}${fresh ? " · " + t("newsince", fresh) : ""}</div>` : "")
+    + (listHtml(list) || `<div class="empty">${data.jobs.length ? t("nomatch") : t("nodata")}</div>`)
+    + `<p class="disc">${t("disc")}</p>`;
+}
+function renderSaved() {
+  chrome(false, false);
+  const want = savedView === "hidden" ? ["hidden"] : savedView === "applied" ? ["applied"] : ["saved", "applied"];
+  const ids = Object.keys(marks).filter(id => want.includes(marks[id]));
+  const list = ids.map(id => byId[id] || keep[id]).filter(Boolean).sort((a, b) => (a.deadline || "9999").localeCompare(b.deadline || "9999"));
+  $("main").innerHTML = `<div class="seg">${["saved", "applied", "hidden"].map(k => `<button data-seg="${k}" class="${savedView === k ? "on" : ""}">${t("s_" + k)}</button>`).join("")}</div>`
+    + (list.map(card).join("") || `<div class="empty">${t("e_" + savedView)}</div>`);
+}
+function renderMore() {
+  chrome(false, false);
+  const names = Object.keys(data.sources), bad = names.filter(n => data.sources[n].state === "fail").length;
+  const choice = (k, v, label) => `<button class="opt ${String(opts[k]) === String(v) ? "on" : ""}" data-opt="${k}" data-v="${v}">${label}</button>`;
+  $("main").innerHTML = `
+    <div class="card"><h2>${t("settings")}</h2>
+      <h4 style="margin:6px 0 8px">${t("language")}</h4><div class="opts"><button class="opt ${lang === "en" ? "on" : ""}" data-lang="en">English</button><button class="opt ${lang === "ur" ? "on" : ""}" data-lang="ur">اردو</button></div>
+      <h4 style="margin:14px 0 8px">${t("compact")}</h4><div class="opts">${choice("compact", true, lang === "ur" ? "ہاں" : "On")}${choice("compact", false, lang === "ur" ? "نہیں" : "Off")}</div>
+      <p style="margin-top:14px"><button class="opt" data-act="prefs">${t("editprefs")}</button></p>
+      ${t("titles_note") ? `<p class="disc" style="text-align:start">${t("titles_note")}</p>` : ""}</div>
+    <div class="card"><h2>${t("alerts_h")}</h2><p>${t("alerts_p")}</p>${IN_APP ? "" : `<p class="disc" style="text-align:start">${t("alerts_web")}</p>`}</div>
+    <div class="card alert"><h2>${t("scamh")}</h2><p>${t("scam")}</p></div>
+    <div class="card"><h2>${t("howto")}</h2><ul class="tips">${t("tips").map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>
+    <div class="card"><h2>${t("prep")}</h2>${OFFICIAL_SITES.map(([n, u]) => `<div class="src"><a href="${u}" target="_blank" rel="noopener">${esc(n)}</a></div>`).join("")}</div>
+    <div class="card note"><h2>${t("notgov")}</h2><p>${t("notgov_p")}</p><p>${t("coverage")}</p></div>
+    <div class="card"><h2>${t("sources", names.length - bad, names.length)}</h2>
+      ${names.map(n => `<div class="src"><span><span class="dot ${data.sources[n].state === "fail" ? "fail" : ""}"></span>${esc(n)}</span></div>`).join("") || "<p>…</p>"}</div>
+    <div class="card"><h2>${t("privacy")}</h2><p>${t("privacy_p")} <a href="privacy.html">${t("readpolicy")}</a>.</p></div>`;
+}
+function renderJob(id) {
+  chrome(false, false);
+  const j = byId[id] || keep[id];
+  const m = marks[id], on = m === "saved" || m === "applied";
+  if (!j) { $("main").innerHTML = `<div class="dhead"><button class="back" data-back>‹ ${t("back")}</button></div><div class="empty">${t("gone")}</div>`; return; }
+  const d = daysLeft(j), closed = !byId[id] || (d !== null && d < 0);
+  const fact = (k, v, cls = "") => v ? `<div class="fact ${cls}"><small>${t(k)}</small><b>${esc(v)}</b></div>` : "";
+  const due = j.deadline ? fmtDate(j.deadline) + (d !== null && d >= 0 ? ` (${d === 0 ? t("closes0") : d === 1 ? t("closes1") : t("closesn", d)})` : ` (${t("closed")})`) : "";
+  const cal = j.deadline ? `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent((lang === "ur" ? "آخری تاریخ: " : "Last date: ") + j.title.slice(0, 80))}&dates=${reminderDate(j.deadline)}&details=${encodeURIComponent(j.link)}` : "";
+  $("main").innerHTML = `
+    <div class="dhead"><button class="back" data-back>‹ ${t("back")}</button></div>
+    <div class="tags">${isOfficial(j) ? `<span class="tag o">✓ ${t("official")}</span>` : ""}${isNew(j) ? `<span class="tag n">${t("isnew")}</span>` : ""}<span class="tag p">${esc(t("p_" + j.region))}</span><span class="tag">${esc(t("c_" + j.cat))}</span></div>
+    <h2 class="dt">${esc(j.title)}</h2>
+    ${closed ? `<div class="card alert"><p style="margin:0">${t("gone")}</p></div>` : ""}
+    <div class="facts">
+      ${fact("lastdate", due || (lang === "ur" ? "اشتہار میں دیکھیں" : "See the advert"), d !== null && d <= 3 ? "hot wide" : "wide")}
+      ${j.posts ? `<div class="fact wide"><small>${t("posts")}</small><b>${esc(j.posts)}</b></div>` : ""}
+      ${fact("vacancies", j.seats)}${fact("bps", j.bps)}${fact("edu", eduText(j) || j.qual)}${fact("age", j.age)}
+      ${fact("place", j.place || t("p_" + j.region))}${fact("dept", j.dept)}${fact("paper", j.paper)}${fact("posted", j.posted ? fmtDate(j.posted) : "")}
+      ${fact("source", j.source, "wide")}
+    </div>
+    ${j.about ? `<p>${esc(j.about)}</p>` : ""}
+    <div class="btns">
+      ${j.official ? `<a class="go" href="${esc(safe(j.official))}" target="_blank" rel="noopener">${t("apply")} ↗</a>` : ""}
+      <a class="${j.official ? "" : "go"}" href="${esc(safe(j.link))}" target="_blank" rel="noopener">${t("viewad")} ↗</a>
+      <div class="row2"><button data-act="save" data-id="${esc(id)}" class="${on ? "on" : ""}">${on ? t("unsave") : t("save")}</button><button data-act="share" data-id="${esc(id)}">${t("share")}</button></div>
+      ${cal && !closed ? `<a href="${esc(cal)}" target="_blank" rel="noopener">⏰ ${t("remind")}</a>` : ""}
+      ${on ? `<button data-act="applied" data-id="${esc(id)}">${m === "applied" ? t("notapplied") : t("applied")}</button>` : ""}
+      <button data-act="${m === "hidden" ? "unhide" : "hide"}" data-id="${esc(id)}">${m === "hidden" ? t("unhide") : t("hide")}</button>
+    </div>
+    ${j.image ? `<h3 class="grp">${t("advert")}</h3><a href="${esc(safe(j.image))}" target="_blank" rel="noopener"><img class="adimg" src="${esc(safe(j.image))}" alt="${esc(t("advert"))}" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('a').hidden=true"></a><p class="disc" style="text-align:start">${t("adnote")}</p>` : ""}
+    <div class="card alert"><h2>${t("scamh")}</h2><p style="margin:0">${t("scam")}</p></div>
+    <p class="disc">${t("disc")}</p>`;
+}
+function reminderDate(deadline) {
+  const day = new Date(Date.parse(deadline) - 2 * 864e5).toISOString().slice(0, 10).replace(/-/g, "");
+  const end = new Date(Date.parse(deadline) - 1 * 864e5).toISOString().slice(0, 10).replace(/-/g, "");
+  return day + "/" + end;
+}
+
+/* ---------- sheets ---------- */
+function sheet(html) { $("sheet").innerHTML = `<div class="sheet" data-close><div class="in" role="dialog" aria-modal="true">${html}</div></div>`; }
+function closeSheet() { $("sheet").innerHTML = ""; }
+let draft = null;
+function openSetup() {
+  draft = prefs ? JSON.parse(JSON.stringify(prefs)) : { prov: "any", edu: "any", cats: ["all"] };
+  drawSetup();
+}
+function drawSetup() {
+  const o = (grp, v, label, on) => `<button class="opt ${on ? "on" : ""}" data-set="${grp}" data-v="${v}">${label}</button>`;
+  sheet(`<h2>${t("setup_t")}</h2><p class="lead">${t("setup_l")}</p>
+    <div class="opts"><button class="opt ${lang === "en" ? "on" : ""}" data-lang="en">English</button><button class="opt ${lang === "ur" ? "on" : ""}" data-lang="ur">اردو</button></div>
+    <h4>${t("setup_p")}</h4><div class="opts">${PROVS.map(p => o("prov", p, t("p_" + p), draft.prov === p)).join("")}</div>
+    <h4>${t("setup_e")}</h4><div class="opts">${EDUS.map(e => o("edu", e, t("e_" + e), draft.edu === e)).join("")}</div>
+    <h4>${t("setup_f")}</h4><div class="opts">${CATS.map(c => o("cats", c, t("c_" + c), draft.cats.includes(c))).join("")}</div>
+    <button class="done" data-act="savesetup">${t("setup_go")}</button>
+    ${prefs ? "" : `<button class="skip" data-act="skipsetup">${t("setup_skip")}</button>`}`);
+}
+function openFilters() {
+  const o = (k, v, label) => `<button class="opt ${String(opts[k]) === String(v) ? "on" : ""}" data-opt="${k}" data-v="${v}">${label}</button>`;
+  sheet(`<h2>${t("filters")}</h2>
+    <h4>${t("sort")}</h4><div class="opts">${o("sort", "new", t("s_new"))}${o("sort", "close", t("s_close"))}</div>
+    ${tab === "all" ? `<h4>${t("province")}</h4><div class="opts">${PROVS.map(p => o("prov", p, t("p_" + p))).join("")}</div>
+    <h4>${t("education")}</h4><div class="opts">${EDUS.map(e => o("edu", e, t("e_" + e))).join("")}</div>` : ""}
+    <h4>${t("filters")}</h4><div class="opts">${o("official", !opts.official, (opts.official ? "✓ " : "") + t("onlyofficial"))}${o("dated", !opts.dated, (opts.dated ? "✓ " : "") + t("withdate"))}</div>
+    <button class="done" data-close>${lang === "ur" ? "ٹھیک ہے" : "Done"}</button>`);
+}
+function sendPrefsToApp() {
+  if (!IN_APP || !prefs) return;
+  const cats = prefs.cats.includes("all") ? "any" : prefs.cats.join(",");
+  const q = `p=${prefs.prov}&c=${cats}`;
+  if (store.get("sentPrefs", "") === q) return;
+  store.set("sentPrefs", q);
+  location.href = `intent://prefs?${q}#Intent;scheme=sarkarinaukri;package=io.github.attamishwani.sarkarinaukri;end`;
+}
+
+/* ---------- frame ---------- */
+function setLang(l) {
+  lang = l; store.set("lang", l);
+  document.documentElement.lang = l; document.documentElement.dir = l === "ur" ? "rtl" : "ltr";
+  $("lang").textContent = l === "ur" ? "English" : "اردو";
+  $("appname").textContent = t("appname"); $("refresh").textContent = t("refresh"); $("q").placeholder = t("search"); $("q").setAttribute("aria-label", t("search")); $("filtl").textContent = t("filters");
+}
+function drawNav() {
+  const soon = savedSoon().length;
+  const items = [["foryou", '<path d="M12 21s-7-4.5-7-11a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 6.5-7 11-7 11z"/>'], ["all", '<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/>'],
+                 ["saved", '<path d="M6 3h12v18l-6-4-6 4z"/>'], ["more", '<circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/>']];
+  const cur = location.hash.startsWith("#job/") ? "" : tab;
+  $("nav").innerHTML = items.map(([k, p]) => `<button data-tab="${k}" class="${cur === k ? "on" : ""}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">${p}</svg>${t(k)}${k === "saved" && soon ? `<span class="dotn">${soon}</span>` : ""}</button>`).join("");
+}
+function route() {
+  const n = (opts.official ? 1 : 0) + (opts.dated ? 1 : 0) + (opts.sort === "close" ? 1 : 0) + (tab === "all" ? (opts.prov !== "any") + (opts.edu !== "any") : 0);
+  $("filtn").hidden = !n; $("filtn").textContent = n;
+  $("sub").textContent = data.updated ? `${t("jobs", data.jobs.length)} · ${t("updated", ago(data.updated))}` : t("tagline");
+  drawNav();
+  const h = location.hash;
+  if (h.startsWith("#job/")) return renderJob(decodeURIComponent(h.slice(5)));
+  ({ foryou: renderForYou, all: renderAll, saved: renderSaved, more: renderMore })[tab]();
+}
+function go(newTab) { tab = newTab; shown = PAGE; if (location.hash) history.replaceState(null, "", location.pathname + location.search); route(); window.scrollTo(0, 0); }
+function setMark(id, val) {
+  if (marks[id] === val || val === null) { delete marks[id]; delete keep[id]; }
+  else { marks[id] = val; if (val !== "hidden" && byId[id]) keep[id] = byId[id]; if (val === "hidden") delete keep[id]; }
+  store.set("marks", marks); store.set("keep", keep);
+}
+
+async function share(j) {
+  const due = j.deadline ? `\n${T.en.lastdate}: ${j.deadline}` : "";
+  const text = `${j.title}${due}\n${j.official || j.link}\n\nFound on Sarkari Naukri: https://attamishwani.github.io/jobwatch/`;
+  try { if (navigator.share) await navigator.share({ title: j.title, text }); else location.href = "https://wa.me/?text=" + encodeURIComponent(text); } catch (err) {}
+}
+
+document.addEventListener("click", async e => {
+  const el = e.target;
+  if (el.closest("[data-close]") && (el.matches("[data-close]") || el.closest("button[data-close]"))) { closeSheet(); route(); return; }
+  const lb = el.closest("[data-lang]"); if (lb) { setLang(lb.dataset.lang); if ($("sheet").innerHTML) { if (draft) drawSetup(); } route(); return; }
+  const sb = el.closest("[data-set]");
+  if (sb) {
+    const g = sb.dataset.set, v = sb.dataset.v;
+    if (g === "cats") {
+      if (v === "all") draft.cats = ["all"];
+      else { draft.cats = draft.cats.filter(c => c !== "all"); draft.cats = draft.cats.includes(v) ? draft.cats.filter(c => c !== v) : [...draft.cats, v]; if (!draft.cats.length) draft.cats = ["all"]; }
+    } else draft[g] = v;
+    drawSetup(); return;
+  }
+  const ob = el.closest("[data-opt]");
+  if (ob) {
+    const k = ob.dataset.opt; let v = ob.dataset.v; if (v === "true") v = true; else if (v === "false") v = false;
+    opts[k] = v; store.set("opts", opts); shown = PAGE;
+    if ($("sheet").innerHTML) openFilters();
+    route(); return;
+  }
+  const tb = el.closest("nav [data-tab]"); if (tb) { go(tb.dataset.tab); return; }
+  const gt = el.closest("[data-goto]"); if (gt) { savedView = "saved"; go(gt.dataset.goto); return; }
+  if (el.closest("[data-back]")) { if (history.length > 1 && store.get("cameFromList", false)) history.back(); else { history.replaceState(null, "", location.pathname + location.search); route(); } return; }
+  const op = el.closest("[data-open]"); if (op) { store.set("cameFromList", true); location.hash = "job/" + encodeURIComponent(op.dataset.open); window.scrollTo(0, 0); return; }
+  if (el.id === "more") { shown += PAGE; route(); return; }
+  const sg = el.closest("[data-seg]"); if (sg) { savedView = sg.dataset.seg; route(); return; }
+  const b = el.closest("[data-act]"); if (!b) return;
+  e.preventDefault();
+  const act = b.dataset.act, id = b.dataset.id, j = id && (byId[id] || keep[id]), m = id && marks[id];
+  if (act === "prefs") { openSetup(); return; }
+  if (act === "savesetup") { prefs = draft; store.set("prefs", prefs); draft = null; closeSheet(); toast(t("toast_prefs")); go("foryou"); sendPrefsToApp(); return; }
+  if (act === "skipsetup") { prefs = { prov: "any", edu: "any", cats: ["all"] }; store.set("prefs", prefs); draft = null; closeSheet(); go("all"); sendPrefsToApp(); return; }
+  if (act === "save") { setMark(id, m === "saved" || m === "applied" ? null : "saved"); toast(marks[id] ? t("toast_saved") : t("toast_unsaved")); }
+  if (act === "applied") setMark(id, m === "applied" ? "saved" : "applied");
+  if (act === "hide") { setMark(id, "hidden"); toast(t("toast_hidden")); }
+  if (act === "unhide") setMark(id, null);
+  if (act === "share" && j) { share(j); return; }
+  route();
+});
+$("q").oninput = () => { shown = PAGE; route(); };
+$("filt").onclick = openFilters;
+$("lang").onclick = () => { setLang(lang === "ur" ? "en" : "ur"); route(); };
+$("refresh").onclick = async () => { $("sub").textContent = t("refreshing"); await load(); toast(t("toast_updated")); };
+window.addEventListener("hashchange", () => { route(); window.scrollTo(0, 0); });
 document.addEventListener("visibilitychange", () => { if (!document.hidden) load(); });
-if (new URLSearchParams(location.search).get("tab") === "saved") tab = "saved";
+
+setLang(lang);
+if (params.get("tab") && ["foryou", "all", "saved", "more"].includes(params.get("tab"))) tab = params.get("tab");
+route();
+load().then(() => { store.set("lastVisit", nowStamp()); if (!prefs && !location.hash) openSetup(); });
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 </script>
 </body>
