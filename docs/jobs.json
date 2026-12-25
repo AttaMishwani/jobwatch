@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 15:20",
+ "updated": "2026-12-25 23:40",
  "sources": {
   "National Jobs Portal (official)": {
    "state": "ok",
@@ -91,6 +91,93 @@
   }
  },
  "jobs": [
+  {
+   "title": "Youth Affairs & Sports Department Punjab Jobs 2027",
+   "link": "https://www.jobz.pk/youth-affairs-sports-department-punjab-jobs-2027_jobs-796046.html",
+   "source": "Punjab government ads",
+   "first_seen": "2026-12-25 23:40",
+   "official_src": false,
+   "cat": "gov",
+   "region": "punjab",
+   "edu": [
+    "primary",
+    "middle",
+    "matric",
+    "inter",
+    "bachelor"
+   ],
+   "deadline": "2027-01-11",
+   "posted": "2026-12-25",
+   "paper": "Other",
+   "dept": "Sports and Youth Affairs Department",
+   "place": "Lahore, Punjab",
+   "detailed": true,
+   "id": "5073aa7e34c980e6"
+  },
+  {
+   "title": "Department of Aquaculture & Fisheries Punjab Jobs 2027",
+   "link": "https://www.jobz.pk/department-of-aquaculture-fisheries-punjab-jobs-2027_jobs-796045.html",
+   "source": "Punjab government ads",
+   "first_seen": "2026-12-25 23:40",
+   "official_src": false,
+   "cat": "gov",
+   "region": "punjab",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-11",
+   "posted": "2026-12-25",
+   "paper": "Other",
+   "dept": "Fisheries Department",
+   "place": "Lahore, Punjab",
+   "detailed": true,
+   "id": "d6de68ede980f83f"
+  },
+  {
+   "title": "Power Distribution Systems Expert Jobs 2027 in LESCO",
+   "link": "https://www.jobz.pk/power-distribution-systems-expert-jobs-2027-in-lesco_jobs-796044.html",
+   "source": "Punjab government ads",
+   "first_seen": "2026-12-25 23:40",
+   "official_src": false,
+   "cat": "eng",
+   "region": "punjab",
+   "edu": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "deadline": "2027-01-11",
+   "posted": "2026-12-25",
+   "paper": "Ausaf",
+   "dept": "Lahore Electric Supply Company LESCO",
+   "place": "Lahore, Punjab",
+   "about": "Lahore Electric Supply Company LESCO invites applications from eligible candidates for the post of power distribution systems expert, social safeguard expert and environment expert as per advertisement of December 25, 2026 published in daily Ausaf Newspaper. Master, Mphil, Others, Bachelor, B.E and Phd etc....",
+   "detailed": true,
+   "id": "ef1a0aef0c42fbaa"
+  },
+  {
+   "title": "School Education Department Balochistan Jobs 2027",
+   "link": "https://www.jobz.pk/school-education-department-balochistan-jobs-2027_jobs-796054.html",
+   "source": "Balochistan government ads",
+   "first_seen": "2026-12-25 23:40",
+   "official_src": false,
+   "cat": "edu",
+   "region": "balochistan",
+   "edu": [
+    "inter",
+    "bachelor"
+   ],
+   "deadline": "2027-01-10",
+   "posted": "2026-12-25",
+   "paper": "Other",
+   "dept": "School Education Department",
+   "place": "Hub, Balochistan",
+   "posts": "english teacher, arabic teacher, jvt teacher, teacher teacher, junior english teacher, jat, est teacher, arabic teacher jat, jvt, mulam ul quran, jet, drawing master, vernacular teacher jvt, physical ",
+   "about": "School Education Department invites applications for job positions advertised in daily Daily Intekhab dated 25 December 2026 for following vacancies in Hub, hub Balochistan Pakistan.",
+   "detailed": true,
+   "id": "bd05422842a29b4b"
+  },
   {
    "title": "Sindh Information Technology Company SITC Jobs 2027",
    "link": "https://www.jobz.pk/sindh-information-technology-company-sitc-jobs-2027_jobs-795989.html",

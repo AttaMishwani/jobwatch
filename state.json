@@ -7811,6 +7811,93 @@
    "place": "Quetta, Balochistan",
    "detailed": true,
    "id": "a086b361fbfc0443"
+  },
+  "5073aa7e34c980e6": {
+   "title": "Youth Affairs & Sports Department Punjab Jobs 2027",
+   "link": "https://www.jobz.pk/youth-affairs-sports-department-punjab-jobs-2027_jobs-796046.html",
+   "source": "Punjab government ads",
+   "first_seen": "2026-12-25 23:40",
+   "official_src": false,
+   "cat": "gov",
+   "region": "punjab",
+   "edu": [
+    "primary",
+    "middle",
+    "matric",
+    "inter",
+    "bachelor"
+   ],
+   "deadline": "2027-01-11",
+   "posted": "2026-12-25",
+   "paper": "Other",
+   "dept": "Sports and Youth Affairs Department",
+   "place": "Lahore, Punjab",
+   "detailed": true,
+   "id": "5073aa7e34c980e6"
+  },
+  "d6de68ede980f83f": {
+   "title": "Department of Aquaculture & Fisheries Punjab Jobs 2027",
+   "link": "https://www.jobz.pk/department-of-aquaculture-fisheries-punjab-jobs-2027_jobs-796045.html",
+   "source": "Punjab government ads",
+   "first_seen": "2026-12-25 23:40",
+   "official_src": false,
+   "cat": "gov",
+   "region": "punjab",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-11",
+   "posted": "2026-12-25",
+   "paper": "Other",
+   "dept": "Fisheries Department",
+   "place": "Lahore, Punjab",
+   "detailed": true,
+   "id": "d6de68ede980f83f"
+  },
+  "ef1a0aef0c42fbaa": {
+   "title": "Power Distribution Systems Expert Jobs 2027 in LESCO",
+   "link": "https://www.jobz.pk/power-distribution-systems-expert-jobs-2027-in-lesco_jobs-796044.html",
+   "source": "Punjab government ads",
+   "first_seen": "2026-12-25 23:40",
+   "official_src": false,
+   "cat": "eng",
+   "region": "punjab",
+   "edu": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "deadline": "2027-01-11",
+   "posted": "2026-12-25",
+   "paper": "Ausaf",
+   "dept": "Lahore Electric Supply Company LESCO",
+   "place": "Lahore, Punjab",
+   "about": "Lahore Electric Supply Company LESCO invites applications from eligible candidates for the post of power distribution systems expert, social safeguard expert and environment expert as per advertisement of December 25, 2026 published in daily Ausaf Newspaper. Master, Mphil, Others, Bachelor, B.E and Phd etc....",
+   "detailed": true,
+   "id": "ef1a0aef0c42fbaa"
+  },
+  "bd05422842a29b4b": {
+   "title": "School Education Department Balochistan Jobs 2027",
+   "link": "https://www.jobz.pk/school-education-department-balochistan-jobs-2027_jobs-796054.html",
+   "source": "Balochistan government ads",
+   "first_seen": "2026-12-25 23:40",
+   "official_src": false,
+   "cat": "edu",
+   "region": "balochistan",
+   "edu": [
+    "inter",
+    "bachelor"
+   ],
+   "deadline": "2027-01-10",
+   "posted": "2026-12-25",
+   "paper": "Other",
+   "dept": "School Education Department",
+   "place": "Hub, Balochistan",
+   "posts": "english teacher, arabic teacher, jvt teacher, teacher teacher, junior english teacher, jat, est teacher, arabic teacher jat, jvt, mulam ul quran, jet, drawing master, vernacular teacher jvt, physical ",
+   "about": "School Education Department invites applications for job positions advertised in daily Daily Intekhab dated 25 December 2026 for following vacancies in Hub, hub Balochistan Pakistan.",
+   "detailed": true,
+   "id": "bd05422842a29b4b"
   }
  },
  "seen": {
@@ -8357,7 +8444,11 @@
   "44d6c541866842fd": "2026-12-25 15:20",
   "eba695f05e1327e7": "2026-12-25 15:20",
   "ac40a2f4df8e5777": "2026-12-25 15:20",
-  "a086b361fbfc0443": "2026-12-25 15:20"
+  "a086b361fbfc0443": "2026-12-25 15:20",
+  "5073aa7e34c980e6": "2026-12-25 23:40",
+  "d6de68ede980f83f": "2026-12-25 23:40",
+  "ef1a0aef0c42fbaa": "2026-12-25 23:40",
+  "bd05422842a29b4b": "2026-12-25 23:40"
  },
  "titles": {
   "0ec167645849aa36": "2026-12-20 21:13",
@@ -8877,7 +8968,11 @@
   "f42f7194e843a835": "2026-12-25 15:20",
   "4bc36c2d5ddd3068": "2026-12-25 15:20",
   "938c942ce846f172": "2026-12-25 15:20",
-  "00ae6a83f0d24a06": "2026-12-25 15:20"
+  "00ae6a83f0d24a06": "2026-12-25 15:20",
+  "6a2b848e354da07f": "2026-12-25 23:40",
+  "0f4beba369fb483e": "2026-12-25 23:40",
+  "18f1730a19ae5f76": "2026-12-25 23:40",
+  "c8d5da93a7a7d783": "2026-12-25 23:40"
  },
  "fails": {
   "National Jobs Portal (official)": 0,
