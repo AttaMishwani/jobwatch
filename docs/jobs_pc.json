@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 21:40",
+ "updated": "2026-12-25 12:40",
  "sources": {
   "Punjab Public Service Commission (official)": {
    "state": "ok",
@@ -23,6 +23,50 @@
   }
  },
  "jobs": [
+  {
+   "title": "Assistant Manager (HR), Admin & HR Wing",
+   "link": "https://jobs.punjab.gov.pk/new_recruit/job_detail/assistant-manager-hr-28",
+   "source": "Punjab Jobs Portal (official)",
+   "first_seen": "2026-12-25 12:40",
+   "official_src": true,
+   "cat": "gov",
+   "region": "punjab",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "official": "https://jobs.punjab.gov.pk/new_recruit/job_detail/assistant-manager-hr-28",
+   "deadline": "2027-01-10",
+   "posted": "2026-12-24",
+   "seats": 1,
+   "place": "Lahore, Punjab",
+   "bps": "BFPP-3",
+   "about": "The Assistant Manager (Admin & HR) supports the Deputy Manager (Admin & HR) in the execution of day-to-day HR functions. Key responsibilities include assisting with employee onboarding and orientation, maintaining HR records, and supporting general HR operations to ensure smooth administrative processes and a positive...",
+   "detailed": true,
+   "id": "b611eaec9bdc58aa"
+  },
+  {
+   "title": "Assistant Manager (Store), Admin & HR Wing",
+   "link": "https://jobs.punjab.gov.pk/new_recruit/job_detail/assistant-manager-store",
+   "source": "Punjab Jobs Portal (official)",
+   "first_seen": "2026-12-25 12:40",
+   "official_src": true,
+   "cat": "gov",
+   "region": "punjab",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "official": "https://jobs.punjab.gov.pk/new_recruit/job_detail/assistant-manager-store",
+   "deadline": "2027-01-10",
+   "posted": "2026-12-24",
+   "seats": 1,
+   "place": "Lahore, Punjab",
+   "bps": "BFPP-3",
+   "about": "The Assistant Manager (Stores) assists the Deputy Manager (Admin & HR) in managing daily store operations. The role involves maintaining stock accuracy, ensuring smooth inward and outward movement of inventory, and implementing storekeeping procedures in line with organizational policies. Responsibilities include...",
+   "detailed": true,
+   "id": "ae1f06a5a8df9a86"
+  },
   {
    "title": "Deputy Director (Stat.), Agriculture Department (PPSC Advt 14/2026)",
    "link": "https://www.ppsc.gop.pk/Jobs.aspx#62G2026",
