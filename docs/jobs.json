@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 14:47",
+ "updated": "2026-12-26 22:38",
  "sources": {
   "National Jobs Portal (official)": {
    "state": "ok",
@@ -91,6 +91,46 @@
   }
  },
  "jobs": [
+  {
+   "title": "Anti Narcotics Force ANF Balochistan Jobs 2027",
+   "link": "https://www.jobz.pk/anti-narcotics-force-anf-balochistan-jobs-2027_jobs-796206.html",
+   "source": "Balochistan government ads",
+   "first_seen": "2026-12-26 22:38",
+   "official_src": false,
+   "cat": "law",
+   "region": "balochistan",
+   "edu": [
+    "bachelor"
+   ],
+   "deadline": "2027-02-05",
+   "posted": "2026-12-26",
+   "paper": "Other",
+   "dept": "Anti Narcotics Force ANF",
+   "place": "Quetta, Balochistan",
+   "about": "Anti Narcotics Force ANF invites applications for job positions advertised in daily Intekhab dated 26 December 2026 for following vacancies in Cantt Quetta, makran and hub Balochistan Pakistan.",
+   "detailed": true,
+   "id": "7c4d2b2e6ae6a40d"
+  },
+  {
+   "title": "Ministry of National Health Services Regulations NHSRC Jobs",
+   "link": "https://www.jobz.pk/ministry-of-national-health-services-regulations-nhsrc-jobs_jobs-796207.html",
+   "source": "Islamabad government ads",
+   "first_seen": "2026-12-26 22:38",
+   "official_src": false,
+   "cat": "health",
+   "region": "federal",
+   "edu": [
+    "bachelor"
+   ],
+   "deadline": "2027-01-05",
+   "posted": "2026-12-26",
+   "paper": "Educational qualifications required Ba",
+   "dept": "Ministry of National Health Services Regulations & Coordination NHSRC",
+   "place": "Islamabad, Islamabad",
+   "about": "Ministry of National Health Services Regulations & Coordination NHSRC invites applications from eligible candidates for the post of consultant revision of pc and consultant preparation of pc as per advertisement of December 26, 2026 published in daily Express Tribune Newspaper. Educational qualifications required...",
+   "detailed": true,
+   "id": "d15b3006f524a1ba"
+  },
   {
    "title": "Jobs Vacant at Fisheries Department",
    "link": "https://www.jobz.pk/jobs-vacant-at-fisheries-department_jobs-796164.html",
