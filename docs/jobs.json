@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 06:06",
+ "updated": "2026-12-26 14:47",
  "sources": {
   "National Jobs Portal (official)": {
    "state": "ok",
@@ -55,7 +55,7 @@
   },
   "Sindh government ads": {
    "state": "ok",
-   "note": "36 posts listed"
+   "note": "35 posts listed"
   },
   "Sindh Public Service Commission (official)": {
    "state": "ok",
@@ -71,7 +71,7 @@
   },
   "Punjab government ads": {
    "state": "ok",
-   "note": "36 posts listed"
+   "note": "35 posts listed"
   },
   "Punjab ads": {
    "state": "ok",
@@ -91,6 +91,699 @@
   }
  },
  "jobs": [
+  {
+   "title": "Jobs Vacant at Fisheries Department",
+   "link": "https://www.jobz.pk/jobs-vacant-at-fisheries-department_jobs-796164.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-26 14:47",
+   "official_src": false,
+   "cat": "gov",
+   "region": "sindh",
+   "edu": [
+    "middle",
+    "matric",
+    "inter"
+   ],
+   "deadline": "2027-01-20",
+   "posted": "2026-12-26",
+   "paper": "Kawish",
+   "dept": "Fisheries Department",
+   "place": "Shahdadpur, Sindh",
+   "detailed": true,
+   "id": "561bfa37f20dadbd"
+  },
+  {
+   "title": "Positions Vacant at Public Health Engineering Division",
+   "link": "https://www.jobz.pk/positions-vacant-at-public-health-engineering-division_jobs-796163.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-26 14:47",
+   "official_src": false,
+   "cat": "health",
+   "region": "sindh",
+   "edu": [
+    "primary",
+    "middle"
+   ],
+   "deadline": "2027-01-20",
+   "posted": "2026-12-26",
+   "paper": "Kawish",
+   "dept": "Public Health Engineering Division",
+   "place": "Kandhkot, Sindh",
+   "detailed": true,
+   "id": "f44112f7068aebe4"
+  },
+  {
+   "title": "Jobs Available at Industries & Commerce Department",
+   "link": "https://www.jobz.pk/jobs-available-at-industries-commerce-department_jobs-796162.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-26 14:47",
+   "official_src": false,
+   "cat": "gov",
+   "region": "sindh",
+   "edu": [
+    "primary",
+    "middle"
+   ],
+   "deadline": "2027-01-11",
+   "posted": "2026-12-26",
+   "paper": "Kawish",
+   "dept": "Industries & Commerce Department",
+   "place": "Karachi, Sindh",
+   "detailed": true,
+   "id": "5afb0e5d072c8c78"
+  },
+  {
+   "title": "Devops Engineer job at Sindh IT Company SITC",
+   "link": "https://www.jobz.pk/devops-engineer-job-at-sindh-it-company-sitc_jobs-796161.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-26 14:47",
+   "official_src": false,
+   "cat": "eng",
+   "region": "sindh",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-07",
+   "posted": "2026-12-26",
+   "paper": "Kawish",
+   "dept": "Sindh IT Company SITC",
+   "place": "Karachi, Sindh",
+   "detailed": true,
+   "id": "5b2806b14c78083a"
+  },
+  {
+   "title": "Jobs Vacant at Benazir Bhutto Trauma Center",
+   "link": "https://www.jobz.pk/jobs-vacant-at-benazir-bhutto-trauma-center_jobs-796160.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-26 14:47",
+   "official_src": false,
+   "cat": "health",
+   "region": "sindh",
+   "edu": [
+    "primary",
+    "middle"
+   ],
+   "deadline": "2027-01-10",
+   "posted": "2026-12-26",
+   "paper": "Kawish",
+   "dept": "Shaheed Mohtarma Benazir Bhutto Trauma Center",
+   "place": "Sanghar, Sindh",
+   "posts": "naib qasid, ward servant, dai, dark room assistant, malhi, aya, radiologist assistant and driver",
+   "about": "Shaheed Mohtarma Benazir Bhutto Trauma Center invites applications for job positions advertised in daily Kawish dated 26 December 2026 for following vacancies in Sanghar, sanghar Sindh Pakistan.",
+   "detailed": true,
+   "id": "ec47eb19466c1b8f"
+  },
+  {
+   "title": "Sweeper jobs at Town Committee",
+   "link": "https://www.jobz.pk/sweeper-jobs-at-town-committee_jobs-796159.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-26 14:47",
+   "official_src": false,
+   "cat": "gov",
+   "region": "sindh",
+   "edu": [
+    "primary",
+    "middle"
+   ],
+   "deadline": "2026-12-31",
+   "posted": "2026-12-26",
+   "paper": "Kawish",
+   "dept": "Town Committee",
+   "place": "Sanghar, Sindh",
+   "detailed": true,
+   "id": "7d072cb6d8236261"
+  },
+  {
+   "title": "Job Vacancies at Government Organization",
+   "link": "https://www.jobz.pk/job-vacancies-at-government-organization_jobs-796158.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-26 14:47",
+   "official_src": false,
+   "cat": "gov",
+   "region": "sindh",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-10",
+   "posted": "2026-12-26",
+   "paper": "Kawish",
+   "dept": "Government Organization",
+   "place": "Karachi, Sindh",
+   "about": "Government Organization invites applications from eligible candidates for the post of secretary, director, advisor and registrar as per advertisement of December 26, 2026 published in daily Kawish Newspaper. Preferred Education is Master and Bachelor etc.",
+   "detailed": true,
+   "id": "31e0404bf06116ff"
+  },
+  {
+   "title": "Municipal Committee MC Sanghar Jobs 2027 for Sanitary Worker",
+   "link": "https://www.jobz.pk/municipal-committee-mc-sanghar-jobs-2027-for-sanitary-worker_jobs-796072.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-26 14:47",
+   "official_src": false,
+   "cat": "gov",
+   "region": "sindh",
+   "edu": [
+    "primary"
+   ],
+   "deadline": "2027-01-10",
+   "posted": "2026-12-26",
+   "paper": "Jang",
+   "dept": "Municipal Committee",
+   "place": "Sanghar, Sindh",
+   "about": "Municipal Committee invites applications for job positions advertised in daily Jang dated 26 December 2026 for following vacancies in Sanghar, sanghar Sindh Pakistan.",
+   "detailed": true,
+   "id": "a29067a2e52f5588"
+  },
+  {
+   "title": "Poultry Production & Research Sanghar Jobs for Naib Qasid",
+   "link": "https://www.jobz.pk/poultry-production-research-sanghar-jobs-for-naib-qasid_jobs-796071.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-26 14:47",
+   "official_src": false,
+   "cat": "gov",
+   "region": "sindh",
+   "edu": [
+    "primary",
+    "middle"
+   ],
+   "deadline": "2026-12-31",
+   "posted": "2026-12-26",
+   "paper": "Jang",
+   "dept": "Livestock & Dairy Development Department",
+   "place": "Sanghar, Sindh",
+   "detailed": true,
+   "id": "f414103ac36e8f44"
+  },
+  {
+   "title": "SITC Sindh Information Technology Company Jobs 2027",
+   "link": "https://www.jobz.pk/sitc-sindh-information-technology-company-jobs-2027_jobs-796066.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-26 14:47",
+   "official_src": false,
+   "cat": "gov",
+   "region": "sindh",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-07",
+   "posted": "2026-12-26",
+   "paper": "Jang",
+   "dept": "Sindh IT Company SITC",
+   "place": "Karachi, Sindh",
+   "posts": "devops engineer",
+   "about": "Sindh IT Company SITC invites applications for job positions advertised in daily Jang dated 26 December 2026 for following vacancies in Karachi, karachi Sindh Pakistan.",
+   "detailed": true,
+   "id": "0d5f66bedcc03711"
+  },
+  {
+   "title": "Poultry Production & Research Sanghar Jobs 2027",
+   "link": "https://www.jobz.pk/poultry-production-research-sanghar-jobs-2027_jobs-796061.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-26 14:47",
+   "official_src": false,
+   "cat": "gov",
+   "region": "sindh",
+   "edu": [
+    "primary",
+    "middle"
+   ],
+   "deadline": "2026-12-31",
+   "posted": "2026-12-26",
+   "paper": "Dawn",
+   "dept": "Livestock & Poultry Development",
+   "place": "Sanghar, Sindh",
+   "about": "Livestock & Poultry Development invites applications for job positions advertised in daily Dawn dated 26 December 2026 for following vacancies in Sanghar, sanghar Sindh Pakistan.",
+   "detailed": true,
+   "id": "4e994ba0b0624143"
+  },
+  {
+   "title": "Sindh Employees Social Security Institution SESSI Jobs 2027",
+   "link": "https://www.jobz.pk/sindh-employees-social-security-institution-sessi-jobs-2027_jobs-796060.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-26 14:47",
+   "official_src": false,
+   "cat": "gov",
+   "region": "sindh",
+   "edu": [
+    "primary",
+    "matric",
+    "inter",
+    "bachelor"
+   ],
+   "deadline": "2027-01-15",
+   "posted": "2026-12-26",
+   "paper": "Dawn",
+   "dept": "Sindh Employees Social Security Institution SESSI",
+   "place": "Karachi, Sindh",
+   "detailed": true,
+   "id": "1130a0c7948e99c2"
+  },
+  {
+   "title": "Urgent Domestic Staff Driver Cook Helper Jobs",
+   "link": "https://www.jobz.pk/urgent-domestic-staff-driver-cook-helper-jobs_jobs-796180.html",
+   "source": "Punjab government ads",
+   "first_seen": "2026-12-26 14:47",
+   "official_src": false,
+   "cat": "gov",
+   "region": "punjab",
+   "edu": [],
+   "deadline": "2026-12-31",
+   "posted": "2026-12-26",
+   "paper": "Dunya",
+   "dept": "Private Organization",
+   "place": "Lahore, Punjab",
+   "about": "Private Organization invites applications for job positions advertised in daily Dunya dated 26 December 2026 for following vacancies in Lahore, lahore Punjab Pakistan.",
+   "detailed": true,
+   "id": "2e12e1a476a355cf"
+  },
+  {
+   "title": "Teaching jobs at Government College of Technology",
+   "link": "https://www.jobz.pk/teaching-jobs-at-government-college-of-technology_jobs-796168.html",
+   "source": "Punjab government ads",
+   "first_seen": "2026-12-26 14:47",
+   "official_src": false,
+   "cat": "edu",
+   "region": "punjab",
+   "edu": [
+    "master"
+   ],
+   "deadline": "2027-01-02",
+   "posted": "2026-12-26",
+   "paper": "Nawaiwaqt",
+   "dept": "Government College of Technology",
+   "place": "Rajanpur, Punjab",
+   "detailed": true,
+   "id": "2b766e955729482d"
+  },
+  {
+   "title": "Positions Open at Information Technology University ITU",
+   "link": "https://www.jobz.pk/positions-open-at-information-technology-university-itu_jobs-796157.html",
+   "source": "Punjab government ads",
+   "first_seen": "2026-12-26 14:47",
+   "official_src": false,
+   "cat": "edu",
+   "region": "punjab",
+   "edu": [
+    "primary",
+    "middle",
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-11",
+   "posted": "2026-12-26",
+   "paper": "Candidates with Middle, Bachelor, Mast",
+   "dept": "Information Technology University ITU",
+   "place": "Lahore, Punjab",
+   "detailed": true,
+   "id": "7502201487d02e91"
+  },
+  {
+   "title": "Jobs Announcement at University of Rasul",
+   "link": "https://www.jobz.pk/jobs-announcement-at-university-of-rasul_jobs-796156.html",
+   "source": "Punjab government ads",
+   "first_seen": "2026-12-26 14:47",
+   "official_src": false,
+   "cat": "edu",
+   "region": "punjab",
+   "edu": [
+    "bachelor"
+   ],
+   "deadline": "2027-01-08",
+   "posted": "2026-12-26",
+   "paper": "of December 26, 2026 for location Mandi",
+   "dept": "University of Rasul",
+   "place": "Mandi Bahauddin, Punjab",
+   "detailed": true,
+   "id": "5e4067155cdb0d2b"
+  },
+  {
+   "title": "Jobs Available at Nawaz Sharif Institute of Cardiology",
+   "link": "https://www.jobz.pk/jobs-available-at-nawaz-sharif-institute-of-cardiology_jobs-796155.html",
+   "source": "Punjab government ads",
+   "first_seen": "2026-12-26 14:47",
+   "official_src": false,
+   "cat": "gov",
+   "region": "punjab",
+   "edu": [
+    "bachelor"
+   ],
+   "deadline": "2027-01-09",
+   "posted": "2026-12-26",
+   "paper": "Candidates with Bachelor etc. educatio",
+   "dept": "Nawaz Sharif Institute of Cardiology",
+   "place": "Sargodha, Punjab",
+   "detailed": true,
+   "id": "d33bd0b2775ea8b0"
+  },
+  {
+   "title": "Jobs Available at Ghazi University Dera Ghazi Khan",
+   "link": "https://www.jobz.pk/jobs-available-at-ghazi-university-dera-ghazi-khan_jobs-796154.html",
+   "source": "Punjab government ads",
+   "first_seen": "2026-12-26 14:47",
+   "official_src": false,
+   "cat": "edu",
+   "region": "punjab",
+   "edu": [
+    "primary",
+    "matric",
+    "inter",
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-22",
+   "posted": "2026-12-26",
+   "paper": "Express",
+   "dept": "Ghazi University",
+   "place": "Dera Ghazi Khan, Punjab",
+   "detailed": true,
+   "id": "8ef5ee246c7c55a6"
+  },
+  {
+   "title": "Khakrob job at Government Special Education Centre",
+   "link": "https://www.jobz.pk/khakrob-job-at-government-special-education-centre_jobs-796145.html",
+   "source": "Punjab government ads",
+   "first_seen": "2026-12-26 14:47",
+   "official_src": false,
+   "cat": "edu",
+   "region": "punjab",
+   "edu": [
+    "middle"
+   ],
+   "deadline": "2026-12-31",
+   "posted": "2026-12-26",
+   "paper": "Express",
+   "dept": "Government Special Education Centre",
+   "place": "Faisalabad, Punjab",
+   "detailed": true,
+   "id": "76ff9b863ace61f5"
+  },
+  {
+   "title": "Jobs Open at Suthra Punjab Agency",
+   "link": "https://www.jobz.pk/jobs-open-at-suthra-punjab-agency_jobs-796141.html",
+   "source": "Punjab government ads",
+   "first_seen": "2026-12-26 14:47",
+   "official_src": false,
+   "cat": "gov",
+   "region": "punjab",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-04",
+   "posted": "2026-12-26",
+   "paper": "Express",
+   "dept": "Suthra Punjab Agency",
+   "place": "Sialkot, Punjab",
+   "about": "Suthra Punjab Agency invites applications from eligible candidates for the post of field monitoring officer and tehsil manager operations tmo as per advertisement of December 26, 2026 published in daily Express Newspaper. Preferred Education is Bachelor and Master etc.",
+   "detailed": true,
+   "id": "4c0ce2567b2ee603"
+  },
+  {
+   "title": "Job Vacancies at Benevolent Fund Lahore",
+   "link": "https://www.jobz.pk/job-vacancies-at-benevolent-fund-lahore_jobs-796131.html",
+   "source": "Punjab government ads",
+   "first_seen": "2026-12-26 14:47",
+   "official_src": false,
+   "cat": "gov",
+   "region": "punjab",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-10",
+   "posted": "2026-12-26",
+   "paper": "Express",
+   "dept": "Government Organization",
+   "place": "Lahore, Punjab",
+   "detailed": true,
+   "id": "3922db75bea26ab9"
+  },
+  {
+   "title": "Charge Nurse jobs at Nawaz Sharif Institute of Cardiology",
+   "link": "https://www.jobz.pk/charge-nurse-jobs-at-nawaz-sharif-institute-of-cardiology_jobs-796128.html",
+   "source": "Punjab government ads",
+   "first_seen": "2026-12-26 14:47",
+   "official_src": false,
+   "cat": "health",
+   "region": "punjab",
+   "edu": [
+    "bachelor"
+   ],
+   "deadline": "2027-01-09",
+   "posted": "2026-12-26",
+   "paper": "Dunya",
+   "dept": "Nawaz Sharif Institute of Cardiology",
+   "place": "Sargodha, Punjab",
+   "about": "Nawaz Sharif Institute of Cardiology invites applications from eligible candidates for the post of charge nurse as per advertisement of December 26, 2026 published in daily Dunya Newspaper. Persons with Bachelor etc. education can apply.",
+   "detailed": true,
+   "id": "78f2b74734dda076"
+  },
+  {
+   "title": "Training Positions at Public Sector Hospital",
+   "link": "https://www.jobz.pk/training-positions-at-public-sector-hospital_jobs-796120.html",
+   "source": "Punjab government ads",
+   "first_seen": "2026-12-26 14:47",
+   "official_src": false,
+   "cat": "health",
+   "region": "punjab",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-09",
+   "posted": "2026-12-26",
+   "paper": "Dunya",
+   "dept": "Public Sector Hospital",
+   "place": "Multan, Punjab",
+   "detailed": true,
+   "id": "f7838560f0c51b69"
+  },
+  {
+   "title": "Principal jobs at District & Session Judge Muzaffargarh",
+   "link": "https://www.jobz.pk/principal-jobs-at-district-session-judge-muzaffargarh_jobs-796117.html",
+   "source": "Punjab government ads",
+   "first_seen": "2026-12-26 14:47",
+   "official_src": false,
+   "cat": "gov",
+   "region": "punjab",
+   "edu": [
+    "master"
+   ],
+   "deadline": "2027-01-15",
+   "posted": "2026-12-26",
+   "paper": "Daily Pakistan",
+   "dept": "District & Session Judge",
+   "place": "Muzaffargarh, Punjab",
+   "about": "District & Session Judge invites applications from eligible candidates for the post of principal as per advertisement of December 26, 2026 published in daily Daily Pakistan Newspaper. Candidates with Master etc. educational background will be preferred.",
+   "detailed": true,
+   "id": "004a542237c7dbf4"
+  },
+  {
+   "title": "Job Posts at Punjab Government Servant Benevolent Fund",
+   "link": "https://www.jobz.pk/job-posts-at-punjab-government-servant-benevolent-fund_jobs-796112.html",
+   "source": "Punjab government ads",
+   "first_seen": "2026-12-26 14:47",
+   "official_src": false,
+   "cat": "gov",
+   "region": "punjab",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-10",
+   "posted": "2026-12-26",
+   "paper": "Other",
+   "dept": "Government Organization",
+   "place": "Lahore, Punjab",
+   "detailed": true,
+   "id": "6d58740e437e9b8a"
+  },
+  {
+   "title": "University of Rasul Mandi Bahauddin Jobs 2027 for Professors",
+   "link": "https://www.jobz.pk/university-of-rasul-mandi-bahauddin-jobs-2027-for-professors_jobs-796063.html",
+   "source": "Punjab government ads",
+   "first_seen": "2026-12-26 14:47",
+   "official_src": false,
+   "cat": "edu",
+   "region": "punjab",
+   "edu": [
+    "bachelor",
+    "phd"
+   ],
+   "deadline": "2027-01-08",
+   "posted": "2026-12-26",
+   "paper": "Jang",
+   "dept": "University of Rasul",
+   "place": "Mandi Bahauddin, Punjab",
+   "about": "University of Rasul invites applications for job positions advertised in daily Jang dated 26 December 2026 for following vacancies in Mandi Bahauddin, mandi bahauddin Punjab Pakistan.",
+   "detailed": true,
+   "id": "43a6cedc2c44101d"
+  },
+  {
+   "title": "Bureau of Aircraft Safety Investigation Pakistan BASIP Jobs",
+   "link": "https://www.jobz.pk/bureau-of-aircraft-safety-investigation-pakistan-basip-jobs_jobs-796059.html",
+   "source": "Punjab government ads",
+   "first_seen": "2026-12-26 14:47",
+   "official_src": false,
+   "cat": "gov",
+   "region": "punjab",
+   "edu": [
+    "primary",
+    "matric",
+    "inter",
+    "bachelor"
+   ],
+   "deadline": "2026-12-31",
+   "posted": "2026-12-26",
+   "paper": "Dawn",
+   "dept": "Bureau of Aircraft Safety Investigation Pakistan BASIP",
+   "place": "Rawalpindi, Punjab",
+   "detailed": true,
+   "id": "2599a3c7fc34287a"
+  },
+  {
+   "title": "Nawaz Sharif Cardiac Center NSCC Samli Murree Jobs 2027",
+   "link": "https://www.jobz.pk/nawaz-sharif-cardiac-center-nscc-samli-murree-jobs-2027_jobs-796058.html",
+   "source": "Punjab government ads",
+   "first_seen": "2026-12-26 14:47",
+   "official_src": false,
+   "cat": "gov",
+   "region": "punjab",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-10",
+   "posted": "2026-12-26",
+   "paper": "The News",
+   "dept": "Nawaz Sharif Institute of Cardiology",
+   "place": "Murree, Punjab",
+   "about": "Nawaz Sharif Institute of Cardiology invites applications for job positions advertised in daily The News dated 26 December 2026 for following vacancies in Murree, rawalpindi Punjab Pakistan.",
+   "detailed": true,
+   "id": "bde67c2451dd8d54"
+  },
+  {
+   "title": "Regional Directorate Anti Narcotics Force Balochistan Jobs",
+   "link": "https://www.jobz.pk/regional-directorate-anti-narcotics-force-balochistan-jobs_jobs-796152.html",
+   "source": "Balochistan government ads",
+   "first_seen": "2026-12-26 14:47",
+   "official_src": false,
+   "cat": "law",
+   "region": "balochistan",
+   "edu": [
+    "bachelor"
+   ],
+   "deadline": "2027-02-05",
+   "posted": "2026-12-26",
+   "paper": "Express",
+   "dept": "Anti Narcotics Force ANF",
+   "place": "Quetta, Balochistan",
+   "detailed": true,
+   "id": "52f3a6c97fb2c324"
+  },
+  {
+   "title": "Vacant Positions at Municipal Committee",
+   "link": "https://www.jobz.pk/vacant-positions-at-municipal-committee_jobs-796115.html",
+   "source": "Balochistan government ads",
+   "first_seen": "2026-12-26 14:47",
+   "official_src": false,
+   "cat": "gov",
+   "region": "balochistan",
+   "edu": [
+    "primary",
+    "middle"
+   ],
+   "deadline": "2027-01-08",
+   "posted": "2026-12-26",
+   "paper": "Other",
+   "dept": "Municipal Committee",
+   "place": "Khuzdar, Balochistan",
+   "detailed": true,
+   "id": "6601cad1de79c51a"
+  },
+  {
+   "title": "Office Staff Jobs New Branches Private",
+   "link": "https://www.jobz.pk/office-staff-jobs-new-branches-private_jobs-796176.html",
+   "source": "Islamabad government ads",
+   "first_seen": "2026-12-26 14:47",
+   "official_src": false,
+   "cat": "gov",
+   "region": "federal",
+   "edu": [
+    "middle",
+    "master"
+   ],
+   "deadline": "2026-12-31",
+   "posted": "2026-12-26",
+   "paper": "Dunya",
+   "dept": "Private Organization",
+   "place": "Islamabad, Islamabad",
+   "detailed": true,
+   "id": "1d405764b6855906"
+  },
+  {
+   "title": "Fellowship Program at Higher Education Commission HEC",
+   "link": "https://www.jobz.pk/fellowship-program-at-higher-education-commission-hec_jobs-796150.html",
+   "source": "Islamabad government ads",
+   "first_seen": "2026-12-26 14:47",
+   "official_src": false,
+   "cat": "edu",
+   "region": "federal",
+   "edu": [
+    "phd"
+   ],
+   "deadline": "2027-01-28",
+   "posted": "2026-12-26",
+   "paper": "Express",
+   "dept": "Higher Education Commission HEC",
+   "place": "Islamabad, Islamabad",
+   "posts": "postdoctoral fellowship, Phd etc. educational qualification will be preferred",
+   "about": "Higher Education Commission HEC invites applications for job positions advertised in daily Express dated 26 December 2026 for following vacancies in H-9 Islamabad, islamabad Islamabad Pakistan.",
+   "detailed": true,
+   "id": "37f99313ed0a7937"
+  },
+  {
+   "title": "ECP Election Commission of Pakistan Islamabad Jobs 2027",
+   "link": "https://www.jobz.pk/ecp-election-commission-of-pakistan-islamabad-jobs-2027_jobs-796146.html",
+   "source": "Islamabad government ads",
+   "first_seen": "2026-12-26 14:47",
+   "official_src": false,
+   "cat": "gov",
+   "region": "federal",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-14",
+   "posted": "2026-12-26",
+   "paper": "Express",
+   "dept": "Election Commission of Pakistan ECP",
+   "place": "Islamabad, Islamabad",
+   "detailed": true,
+   "id": "8a2325ea8afc1c3d"
+  },
+  {
+   "title": "Election Commission of Pakistan ECP Islamabad Jobs 2027",
+   "link": "https://www.jobz.pk/election-commission-of-pakistan-ecp-islamabad-jobs-2027_jobs-796057.html",
+   "source": "Islamabad government ads",
+   "first_seen": "2026-12-26 14:47",
+   "official_src": false,
+   "cat": "gov",
+   "region": "federal",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-14",
+   "posted": "2026-12-26",
+   "paper": "The News",
+   "dept": "Election Commission of Pakistan ECP",
+   "place": "Islamabad, Islamabad",
+   "detailed": true,
+   "id": "96c8b3ce7d9ac46d"
+  },
   {
    "title": "Youth Affairs & Sports Department Punjab Jobs 2027",
    "link": "https://www.jobz.pk/youth-affairs-sports-department-punjab-jobs-2027_jobs-796046.html",
