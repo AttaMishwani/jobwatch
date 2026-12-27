@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-27 18:03",
+ "updated": "2026-12-28 00:41",
  "sources": {
   "National Jobs Portal (official)": {
    "state": "ok",
-   "note": "83 posts listed"
+   "note": "74 posts listed"
   },
   "NADRA ads": {
    "state": "ok",
@@ -15,7 +15,7 @@
   },
   "Police ads": {
    "state": "ok",
-   "note": "5 posts listed"
+   "note": "6 posts listed"
   },
   "Rangers ads": {
    "state": "ok",
@@ -35,23 +35,23 @@
   },
   "Army ads": {
    "state": "ok",
-   "note": "18 posts listed"
+   "note": "19 posts listed"
   },
   "Navy ads": {
    "state": "ok",
-   "note": "3 posts listed"
+   "note": "4 posts listed"
   },
   "Air Force ads": {
    "state": "ok",
-   "note": "4 posts listed"
+   "note": "5 posts listed"
   },
   "Government ads": {
    "state": "ok",
-   "note": "45 posts listed"
+   "note": "48 posts listed"
   },
   "Government ads, page 2": {
    "state": "ok",
-   "note": "37 posts listed"
+   "note": "38 posts listed"
   },
   "Sindh government ads": {
    "state": "ok",
@@ -75,7 +75,7 @@
   },
   "Punjab ads": {
    "state": "ok",
-   "note": "41 posts listed"
+   "note": "43 posts listed"
   },
   "KPK ads": {
    "state": "ok",
@@ -87,10 +87,318 @@
   },
   "Islamabad government ads": {
    "state": "ok",
-   "note": "35 posts listed"
+   "note": "34 posts listed"
   }
  },
  "jobs": [
+  {
+   "title": "Driver Constable Jobs in Special Protection Unit Punjab Police December 2026 / 2027 Application Form SPU",
+   "link": "https://www.pakistanjobsbank.com/Jobs/75913/Driver-Constable-Jobs-in-Special-Protection-Unit-Punjab-Police-December-2026-2027-Application-Form-SPU-Latest/",
+   "source": "Police ads",
+   "first_seen": "2026-12-28 00:41",
+   "official_src": false,
+   "cat": "law",
+   "region": "punjab",
+   "edu": [],
+   "posts": "49 Driver Constables",
+   "place": "Punjab",
+   "paper": "Jang",
+   "posted": "2026-12-27",
+   "official": "https://punjabpolice.gov.pk/",
+   "detailed": true,
+   "id": "7f5bb4335834cb0d"
+  },
+  {
+   "title": "NUMS University Rawalpindi Jobs December 2026 / 2027 Apply Online Teaching Faculty & Others",
+   "link": "https://www.pakistanjobsbank.com/Jobs/75924/NUMS-University-Rawalpindi-Jobs-December-2026-2027-Apply-Online-Teaching-Faculty-Others-Latest/",
+   "source": "Army ads",
+   "first_seen": "2026-12-28 00:41",
+   "official_src": false,
+   "cat": "forces",
+   "region": "punjab",
+   "edu": [],
+   "posts": "=== Professor, Associate Professors ===, === Assistant Professors, Lecturers ===, Anatomy, Physiology, Internal Medicine, Pathology, General Surgery, Biochemistry, Pharmacology, Psychiatry, Pediatrics",
+   "place": "Rawalpindi, Punjab",
+   "paper": "Jang",
+   "posted": "2026-12-27",
+   "detailed": true,
+   "id": "7bd6e71210352d3f"
+  },
+  {
+   "title": "Civilian Instructor Jobs in Pakistan Navy December 2026 / 2027 PNS RAHNUMA",
+   "link": "https://www.pakistanjobsbank.com/Jobs/75919/Civilian-Instructor-Jobs-in-Pakistan-Navy-December-2026-2027-PNS-RAHNUMA-Latest/",
+   "source": "Navy ads",
+   "first_seen": "2026-12-28 00:41",
+   "official_src": false,
+   "cat": "forces",
+   "region": "sindh",
+   "edu": [],
+   "posts": "Civilian Instructors (BPS-17)",
+   "bps": "BPS-17",
+   "place": "Karachi, Sindh",
+   "paper": "Dawn",
+   "posted": "2026-12-27",
+   "detailed": true,
+   "id": "5ef95b90b626f3eb"
+  },
+  {
+   "title": "Teaching Jobs in Fazaia Inter College Rawalpindi December 2026 / 2027 Jinnah Campus",
+   "link": "https://www.pakistanjobsbank.com/Jobs/75911/Teaching-Jobs-in-Fazaia-Inter-College-Rawalpindi-December-2026-2027-Jinnah-Campus-Latest/",
+   "source": "Air Force ads",
+   "first_seen": "2026-12-28 00:41",
+   "official_src": false,
+   "cat": "edu",
+   "region": "punjab",
+   "edu": [
+    "inter"
+   ],
+   "posts": "=== Teachers ===, Physics, Chemistry, Biology, Maths, Computer, English, Urdu, Science, Islamiat, Art, Music Teacher, === Others ===, Caretaker",
+   "place": "Rawalpindi, Punjab",
+   "paper": "Express",
+   "posted": "2026-12-27",
+   "detailed": true,
+   "id": "ec2ba96bbadfc8a8"
+  },
+  {
+   "title": "PKLI Lahore Jobs December 2026 / 2027 Apply Online Pakistan Kidney and Liver Institute",
+   "link": "https://www.pakistanjobsbank.com/Jobs/75912/PKLI-Lahore-Jobs-December-2026-2027-Apply-Online-Pakistan-Kidney-and-Liver-Institute-Latest/",
+   "source": "Government ads",
+   "first_seen": "2026-12-28 00:41",
+   "official_src": false,
+   "cat": "gov",
+   "region": "punjab",
+   "edu": [],
+   "posts": "=== Clinical ===, Clinical Fellow - Anesthesia, Registrar - Bone Marrow Transplant, Senior Registrar - Critical Care, Registrar - Critical, Clinical Fellow - Pediatric Critical Care, Clinical Coordina",
+   "place": "Lahore, Punjab",
+   "paper": "Jang",
+   "posted": "2026-12-27",
+   "detailed": true,
+   "id": "5c17c8959696e9db"
+  },
+  {
+   "title": "Sheikh Mohamed Bin Zayed al Nahyan Institute of Cardiology Quetta Jobs December 2026 / 2027 Application Form",
+   "link": "https://www.pakistanjobsbank.com/Jobs/75914/Sheikh-Mohamed-Bin-Zayed-al-Nahyan-Institute-of-Cardiology-Quetta-Jobs-December-2026-2027-Application-Form-Latest/",
+   "source": "Government ads",
+   "first_seen": "2026-12-28 00:41",
+   "official_src": false,
+   "cat": "gov",
+   "region": "balochistan",
+   "edu": [
+    "inter"
+   ],
+   "posts": "=== Professors (BPS-20) ===, Cardiology, === Associate Professors (BPS-19) ===, Cardiology, Pediatric Cardiology, Cardiac Surgery, Intensivist, === Assistant Professors (BPS-18) ===, Cardiology, Inter",
+   "bps": "BPS-01 to 20",
+   "place": "Quetta, Balochistan",
+   "paper": "Jang",
+   "posted": "2026-12-27",
+   "official": "https://smbzanicq.gob.pk/careers/",
+   "detailed": true,
+   "id": "4d60abb9afdeb18a"
+  },
+  {
+   "title": "Anjuman Himayat e Islam Lahore Jobs December 2026 / 2027 Lecturers, Lab Assistant & Others",
+   "link": "https://www.pakistanjobsbank.com/Jobs/75921/Anjuman-Himayat-e-Islam-Lahore-Jobs-December-2026-2027-Lecturers-Lab-Assistant-Others-Latest/",
+   "source": "Government ads",
+   "first_seen": "2026-12-28 00:41",
+   "official_src": false,
+   "cat": "edu",
+   "region": "punjab",
+   "edu": [],
+   "posts": "Assistant Secretary, Estate Officer, Superintendent, Accounts Assistant, Lecturer - Computer Science, Lecturer - Mathematics, Lab Assistant, Chowkidar, Aya",
+   "place": "Lahore, Punjab",
+   "paper": "Jang",
+   "posted": "2026-12-27",
+   "detailed": true,
+   "id": "75ffe27d3ccaa986"
+  },
+  {
+   "title": "College Education Works Division Shaheed Benazirabad Jobs December 2026 / 2027 Naib Qasid, Chowkidar & Others",
+   "link": "https://www.pakistanjobsbank.com/Jobs/75922/College-Education-Works-Division-Shaheed-Benazirabad-Jobs-December-2026-2027-Naib-Qasid-Chowkidar-Others-Latest/",
+   "source": "Government ads",
+   "first_seen": "2026-12-28 00:41",
+   "official_src": false,
+   "cat": "edu",
+   "region": "sindh",
+   "edu": [],
+   "posts": "Driver (BPS-04), Naib Qasid (BPS-01), Sanitary Worker (BPS-01), Chowkidar (BPS-01), Helper (BPS-01)",
+   "bps": "BPS-01 to 04",
+   "place": "Shaheed Benazirabad, Sindh",
+   "paper": "Jang",
+   "posted": "2026-12-27",
+   "detailed": true,
+   "id": "aa98841c945e2ee0"
+  },
+  {
+   "title": "PO Box 06 GPO Hyderabad Jobs December 2026 / 2027 Data Processing Assistants & Others Public Sector Organization",
+   "link": "https://www.pakistanjobsbank.com/Jobs/75925/PO-Box-06-GPO-Hyderabad-Jobs-December-2026-2027-Data-Processing-Assistants-Others-Public-Sector-Organization-Latest/",
+   "source": "Government ads",
+   "first_seen": "2026-12-28 00:41",
+   "official_src": false,
+   "cat": "gov",
+   "region": "sindh",
+   "edu": [],
+   "posts": "GIS Specialist, IT Operations & Dev Ops Manager, System Administrator, Web Administrator & Mobile Application Support Officer, Data Processing Assistants, Cleaner, Chowkidar",
+   "place": "Hyderabad, Sindh",
+   "paper": "Jang",
+   "posted": "2026-12-27",
+   "detailed": true,
+   "id": "a8e4e3c349d2c0de"
+  },
+  {
+   "title": "Field Monitoring Officer Jobs in Suthra Punjab Agency Okara December 2026 / 2027 Walk in Interview",
+   "link": "https://www.pakistanjobsbank.com/Jobs/75926/Field-Monitoring-Officer-Jobs-in-Suthra-Punjab-Agency-Okara-December-2026-2027-Walk-in-Interview-Latest/",
+   "source": "Government ads",
+   "first_seen": "2026-12-28 00:41",
+   "official_src": false,
+   "cat": "gov",
+   "region": "punjab",
+   "edu": [],
+   "posts": "19 Field Monitoring Officers (FMO)",
+   "place": "Okara",
+   "paper": "Jang",
+   "posted": "2026-12-27",
+   "detailed": true,
+   "id": "bf1876c1f0f5b9d8"
+  },
+  {
+   "title": "Consultant Jobs in Public Sector Organization December 2026 / 2027 careerjobs1737 com Apply Online NDC / NESCOM",
+   "link": "https://www.pakistanjobsbank.com/Jobs/75920/Consultant-Jobs-in-Public-Sector-Organization-December-2026-2027-careerjobs1737-com-Apply-Online-NDC-NESCOM-Latest/",
+   "source": "Government ads",
+   "first_seen": "2026-12-28 00:41",
+   "official_src": false,
+   "cat": "gov",
+   "region": "all",
+   "edu": [],
+   "posts": "=== Senior Consultants ===, Engineering / Project Management, Supply Chain Management, Artificial Intelligence, Mechanical / Industrial",
+   "place": "Pakistan",
+   "paper": "The News",
+   "posted": "2026-12-27",
+   "detailed": true,
+   "id": "d54b0512250320ea"
+  },
+  {
+   "title": "CDA Jobs December 2026 / 2027 Apply Online Assistant Managers / Engineers & Others Capital Development Authority",
+   "link": "https://www.pakistanjobsbank.com/Jobs/75907/CDA-Jobs-December-2026-2027-Apply-Online-Assistant-Managers-Engineers-Others-Capital-Development-Authority-Latest/",
+   "source": "Government ads",
+   "first_seen": "2026-12-28 00:41",
+   "official_src": false,
+   "cat": "eng",
+   "region": "federal",
+   "edu": [],
+   "posts": "=== PPS-12 ===, 01 Chief Operating Officer, === 09 General Managers (PPS-11) ===, Project Management, 01 General Manager - Planning & Design, Engineering & Technical, Services, Human Resources, Procur",
+   "place": "Islamabad",
+   "official": "https://www.cda.gov.pk/jobs/",
+   "detailed": true,
+   "id": "c4c0e087eaa6888a"
+  },
+  {
+   "title": "National Bank of Pakistan Jobs December 2026 / 2027 Apply Online Processing Officers & Unit Head NBP",
+   "link": "https://www.pakistanjobsbank.com/Jobs/75910/National-Bank-of-Pakistan-Jobs-December-2026-2027-Apply-Online-Processing-Officers-Unit-Head-NBP-Latest/",
+   "source": "Government ads",
+   "first_seen": "2026-12-28 00:41",
+   "official_src": false,
+   "cat": "money",
+   "region": "all",
+   "edu": [],
+   "posts": "Unit Head - Personal Loan (OG-I), Processing Officers (OG-III / OG-II)",
+   "place": "Pakistan",
+   "paper": "Dawn",
+   "posted": "2026-12-27",
+   "detailed": true,
+   "id": "d3cfe50b79a530e4"
+  },
+  {
+   "title": "Karachi Port Trust Jobs December 2026 / 2027 Application Form Tug Commanders, Operation Room Officers & Others",
+   "link": "https://www.pakistanjobsbank.com/Jobs/75918/Karachi-Port-Trust-Jobs-December-2026-2027-Application-Form-Tug-Commanders-Operation-Room-Officers-Others-Latest/",
+   "source": "Government ads",
+   "first_seen": "2026-12-28 00:41",
+   "official_src": false,
+   "cat": "gov",
+   "region": "sindh",
+   "edu": [
+    "master"
+   ],
+   "posts": "Tug Commander (BPS-19), Tug Commander (BPS-18), Operation Room Officers (BPS-17), Assistant Dock Master (BPS-17), Programmer (BPS-17), IT Support Officer (BPS-17)",
+   "bps": "BPS-17 to 19",
+   "place": "Karachi, Sindh",
+   "paper": "Dawn",
+   "posted": "2026-12-27",
+   "official": "https://kpt.gov.pk/careers",
+   "detailed": true,
+   "id": "7f35807ed2c27607"
+  },
+  {
+   "title": "TEVTA Punjab Jobs December 2026 / 2027 Shop Assistant, Clerk, Computer Teacher & Sweeper",
+   "link": "https://www.pakistanjobsbank.com/Jobs/75915/TEVTA-Punjab-Jobs-December-2026-2027-Shop-Assistant-Clerk-Computer-Teacher-Sweeper-Latest/",
+   "source": "Government ads",
+   "first_seen": "2026-12-28 00:41",
+   "official_src": false,
+   "cat": "edu",
+   "region": "punjab",
+   "edu": [],
+   "posts": "Shop Assistant, Clerk, Computer Teacher, Sweeper",
+   "place": "Fateh Jang, Attock, Punjab",
+   "detailed": true,
+   "id": "815a135f6d8f53e8"
+  },
+  {
+   "title": "Instructor Required at Pakistan Navy in 2027",
+   "link": "https://www.jobz.pk/instructor-required-at-pakistan-navy-in-2027_jobs-796391.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-28 00:41",
+   "official_src": false,
+   "cat": "edu",
+   "region": "sindh",
+   "edu": [
+    "master",
+    "phd"
+   ],
+   "deadline": "2027-01-11",
+   "posted": "2026-12-27",
+   "paper": "Dawn",
+   "dept": "Housing Directorate of Pakistan Navy",
+   "place": "Karachi, Sindh",
+   "about": "Housing Directorate of Pakistan Navy invites applications from eligible candidates for the post of instructor as per advertisement of December 27, 2026 published in daily Dawn Newspaper. Preferred Education is Phd, MS, Master and Mphil etc.",
+   "detailed": true,
+   "id": "a5b685d2c4ee96e1"
+  },
+  {
+   "title": "Fine Packages Pvt Ltd Lahore Jobs December 2026 / 2027 MTO, Accounts / Admin Officers & Others",
+   "link": "https://www.pakistanjobsbank.com/Jobs/75916/Fine-Packages-Pvt-Ltd-Lahore-Jobs-December-2026-2027-MTO-Accounts-Admin-Officers-Others-Latest/",
+   "source": "Punjab ads",
+   "first_seen": "2026-12-28 00:41",
+   "official_src": false,
+   "cat": "money",
+   "region": "punjab",
+   "edu": [],
+   "posts": "Manager Finance & Accounts, MTO - Operations, General Manager - Admin & HR, Admin Officer, Accounts Officer, HR Manager, Sales Executive, Sales Coordinator",
+   "place": "Lahore, Punjab",
+   "paper": "Dawn",
+   "posted": "2026-12-27",
+   "detailed": true,
+   "id": "c61dec893065e060"
+  },
+  {
+   "title": "Latest Careers Opportunity at Capital Development Authority",
+   "link": "https://www.jobz.pk/latest-careers-opportunity-at-capital-development-authority_jobs-796390.html",
+   "source": "Islamabad government ads",
+   "first_seen": "2026-12-28 00:41",
+   "official_src": false,
+   "cat": "gov",
+   "region": "federal",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-23",
+   "posted": "2026-12-27",
+   "paper": "Dawn",
+   "dept": "Capital Development Authority CDA",
+   "place": "Islamabad, Islamabad",
+   "about": "Capital Development Authority CDA invites applications from eligible candidates for the post of mechanical engineer, manager project, engineer project support, manager qc, assistant engineer, manager, assistant manager qc, staff officer to chief executive officer, manager planning design, draftsman, manager qa,...",
+   "detailed": true,
+   "id": "680c81fb8505597e"
+  },
   {
    "title": "Latest Karachi Port Trust Jobs 2026",
    "link": "https://www.jobz.pk/latest-karachi-port-trust-jobs-2026_jobs-796385.html",
@@ -808,9 +1116,17 @@
    "official_src": false,
    "cat": "gov",
    "region": "punjab",
-   "edu": [],
-   "tries": 1,
-   "id": "acc98cf5e60df957"
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "id": "acc98cf5e60df957",
+   "deadline": "2027-01-14",
+   "posted": "2026-12-27",
+   "paper": "Jang",
+   "dept": "Pakistan Kidney And Liver Institute And Research Centre PKLI",
+   "place": "Lahore, Punjab",
+   "detailed": true
   },
   {
    "title": "Nawaz Sharif Center of Excellence for ECE Lahore Jobs 2026",
@@ -921,9 +1237,17 @@
    "official_src": false,
    "cat": "health",
    "region": "punjab",
-   "edu": [],
-   "tries": 1,
-   "id": "f7742ccd10718e53"
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "id": "f7742ccd10718e53",
+   "deadline": "2027-01-11",
+   "posted": "2026-12-27",
+   "paper": "of December 27, 2026 for location Rawalp",
+   "dept": "National University of Medical Sciences NUMS",
+   "place": "Rawalpindi, Punjab",
+   "detailed": true
   },
   {
    "title": "Jobs Vacant at Bureau of Aircraft Safety Investigation",
@@ -954,9 +1278,17 @@
    "official_src": false,
    "cat": "money",
    "region": "punjab",
-   "edu": [],
-   "tries": 1,
-   "id": "f2e010692b4ce4ae"
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "id": "f2e010692b4ce4ae",
+   "deadline": "2027-01-08",
+   "posted": "2026-12-27",
+   "paper": "Dawn",
+   "dept": "National Bank of Pakistan NBP",
+   "place": "Faisalabad, Punjab",
+   "detailed": true
   },
   {
    "title": "Notice for Job at SMBZAN Institute of Cardiology Quetta",
@@ -3673,28 +4005,6 @@
    "id": "0728b3140b13574b"
   },
   {
-   "title": "Balochistan Agriculture College Quetta Job 2026",
-   "link": "https://www.jobz.pk/balochistan-agriculture-college-quetta-job-2026_jobs-795951.html",
-   "source": "Balochistan government ads",
-   "first_seen": "2026-12-24 21:14",
-   "official_src": false,
-   "cat": "edu",
-   "region": "balochistan",
-   "edu": [
-    "matric",
-    "inter",
-    "bachelor"
-   ],
-   "deadline": "2026-12-27",
-   "posted": "2026-12-24",
-   "paper": "Jang",
-   "dept": "Balochistan Agriculture College",
-   "place": "Quetta, Balochistan",
-   "about": "Balochistan Agriculture College invites applications for job positions advertised in daily Jang dated 24 December 2026 for following vacancies in Quetta, quetta Balochistan Pakistan.",
-   "detailed": true,
-   "id": "cb801031fb0d8f21"
-  },
-  {
    "title": "SMBZAN Institute of Cardiology Quetta Jobs Notice 2026",
    "link": "https://www.jobz.pk/smbzan-institute-of-cardiology-quetta-jobs-notice-2026_jobs-795950.html",
    "source": "Balochistan government ads",
@@ -5746,25 +6056,6 @@
    "id": "1b8d0e47278a3636"
   },
   {
-   "title": "Apply for Sindh Social Protection Authority SSPA Careers",
-   "link": "https://www.jobz.pk/apply-for-sindh-social-protection-authority-sspa-careers_jobs-795732.html",
-   "source": "Sindh government ads",
-   "cat": "gov",
-   "region": "sindh",
-   "first_seen": "2026-12-22 21:41",
-   "deadline": "2026-12-27",
-   "posted": "2026-12-22",
-   "paper": "Jang",
-   "edu": [
-    "master"
-   ],
-   "dept": "Sindh Social Protection Authority SSPA",
-   "place": "Karachi, Sindh",
-   "about": "Sindh Social Protection Authority SSPA invites applications from eligible candidates for the post of head of operations as per advertisement of December 22, 2026 published in daily Jang Newspaper. Educational qualifications required Master etc.",
-   "detailed": true,
-   "id": "ac895cc43a2e163e"
-  },
-  {
    "title": "Drivers Required at Chhipa Welfare Association",
    "link": "https://www.jobz.pk/drivers-required-at-chhipa-welfare-association_jobs-795730.html",
    "source": "Sindh government ads",
@@ -6344,26 +6635,6 @@
    "place": "Sanghar, Sindh",
    "detailed": true,
    "id": "e28b675b59a3c0da"
-  },
-  {
-   "title": "Staff Required at Sindh Police in 2026 2027",
-   "link": "https://www.jobz.pk/staff-required-at-sindh-police-in-2026-2027_jobs-795561.html",
-   "source": "Sindh government ads",
-   "cat": "law",
-   "region": "sindh",
-   "first_seen": "2026-12-22 03:34",
-   "deadline": "2026-12-27",
-   "posted": "2026-12-21",
-   "paper": "Jang",
-   "edu": [
-    "primary",
-    "middle",
-    "matric"
-   ],
-   "dept": "Sindh Police",
-   "place": "Karachi, Sindh",
-   "detailed": true,
-   "id": "cd626b7f2f3830f0"
   },
   {
    "title": "Latest Jobs at College Education Works in 2026",
@@ -7330,178 +7601,6 @@
    "about": "The selected candidate will be responsible for performing assigned duties, driving official vehicles for transporting officers, following traffic laws, and ensuring compliance with organizational policies and procedures.",
    "detailed": true,
    "id": "4870a77201b7a8c7"
-  },
-  {
-   "title": "Junior Digital Analyst, National Forensics Agency",
-   "link": "https://www.njp.gov.pk/jobs/10782",
-   "source": "National Jobs Portal (official)",
-   "cat": "tech",
-   "region": "federal",
-   "first_seen": "2026-12-20 21:13",
-   "official": "https://www.njp.gov.pk/jobs/10782",
-   "seats": 6,
-   "edu": [
-    "bachelor"
-   ],
-   "qual": "A minimum of a Bachelor’s degree (16 Years of Education) in Software Development / Cybersecurity/ Electronics / Mechatro",
-   "deadline": "2026-12-27",
-   "place": "NFA , Islamabad or anywhere within Pakistan as the Competent Authority may decid",
-   "detailed": true,
-   "id": "1a28a90464b2f574"
-  },
-  {
-   "title": "Junior Forensics Analyst, National Forensics Agency",
-   "link": "https://www.njp.gov.pk/jobs/10783",
-   "source": "National Jobs Portal (official)",
-   "cat": "tech",
-   "region": "federal",
-   "first_seen": "2026-12-20 21:13",
-   "official": "https://www.njp.gov.pk/jobs/10783",
-   "seats": 2,
-   "edu": [
-    "bachelor"
-   ],
-   "qual": "A minimum of a Bachelor’s degree (16 Years of Education) in Software Development / Cybersecurity/ Electronics / Mechatro",
-   "deadline": "2026-12-27",
-   "place": "NFA , Islamabad or anywhere within Pakistan as the Competent Authority may decid",
-   "about": "• Design, simulate, and route multi-layer, high-reliability Printed Circuit Boards (PCBs) from schematic capture through Gerber generation and fabrication coordination.",
-   "detailed": true,
-   "id": "2404a5e693df18f8"
-  },
-  {
-   "title": "Hardware Modification Expert, National Forensics Agency",
-   "link": "https://www.njp.gov.pk/jobs/10784",
-   "source": "National Jobs Portal (official)",
-   "cat": "tech",
-   "region": "federal",
-   "first_seen": "2026-12-20 21:13",
-   "official": "https://www.njp.gov.pk/jobs/10784",
-   "seats": 1,
-   "edu": [
-    "inter"
-   ],
-   "qual": "Diploma/ Certificate in mobile/ digital hardware repair / maintenance",
-   "deadline": "2026-12-27",
-   "place": "NFA , Islamabad or anywhere within Pakistan as the Competent Authority may decid",
-   "about": "• Modify, customize, and re-engineer existing printed circuit boards (PCBs), consumer/industrial electronics, and embedded modules to integrate new sensors, transceivers, or custom functionalities.",
-   "detailed": true,
-   "id": "58dc90f6225614ad"
-  },
-  {
-   "title": "Technical Office Assistant, National Forensics Agency",
-   "link": "https://www.njp.gov.pk/jobs/10785",
-   "source": "National Jobs Portal (official)",
-   "cat": "tech",
-   "region": "federal",
-   "first_seen": "2026-12-20 21:13",
-   "official": "https://www.njp.gov.pk/jobs/10785",
-   "seats": 1,
-   "edu": [
-    "bachelor",
-    "master"
-   ],
-   "qual": "A minimum of a Bachelor’s /master’s degree (16 Years of Education) in Arts, Social sciences Commerce, Finance, or equiva",
-   "deadline": "2026-12-27",
-   "place": "NFA , Islamabad or anywhere within Pakistan as the Competent Authority may decid",
-   "about": "• Performing typing, data entry, and preparing simple rough drafts.",
-   "detailed": true,
-   "id": "9bcf7520f06609bc"
-  },
-  {
-   "title": "Admin Supervisor, National Forensics Agency",
-   "link": "https://www.njp.gov.pk/jobs/10786",
-   "source": "National Jobs Portal (official)",
-   "cat": "tech",
-   "region": "federal",
-   "first_seen": "2026-12-20 21:13",
-   "official": "https://www.njp.gov.pk/jobs/10786",
-   "seats": 1,
-   "edu": [
-    "matric"
-   ],
-   "qual": "A minimum of Matriculation or equivalent qualification from a local Recognized Board",
-   "deadline": "2026-12-27",
-   "place": "NFA , Islamabad or anywhere within Pakistan as the Competent Authority may decid",
-   "about": "• Supervise day-to-day administrative operations to ensure the efficient functioning of the office.",
-   "detailed": true,
-   "id": "b7f675340d1f09bc"
-  },
-  {
-   "title": "Cook, National Forensics Agency",
-   "link": "https://www.njp.gov.pk/jobs/10787",
-   "source": "National Jobs Portal (official)",
-   "cat": "tech",
-   "region": "federal",
-   "first_seen": "2026-12-20 21:13",
-   "official": "https://www.njp.gov.pk/jobs/10787",
-   "seats": 1,
-   "edu": [
-    "primary",
-    "inter",
-    "bachelor"
-   ],
-   "qual": "Literate with 10 to 15 Years cooking expertise. Preference will be given to those having a cooking diploma or certificat",
-   "deadline": "2026-12-27",
-   "place": "NFA , Islamabad or anywhere within Pakistan as the Competent Authority may decid",
-   "detailed": true,
-   "id": "153c4e35e0ad2229"
-  },
-  {
-   "title": "Consultant (Media Communication/ Public Relation), National Forensics Agency",
-   "link": "https://www.njp.gov.pk/jobs/10788",
-   "source": "National Jobs Portal (official)",
-   "cat": "tech",
-   "region": "federal",
-   "first_seen": "2026-12-20 21:13",
-   "official": "https://www.njp.gov.pk/jobs/10788",
-   "seats": 1,
-   "edu": [
-    "bachelor"
-   ],
-   "qual": "Graduation in any subject of Social Sciences preferably in Mass Communication, IR, Political Science & Economics etc",
-   "deadline": "2026-12-27",
-   "place": "NFA , Islamabad or anywhere within Pakistan as the Competent Authority may decid",
-   "detailed": true,
-   "id": "f0208b014b6f7a23"
-  },
-  {
-   "title": "Forensic Analyst (FA) Explosive, National Forensics Agency",
-   "link": "https://www.njp.gov.pk/jobs/10789",
-   "source": "National Jobs Portal (official)",
-   "cat": "tech",
-   "region": "federal",
-   "first_seen": "2026-12-20 21:13",
-   "official": "https://www.njp.gov.pk/jobs/10789",
-   "seats": 1,
-   "edu": [
-    "bachelor",
-    "master"
-   ],
-   "qual": "A minimum of BS/BE/MSc (16 years education) in Chemistry or Pharmaceutical Chemistry or Analytical Chemistry or Forensic",
-   "deadline": "2026-12-27",
-   "place": "NFA , Islamabad or anywhere within Pakistan as the Competent Authority may decid",
-   "about": "• Performs forensic analysis in compliance with approved standards and prepares technical reports.",
-   "detailed": true,
-   "id": "c4e9e461aed3bc47"
-  },
-  {
-   "title": "Forensic Consultant, National Forensics Agency",
-   "link": "https://www.njp.gov.pk/jobs/10790",
-   "source": "National Jobs Portal (official)",
-   "cat": "tech",
-   "region": "federal",
-   "first_seen": "2026-12-20 21:13",
-   "official": "https://www.njp.gov.pk/jobs/10790",
-   "seats": 1,
-   "edu": [
-    "bachelor",
-    "master"
-   ],
-   "qual": "HEC-recognized Master's degree in forensics-related subjects with at least 16 years of education. Candidates with Forens",
-   "deadline": "2026-12-27",
-   "place": "NFA , Islamabad or anywhere within Pakistan as the Competent Authority may decid",
-   "detailed": true,
-   "id": "dec714f75500ee64"
   },
   {
    "title": "Stenotypist, Collectorate of Customs Appraisement Taftan",
@@ -9992,25 +10091,6 @@
    "place": "Karachi, Sindh",
    "detailed": true,
    "id": "9cc51855e7bb2466"
-  },
-  {
-   "title": "Situations Vacant at Sindh Police",
-   "link": "https://www.jobz.pk/situations-vacant-at-sindh-police_jobs-794997.html",
-   "source": "Sindh government ads",
-   "cat": "law",
-   "region": "sindh",
-   "first_seen": "2026-12-20 21:13",
-   "deadline": "2026-12-27",
-   "posted": "2026-12-20",
-   "paper": "Dawn",
-   "edu": [
-    "primary",
-    "middle"
-   ],
-   "dept": "Sindh Police",
-   "place": "Karachi, Sindh",
-   "detailed": true,
-   "id": "6375fcd432133e76"
   },
   {
    "title": "Job Post at College of Physicians and Surgeons Pakistan",
