@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 12:40",
+ "updated": "2026-12-28 15:40",
  "sources": {
   "Punjab Public Service Commission (official)": {
    "state": "ok",
@@ -23,6 +23,50 @@
   }
  },
  "jobs": [
+  {
+   "title": "Performing Arts Teacher, Children Library Complex Punjab, Lahore",
+   "link": "https://jobs.punjab.gov.pk/new_recruit/job_detail/performing-arts-teacher-4",
+   "source": "Punjab Jobs Portal (official)",
+   "first_seen": "2026-12-28 15:40",
+   "official_src": true,
+   "cat": "edu",
+   "region": "punjab",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "official": "https://jobs.punjab.gov.pk/new_recruit/job_detail/performing-arts-teacher-4",
+   "deadline": "2027-01-11",
+   "posted": "2026-12-28",
+   "seats": 1,
+   "age": "25 to 40 years",
+   "place": "Lahore, Punjab",
+   "bps": "Last Date to Apply",
+   "detailed": true,
+   "id": "3cbe15c515d890ab"
+  },
+  {
+   "title": "Swimming Coach, Children Library Complex Punjab, Lahore",
+   "link": "https://jobs.punjab.gov.pk/new_recruit/job_detail/swimming-coach-4",
+   "source": "Punjab Jobs Portal (official)",
+   "first_seen": "2026-12-28 15:40",
+   "official_src": true,
+   "cat": "gov",
+   "region": "punjab",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "official": "https://jobs.punjab.gov.pk/new_recruit/job_detail/swimming-coach-4",
+   "deadline": "2027-01-11",
+   "posted": "2026-12-28",
+   "seats": 1,
+   "age": "25 to 35 years",
+   "place": "Lahore, Punjab",
+   "bps": "Last Date to Apply",
+   "detailed": true,
+   "id": "29161abb9009ae6a"
+  },
   {
    "title": "Assistant Manager (HR), Admin & HR Wing",
    "link": "https://jobs.punjab.gov.pk/new_recruit/job_detail/assistant-manager-hr-28",
