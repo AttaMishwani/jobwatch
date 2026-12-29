@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-29 03:21",
+ "updated": "2026-12-29 11:58",
  "sources": {
   "National Jobs Portal (official)": {
    "state": "ok",
-   "note": "44 posts listed"
+   "note": "47 posts listed"
   },
   "NADRA ads": {
    "state": "ok",
@@ -91,6 +91,326 @@
   }
  },
  "jobs": [
+  {
+   "title": "Accounts / Audit Specialist, Engineering Development Board",
+   "link": "https://www.njp.gov.pk/jobs/10860",
+   "source": "National Jobs Portal (official)",
+   "first_seen": "2026-12-29 11:58",
+   "official_src": true,
+   "cat": "money",
+   "region": "federal",
+   "edu": [],
+   "official": "https://www.njp.gov.pk/jobs/10860",
+   "seats": 1,
+   "qual": "s",
+   "deadline": "2027-01-14",
+   "detailed": true,
+   "id": "fcd7b6abebefacdf"
+  },
+  {
+   "title": "Assistant (Accounts/ Audit), Engineering Development Board",
+   "link": "https://www.njp.gov.pk/jobs/10861",
+   "source": "National Jobs Portal (official)",
+   "first_seen": "2026-12-29 11:58",
+   "official_src": true,
+   "cat": "money",
+   "region": "federal",
+   "edu": [],
+   "official": "https://www.njp.gov.pk/jobs/10861",
+   "seats": 1,
+   "qual": "with 2-3 years relevant experience, office coordination and record management experience preferred",
+   "deadline": "2027-01-14",
+   "detailed": true,
+   "id": "3453339cbfd28599"
+  },
+  {
+   "title": "Assistant (Finance & Banking), Engineering Development Board",
+   "link": "https://www.njp.gov.pk/jobs/10862",
+   "source": "National Jobs Portal (official)",
+   "first_seen": "2026-12-29 11:58",
+   "official_src": true,
+   "cat": "money",
+   "region": "federal",
+   "edu": [],
+   "official": "https://www.njp.gov.pk/jobs/10862",
+   "seats": 1,
+   "qual": "with 2-3 years relevant experience, office coordination and record management experience preferred",
+   "deadline": "2027-01-14",
+   "detailed": true,
+   "id": "24197341efcc1a5d"
+  },
+  {
+   "title": "College of Nursing Sukkur Jobs 2026",
+   "link": "https://www.jobz.pk/college-of-nursing-sukkur-jobs-2026_jobs-796735.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-29 11:58",
+   "official_src": false,
+   "cat": "health",
+   "region": "sindh",
+   "edu": [
+    "primary",
+    "middle",
+    "matric"
+   ],
+   "deadline": "2027-01-13",
+   "posted": "2026-12-29",
+   "paper": "Dawn",
+   "dept": "College of Nursing",
+   "place": "Sukkur, Sindh",
+   "detailed": true,
+   "id": "b07bb007e3ab2718"
+  },
+  {
+   "title": "Liaquat University of Medical & Health Sciences Jobs 2026",
+   "link": "https://www.jobz.pk/liaquat-university-of-medical-health-sciences-jobs-2026_jobs-796720.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-29 11:58",
+   "official_src": false,
+   "cat": "health",
+   "region": "sindh",
+   "edu": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "deadline": "2027-01-13",
+   "posted": "2026-12-29",
+   "paper": "Dawn",
+   "dept": "Liaquat University of Medical & Health Sciences",
+   "place": "Jamshoro, Sindh",
+   "detailed": true,
+   "id": "ceca7a93780f9ae1"
+  },
+  {
+   "title": "Office of District Health Officer Kandhkot Jobs 2026",
+   "link": "https://www.jobz.pk/office-of-district-health-officer-kandhkot-jobs-2026_jobs-796715.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-29 11:58",
+   "official_src": false,
+   "cat": "health",
+   "region": "sindh",
+   "edu": [
+    "primary",
+    "middle",
+    "matric"
+   ],
+   "deadline": "2027-01-13",
+   "posted": "2026-12-29",
+   "paper": "Dawn",
+   "dept": "Office of District Health Officer",
+   "place": "Kandhkot, Sindh",
+   "detailed": true,
+   "id": "1311742999881110"
+  },
+  {
+   "title": "Liaquat University of Medical & Health Sciences LUMHS Jobs",
+   "link": "https://www.jobz.pk/liaquat-university-of-medical-health-sciences-lumhs-jobs_jobs-796697.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-29 11:58",
+   "official_src": false,
+   "cat": "health",
+   "region": "sindh",
+   "edu": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "deadline": "2027-01-29",
+   "posted": "2026-12-29",
+   "paper": "Jang",
+   "dept": "Liaquat University of Medical & Health Sciences",
+   "place": "Jamshoro, Sindh",
+   "about": "Liaquat University of Medical & Health Sciences invites applications for job positions advertised in daily Jang dated 29 December 2026 for following vacancies in Jamshoro, jamshoro Sindh Pakistan.",
+   "detailed": true,
+   "id": "295801e3c6c4a60e"
+  },
+  {
+   "title": "SESSI Sindh Employees Social Security Institution Jobs 2027",
+   "link": "https://www.jobz.pk/sessi-sindh-employees-social-security-institution-jobs-2027_jobs-796695.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-29 11:58",
+   "official_src": false,
+   "cat": "gov",
+   "region": "sindh",
+   "edu": [
+    "primary",
+    "matric",
+    "inter",
+    "bachelor"
+   ],
+   "deadline": "2027-01-15",
+   "posted": "2026-12-29",
+   "paper": "Jang",
+   "dept": "Sindh Employees Social Security Institution SESSI",
+   "place": "Karachi, Sindh",
+   "detailed": true,
+   "id": "48727c31f98bc4cb"
+  },
+  {
+   "title": "Sukkur Begari Bund Division Irrigation Department Jobs 2027",
+   "link": "https://www.jobz.pk/sukkur-begari-bund-division-irrigation-department-jobs-2027_jobs-796694.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-29 11:58",
+   "official_src": false,
+   "cat": "eng",
+   "region": "sindh",
+   "edu": [
+    "matric"
+   ],
+   "deadline": "2027-01-13",
+   "posted": "2026-12-29",
+   "paper": "Jang",
+   "dept": "Irrigation Department",
+   "place": "Sukkur, Sindh",
+   "posts": "plumber",
+   "about": "Irrigation Department invites applications for job positions advertised in daily Jang dated 29 December 2026 for following vacancies in Sukkur, shikarpur Sindh Pakistan.",
+   "detailed": true,
+   "id": "66218632741893a2"
+  },
+  {
+   "title": "CMH Lahore Medical College Lahore Jobs 2026",
+   "link": "https://www.jobz.pk/cmh-lahore-medical-college-lahore-jobs-2026_jobs-796760.html",
+   "source": "Punjab government ads",
+   "first_seen": "2026-12-29 11:58",
+   "official_src": false,
+   "cat": "health",
+   "region": "punjab",
+   "edu": [
+    "bachelor"
+   ],
+   "deadline": "2027-01-05",
+   "posted": "2026-12-29",
+   "paper": "Jang",
+   "dept": "CMH Lahore Medical College",
+   "place": "Lahore, Punjab",
+   "detailed": true,
+   "id": "6544e58ba03d77fb"
+  },
+  {
+   "title": "Health & Population Department Lahore Jobs 2026",
+   "link": "https://www.jobz.pk/health-population-department-lahore-jobs-2026_jobs-796747.html",
+   "source": "Punjab government ads",
+   "first_seen": "2026-12-29 11:58",
+   "official_src": false,
+   "cat": "health",
+   "region": "punjab",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-13",
+   "posted": "2026-12-29",
+   "paper": "Dawn",
+   "dept": "Health & Population Department",
+   "place": "Lahore, Punjab",
+   "posts": "community health supervisor",
+   "about": "Health & Population Department invites applications for job positions advertised in daily Dawn dated 29 December 2026 for following vacancies in Lahore, lahore Punjab Pakistan.",
+   "detailed": true,
+   "id": "39da6aa669721fc1"
+  },
+  {
+   "title": "Special Protection Unit SPU Punjab Police Jobs 2027",
+   "link": "https://www.jobz.pk/special-protection-unit-spu-punjab-police-jobs-2027_jobs-796689.html",
+   "source": "Punjab government ads",
+   "first_seen": "2026-12-29 11:58",
+   "official_src": false,
+   "cat": "law",
+   "region": "punjab",
+   "edu": [
+    "matric"
+   ],
+   "deadline": "2027-01-18",
+   "posted": "2026-12-29",
+   "paper": "Nation",
+   "dept": "Punjab Police",
+   "place": "Lahore, Punjab",
+   "detailed": true,
+   "id": "ea07149d399351b8"
+  },
+  {
+   "title": "Pakistan Kidney & Liver Institute PKLI&C Lahore Jobs 2027",
+   "link": "https://www.jobz.pk/pakistan-kidney-liver-institute-pklic-lahore-jobs-2027_jobs-796686.html",
+   "source": "Punjab government ads",
+   "first_seen": "2026-12-29 11:58",
+   "official_src": false,
+   "cat": "gov",
+   "region": "punjab",
+   "edu": [
+    "inter",
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-14",
+   "posted": "2026-12-29",
+   "paper": "Other",
+   "dept": "Pakistan Kidney And Liver Institute And Research Centre PKLI",
+   "place": "Lahore, Punjab",
+   "detailed": true,
+   "id": "9610e7583f2905cb"
+  },
+  {
+   "title": "Horticulture Agency Sialkot Jobs 2027 for Security Guard",
+   "link": "https://www.jobz.pk/horticulture-agency-sialkot-jobs-2027-for-security-guard_jobs-796685.html",
+   "source": "Punjab government ads",
+   "first_seen": "2026-12-29 11:58",
+   "official_src": false,
+   "cat": "gov",
+   "region": "punjab",
+   "edu": [
+    "primary",
+    "middle"
+   ],
+   "deadline": "2027-01-11",
+   "posted": "2026-12-29",
+   "paper": "Other",
+   "dept": "Parks & Horticulture Authority",
+   "place": "Sialkot, Punjab",
+   "about": "Parks & Horticulture Authority invites applications from eligible candidates for the post of sanitary worker, security guard, mali and driver as per advertisement of December 29, 2026 published in daily Business Recorder Newspaper. Persons with Middle and Primary etc. education can apply.",
+   "detailed": true,
+   "id": "b8946a15f70ea6eb"
+  },
+  {
+   "title": "University of Balochistan Quetta Jobs 2026",
+   "link": "https://www.jobz.pk/university-of-balochistan-quetta-jobs-2026_jobs-796726.html",
+   "source": "Balochistan government ads",
+   "first_seen": "2026-12-29 11:58",
+   "official_src": false,
+   "cat": "edu",
+   "region": "balochistan",
+   "edu": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "deadline": "2027-01-13",
+   "posted": "2026-12-29",
+   "paper": "Dawn",
+   "dept": "University of Balochistan",
+   "place": "Quetta, Balochistan",
+   "about": "University of Balochistan invites applications from eligible candidates for the post of associate professor and professor as per advertisement of December 29, 2026 published in daily Dawn Newspaper. Educational qualifications required Master, Phd, Bachelor and Mphil etc.",
+   "detailed": true,
+   "id": "f111e0c4b5c1bd8d"
+  },
+  {
+   "title": "University of Balochistan UOB Quetta Jobs 2027",
+   "link": "https://www.jobz.pk/university-of-balochistan-uob-quetta-jobs-2027_jobs-796698.html",
+   "source": "Balochistan government ads",
+   "first_seen": "2026-12-29 11:58",
+   "official_src": false,
+   "cat": "edu",
+   "region": "balochistan",
+   "edu": [
+    "phd"
+   ],
+   "deadline": "2027-02-26",
+   "posted": "2026-12-29",
+   "paper": "Jang",
+   "dept": "University of Balochistan",
+   "place": "Quetta, Balochistan",
+   "about": "University of Balochistan invites applications from eligible candidates for the post of professor history, professor international relations, associate professor and professor as per advertisement of December 29, 2026 published in daily Jang Newspaper. Candidates with Phd and Others etc. educational background will be...",
+   "detailed": true,
+   "id": "e6ae49f7177503e8"
+  },
   {
    "title": "Pakistan Airports Authority PAA Karachi Job Notice 2026",
    "link": "https://www.jobz.pk/pakistan-airports-authority-paa-karachi-job-notice-2026_jobs-796612.html",
