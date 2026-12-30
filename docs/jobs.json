@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-30 04:29",
+ "updated": "2026-12-30 11:07",
  "sources": {
   "National Jobs Portal (official)": {
    "state": "ok",
-   "note": "47 posts listed"
+   "note": "49 posts listed"
   },
   "NADRA ads": {
    "state": "ok",
@@ -91,6 +91,358 @@
   }
  },
  "jobs": [
+  {
+   "title": "Chief Internal Audit, Tribal Areas Electric Supply Company - TESCO",
+   "link": "https://www.njp.gov.pk/jobs/10865",
+   "source": "National Jobs Portal (official)",
+   "first_seen": "2026-12-30 11:07",
+   "official_src": true,
+   "cat": "money",
+   "region": "federal",
+   "edu": [],
+   "official": "https://www.njp.gov.pk/jobs/10865",
+   "seats": 1,
+   "age": "18 to 55 years",
+   "deadline": "2027-01-01",
+   "detailed": true,
+   "id": "a21c49e5c5bac9e2"
+  },
+  {
+   "title": "DG MIRAD, Tribal Areas Electric Supply Company - TESCO",
+   "link": "https://www.njp.gov.pk/jobs/10867",
+   "source": "National Jobs Portal (official)",
+   "first_seen": "2026-12-30 11:07",
+   "official_src": true,
+   "cat": "eng",
+   "region": "federal",
+   "edu": [],
+   "official": "https://www.njp.gov.pk/jobs/10867",
+   "seats": 1,
+   "age": "18 to 55 years",
+   "deadline": "2027-01-01",
+   "detailed": true,
+   "id": "27869dfc1e9ced8b"
+  },
+  {
+   "title": "Sindh Integrated Emergency & Health Services SIEHS Jobs 2027",
+   "link": "https://www.jobz.pk/sindh-integrated-emergency-health-services-siehs-jobs-2027_jobs-796842.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-30 11:07",
+   "official_src": false,
+   "cat": "health",
+   "region": "sindh",
+   "edu": [
+    "master"
+   ],
+   "deadline": "2027-01-14",
+   "posted": "2026-12-30",
+   "paper": "Dawn",
+   "dept": "Sindh Integrated Emergency & Health Services",
+   "place": "Karachi, Sindh",
+   "detailed": true,
+   "id": "5ca7c6a9d5f900bb"
+  },
+  {
+   "title": "Karachi Water & Sewerage Services Corporation KW&SC Jobs",
+   "link": "https://www.jobz.pk/karachi-water-sewerage-services-corporation-kwsc-jobs_jobs-796841.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-30 11:07",
+   "official_src": false,
+   "cat": "gov",
+   "region": "sindh",
+   "edu": [
+    "master"
+   ],
+   "deadline": "2027-01-14",
+   "posted": "2026-12-30",
+   "paper": "Dawn",
+   "dept": "Karachi Water & Sewerage Corporation KWSC",
+   "place": "Karachi, Sindh",
+   "detailed": true,
+   "id": "f4901ff0c5da1e05"
+  },
+  {
+   "title": "National Logistics Corporation NLC Rawalpindi Jobs 2026",
+   "link": "https://www.jobz.pk/national-logistics-corporation-nlc-rawalpindi-jobs-2026_jobs-796868.html",
+   "source": "Punjab government ads",
+   "first_seen": "2026-12-30 11:07",
+   "official_src": false,
+   "cat": "gov",
+   "region": "punjab",
+   "edu": [
+    "bachelor"
+   ],
+   "deadline": "2027-01-14",
+   "posted": "2026-12-30",
+   "paper": "Ausaf",
+   "dept": "National Logistics Corporation NLC",
+   "place": "Rawalpindi, Punjab",
+   "detailed": true,
+   "id": "95e48956a8a1b6bb"
+  },
+  {
+   "title": "Punjab Socio Economic Registry PSER Lahore Jobs 2027",
+   "link": "https://www.jobz.pk/punjab-socio-economic-registry-pser-lahore-jobs-2027_jobs-796833.html",
+   "source": "Punjab government ads",
+   "first_seen": "2026-12-30 11:07",
+   "official_src": false,
+   "cat": "gov",
+   "region": "punjab",
+   "edu": [
+    "middle",
+    "matric",
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-11",
+   "posted": "2026-12-30",
+   "paper": "Other",
+   "dept": "Punjab Socio Economic Registry PSER",
+   "place": "Lahore, Punjab",
+   "about": "Punjab Socio Economic Registry PSER invites applications for job positions advertised in daily Business Recorder dated 30 December 2026 for following vacancies in New Muslim Town Lahore, lahore Punjab Pakistan.",
+   "detailed": true,
+   "id": "93e7663d6eacddcb"
+  },
+  {
+   "title": "University of Jhang Jobs 2027 for Visiting Lecturer",
+   "link": "https://www.jobz.pk/university-of-jhang-jobs-2027-for-visiting-lecturer_jobs-796832.html",
+   "source": "Punjab government ads",
+   "first_seen": "2026-12-30 11:07",
+   "official_src": false,
+   "cat": "edu",
+   "region": "punjab",
+   "edu": [
+    "master"
+   ],
+   "deadline": "2027-01-08",
+   "posted": "2026-12-30",
+   "paper": "Other",
+   "dept": "University of Jhang",
+   "place": "Jhang, Punjab",
+   "about": "University of Jhang invites applications from eligible candidates for the post of lecturer mass communication, visiting lecturer and lecturer as per advertisement of December 30, 2026 published in daily Business Recorder Newspaper. Persons with Mphil and MS etc. education can apply.",
+   "detailed": true,
+   "id": "c54146071e0ba71c"
+  },
+  {
+   "title": "Divisional Public School DPS Burewala Jobs for Principal",
+   "link": "https://www.jobz.pk/divisional-public-school-dps-burewala-jobs-for-principal_jobs-796828.html",
+   "source": "Punjab government ads",
+   "first_seen": "2026-12-30 11:07",
+   "official_src": false,
+   "cat": "edu",
+   "region": "punjab",
+   "edu": [
+    "master"
+   ],
+   "deadline": "2027-01-19",
+   "posted": "2026-12-30",
+   "paper": "Jang",
+   "dept": "Divisional Public School",
+   "place": "Burewala, Punjab",
+   "about": "Divisional Public School invites applications from eligible candidates for the post of principal as per advertisement of December 30, 2026 published in daily Jang Newspaper. Educational qualifications required M.sc and MA etc.",
+   "detailed": true,
+   "id": "745c7e62583a261d"
+  },
+  {
+   "title": "Post Box No 26 Lahore Jobs 2027 for Dispatch Rider",
+   "link": "https://www.jobz.pk/post-box-no-26-lahore-jobs-2027-for-dispatch-rider_jobs-796824.html",
+   "source": "Punjab government ads",
+   "first_seen": "2026-12-30 11:07",
+   "official_src": false,
+   "cat": "gov",
+   "region": "punjab",
+   "edu": [
+    "middle",
+    "matric"
+   ],
+   "deadline": "2027-01-06",
+   "posted": "2026-12-30",
+   "paper": "Jang",
+   "dept": "Public Sector Organization",
+   "place": "Lahore, Punjab",
+   "detailed": true,
+   "id": "776ac2a1b7d8211c"
+  },
+  {
+   "title": "Divisional Public School DPS Burewala Jobs 2027",
+   "link": "https://www.jobz.pk/divisional-public-school-dps-burewala-jobs-2027_jobs-796820.html",
+   "source": "Punjab government ads",
+   "first_seen": "2026-12-30 11:07",
+   "official_src": false,
+   "cat": "edu",
+   "region": "punjab",
+   "edu": [
+    "master"
+   ],
+   "deadline": "2027-01-19",
+   "posted": "2026-12-30",
+   "paper": "The News",
+   "dept": "Divisional Public School",
+   "place": "Burewala, Punjab",
+   "posts": "principal, Educational qualifications required MA and M.sc etc",
+   "about": "Divisional Public School invites applications for job positions advertised in daily The News dated 30 December 2026 for following vacancies in Burewala, burewala Punjab Pakistan.",
+   "detailed": true,
+   "id": "18ea5b9963e0d5fb"
+  },
+  {
+   "title": "University of Balochistan Jobs 2027 for Associate Professors",
+   "link": "https://www.jobz.pk/university-of-balochistan-jobs-2027-for-associate-professors_jobs-796843.html",
+   "source": "Balochistan government ads",
+   "first_seen": "2026-12-30 11:07",
+   "official_src": false,
+   "cat": "edu",
+   "region": "balochistan",
+   "edu": [
+    "master",
+    "phd"
+   ],
+   "deadline": "2027-01-15",
+   "posted": "2026-12-30",
+   "paper": "Dawn",
+   "dept": "University of Balochistan",
+   "place": "Quetta, Balochistan",
+   "detailed": true,
+   "id": "c60e8ca3bc6d19cf"
+  },
+  {
+   "title": "Mir Chakar Khan Rind University MCKRU Sibi Jobs 2027",
+   "link": "https://www.jobz.pk/mir-chakar-khan-rind-university-mckru-sibi-jobs-2027_jobs-796838.html",
+   "source": "Balochistan government ads",
+   "first_seen": "2026-12-30 11:07",
+   "official_src": false,
+   "cat": "edu",
+   "region": "balochistan",
+   "edu": [
+    "master",
+    "phd"
+   ],
+   "deadline": "2027-01-13",
+   "posted": "2026-12-30",
+   "paper": "Dawn",
+   "dept": "Mir Chakar Khan Rind University MCKRU",
+   "place": "Sibi, Balochistan",
+   "detailed": true,
+   "id": "069672b20b8bdb79"
+  },
+  {
+   "title": "Joint Hospital Awaran Jobs 2027 Anesthetist & Staff Nurse",
+   "link": "https://www.jobz.pk/joint-hospital-awaran-jobs-2027-anesthetist-staff-nurse_jobs-796837.html",
+   "source": "Balochistan government ads",
+   "first_seen": "2026-12-30 11:07",
+   "official_src": false,
+   "cat": "health",
+   "region": "balochistan",
+   "edu": [
+    "bachelor"
+   ],
+   "deadline": "2027-01-13",
+   "posted": "2026-12-30",
+   "paper": "Other",
+   "dept": "Joint Hospital",
+   "place": "Awaran, Balochistan",
+   "detailed": true,
+   "id": "f0dcadb1aec6594d"
+  },
+  {
+   "title": "Government Inter College Chaghi Jobs 2027 for Naib Qasid",
+   "link": "https://www.jobz.pk/government-inter-college-chaghi-jobs-2027-for-naib-qasid_jobs-796836.html",
+   "source": "Balochistan government ads",
+   "first_seen": "2026-12-30 11:07",
+   "official_src": false,
+   "cat": "edu",
+   "region": "balochistan",
+   "edu": [
+    "primary",
+    "matric",
+    "inter"
+   ],
+   "deadline": "2027-01-20",
+   "posted": "2026-12-30",
+   "paper": "Other",
+   "dept": "Colleges & Higher Education",
+   "place": "Chaghi, Balochistan",
+   "detailed": true,
+   "id": "a5f758c9557d1c30"
+  },
+  {
+   "title": "University of Turbat Job Advertisement No UOT 25/2026",
+   "link": "https://www.jobz.pk/university-of-turbat-job-advertisement-no-uot-252026_jobs-796834.html",
+   "source": "Balochistan government ads",
+   "first_seen": "2026-12-30 11:07",
+   "official_src": false,
+   "cat": "edu",
+   "region": "balochistan",
+   "edu": [
+    "master",
+    "phd"
+   ],
+   "deadline": "2027-01-15",
+   "posted": "2026-12-30",
+   "paper": "Other",
+   "dept": "University of Turbat",
+   "place": "Turbat, Balochistan",
+   "detailed": true,
+   "id": "a3fbc3a049c1d4e9"
+  },
+  {
+   "title": "Joint Hospital Awaran Jobs 2027 for General Surgeon",
+   "link": "https://www.jobz.pk/joint-hospital-awaran-jobs-2027-for-general-surgeon_jobs-796830.html",
+   "source": "Balochistan government ads",
+   "first_seen": "2026-12-30 11:07",
+   "official_src": false,
+   "cat": "health",
+   "region": "balochistan",
+   "edu": [
+    "bachelor"
+   ],
+   "deadline": "2027-01-13",
+   "posted": "2026-12-30",
+   "paper": "Jang",
+   "dept": "Joint Hospital",
+   "place": "Awaran, Balochistan",
+   "detailed": true,
+   "id": "de675ebcb5d12d79"
+  },
+  {
+   "title": "University of Balochistan UOB Quetta Jobs 2027 for Professor",
+   "link": "https://www.jobz.pk/university-of-balochistan-uob-quetta-jobs-2027-for-professor_jobs-796829.html",
+   "source": "Balochistan government ads",
+   "first_seen": "2026-12-30 11:07",
+   "official_src": false,
+   "cat": "edu",
+   "region": "balochistan",
+   "edu": [
+    "master",
+    "phd"
+   ],
+   "deadline": "2027-01-15",
+   "posted": "2026-12-30",
+   "paper": "Jang",
+   "dept": "University of Balochistan",
+   "place": "Quetta, Balochistan",
+   "detailed": true,
+   "id": "3a9f42ff410d54de"
+  },
+  {
+   "title": "Small & Medium Enterprise Development Authority SMEDA Jobs",
+   "link": "https://www.jobz.pk/small-medium-enterprise-development-authority-smeda-jobs_jobs-796839.html",
+   "source": "Islamabad government ads",
+   "first_seen": "2026-12-30 11:07",
+   "official_src": false,
+   "cat": "gov",
+   "region": "federal",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-14",
+   "posted": "2026-12-30",
+   "paper": "Dawn",
+   "dept": "Ministry of Industries and Production",
+   "place": "Islamabad, Islamabad",
+   "detailed": true,
+   "id": "502ce3b2c4ae6f7a"
+  },
   {
    "title": "Irrigation Department Begari Bund Division Sukkur Jobs 2027",
    "link": "https://www.jobz.pk/irrigation-department-begari-bund-division-sukkur-jobs-2027_jobs-796818.html",
