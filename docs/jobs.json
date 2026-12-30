@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-30 19:11",
+ "updated": "2026-12-31 02:17",
  "sources": {
   "National Jobs Portal (official)": {
    "state": "ok",
-   "note": "51 posts listed"
+   "note": "43 posts listed"
   },
   "NADRA ads": {
    "state": "ok",
@@ -1900,27 +1900,6 @@
    "about": "National University of Medical Sciences NUMS invites applications for job positions advertised in daily Jang dated 28 December 2026 for following vacancies in Cantt Rawalpindi, rawalpindi Punjab Pakistan.",
    "detailed": true,
    "id": "18f5ff4b73ac6f7a"
-  },
-  {
-   "title": "Etihad Sugar Mills Limited Rahim Yar Khan Jobs 2026",
-   "link": "https://www.jobz.pk/etihad-sugar-mills-limited-rahim-yar-khan-jobs-2026_jobs-796592.html",
-   "source": "Punjab government ads",
-   "first_seen": "2026-12-28 16:15",
-   "official_src": false,
-   "cat": "gov",
-   "region": "punjab",
-   "edu": [
-    "inter",
-    "bachelor"
-   ],
-   "deadline": "2026-12-30",
-   "posted": "2026-12-28",
-   "paper": "Express",
-   "dept": "Etihad Sugar Mills Limited",
-   "place": "Rahim Yar Khan, Punjab",
-   "about": "Etihad Sugar Mills Limited invites applications from eligible candidates for the post of engineer electronics and engineer as per advertisement of December 28, 2026 published in daily Express Newspaper. Candidates with Intermediate, DAE and Bachelor etc. educational background will be preferred.",
-   "detailed": true,
-   "id": "ed6ae15a8474535c"
   },
   {
    "title": "Social Welfare & Bait ul Maal Multan Jobs 2026",
@@ -5906,27 +5885,6 @@
    "id": "a401f1145398d91b"
   },
   {
-   "title": "Thal University Bhakkar Jobs 2026",
-   "link": "https://www.jobz.pk/thal-university-bhakkar-jobs-2026_jobs-795865.html",
-   "source": "Punjab government ads",
-   "first_seen": "2026-12-24 21:14",
-   "official_src": false,
-   "cat": "edu",
-   "region": "punjab",
-   "edu": [
-    "bachelor",
-    "master"
-   ],
-   "deadline": "2026-12-30",
-   "posted": "2026-12-23",
-   "paper": "Express",
-   "dept": "Thal University Bhakkar",
-   "place": "Bhakkar, Punjab",
-   "about": "Thal University Bhakkar invites applications from eligible candidates for the post of Protocol Officer, Security Ooficer, Tractor Driver, Horticulture Officer, Estate Officer, Driver, Deputy Estate Officer and Assistant as per advertisement of December 23, 2026 published in daily Express Newspaper. Preferred Education...",
-   "detailed": true,
-   "id": "0e9a0f135d17fb89"
-  },
-  {
    "title": "University of Narowal Job Notice 2026",
    "link": "https://www.jobz.pk/university-of-narowal-job-notice-2026_jobs-795864.html",
    "source": "Punjab government ads",
@@ -6496,29 +6454,6 @@
    "detailed": true
   },
   {
-   "title": "High Court of Balochistan BHC Quetta Jobs 2026",
-   "link": "https://www.jobz.pk/high-court-of-balochistan-bhc-quetta-jobs-2026_jobs-794729.html",
-   "source": "Balochistan government ads",
-   "first_seen": "2026-12-24 21:14",
-   "official_src": false,
-   "cat": "gov",
-   "region": "balochistan",
-   "edu": [
-    "middle",
-    "matric",
-    "inter"
-   ],
-   "deadline": "2026-12-30",
-   "posted": "2026-12-18",
-   "paper": "Jang",
-   "dept": "High Court of Balochistan BHC",
-   "place": "Quetta, Balochistan",
-   "posts": "cctv technician, steno typist, stenographer, data entry operator and assistant computer operator",
-   "about": "High Court of Balochistan BHC invites applications for job positions advertised in daily Jang dated 18 December 2026 for following vacancies in Quetta, quetta Balochistan Pakistan.",
-   "detailed": true,
-   "id": "699d19fadf222cfe"
-  },
-  {
    "title": "Provincial Ombudsman Secretariat Quetta Jobs 2026",
    "link": "https://www.jobz.pk/provincial-ombudsman-secretariat-quetta-jobs-2026_jobs-794728.html",
    "source": "Balochistan government ads",
@@ -6648,28 +6583,6 @@
    "id": "09ec13ef6530b6dc"
   },
   {
-   "title": "University of Loralai Jobs Notice 2026",
-   "link": "https://www.jobz.pk/university-of-loralai-jobs-notice-2026_jobs-794509.html",
-   "source": "Balochistan government ads",
-   "first_seen": "2026-12-24 21:14",
-   "official_src": false,
-   "cat": "edu",
-   "region": "balochistan",
-   "edu": [
-    "bachelor",
-    "master",
-    "phd"
-   ],
-   "deadline": "2026-12-30",
-   "posted": "2026-12-17",
-   "paper": "Express",
-   "dept": "University of Loralai",
-   "place": "Loralai, Balochistan",
-   "about": "University of Loralai invites applications for job positions advertised in daily Express dated 17 December 2026 for following vacancies in Loralai, loralai Balochistan Pakistan.",
-   "detailed": true,
-   "id": "13482b9b2f249497"
-  },
-  {
    "title": "Health Department Quetta Jobs Notice 206",
    "link": "https://www.jobz.pk/health-department-quetta-jobs-notice-206_jobs-794508.html",
    "source": "Balochistan government ads",
@@ -6691,48 +6604,6 @@
    "place": "Quetta, Balochistan",
    "detailed": true,
    "id": "24c61f87005274ba"
-  },
-  {
-   "title": "University of Loralai Jobs Announcement 2026",
-   "link": "https://www.jobz.pk/university-of-loralai-jobs-announcement-2026_jobs-794368.html",
-   "source": "Balochistan government ads",
-   "first_seen": "2026-12-24 21:14",
-   "official_src": false,
-   "cat": "edu",
-   "region": "balochistan",
-   "edu": [
-    "bachelor",
-    "master",
-    "phd"
-   ],
-   "deadline": "2026-12-30",
-   "posted": "2026-12-16",
-   "paper": "Dawn",
-   "dept": "University of Loralai",
-   "place": "Loralai, Balochistan",
-   "detailed": true,
-   "id": "fb698e8c6430af6b"
-  },
-  {
-   "title": "Government Girls Degree College Kharan Jobs 2026",
-   "link": "https://www.jobz.pk/government-girls-degree-college-kharan-jobs-2026_jobs-794365.html",
-   "source": "Balochistan government ads",
-   "first_seen": "2026-12-24 21:14",
-   "official_src": false,
-   "cat": "edu",
-   "region": "balochistan",
-   "edu": [
-    "middle",
-    "matric",
-    "inter"
-   ],
-   "deadline": "2026-12-30",
-   "posted": "2026-12-16",
-   "paper": "Other",
-   "dept": "Government Girls Degree College",
-   "place": "Kharan, Balochistan",
-   "detailed": true,
-   "id": "990c292aef4ed41f"
   },
   {
    "title": "Institute of Cardiovascular Diseases Quetta Jobs 2026",
@@ -7089,27 +6960,6 @@
    "id": "e51abe007a5ecd0e"
   },
   {
-   "title": "Capital Development Authority CDA Islamabad Jobs 2026",
-   "link": "https://www.jobz.pk/capital-development-authority-cda-islamabad-jobs-2026_jobs-795703.html",
-   "source": "Islamabad government ads",
-   "first_seen": "2026-12-24 21:14",
-   "official_src": false,
-   "cat": "gov",
-   "region": "federal",
-   "edu": [
-    "bachelor"
-   ],
-   "deadline": "2026-12-30",
-   "posted": "2026-12-22",
-   "paper": "Other",
-   "dept": "Capital Development Authority CDA",
-   "place": "Islamabad, Islamabad",
-   "posts": "postgraduate training and house job trainees, MBBS etc. educational qualification will be preferred",
-   "about": "Capital Development Authority CDA invites applications for job positions advertised in daily Other dated 22 December 2026 for following vacancies in Islamabad, islamabad Islamabad Pakistan.",
-   "detailed": true,
-   "id": "4cb7ca82a5512ff2"
-  },
-  {
    "title": "National Energy Effeciency & Conservation Authority Job 2026",
    "link": "https://www.jobz.pk/national-energy-effeciency-conservation-authority-job-2026_jobs-795681.html",
    "source": "Islamabad government ads",
@@ -7255,27 +7105,6 @@
    "about": "Daanish University invites applications from eligible candidates for the post of professor and faculty staff as per advertisement of December 21, 2026 published in daily Khabrain Newspaper. Preferred Education is Phd, Master, Bachelor and Mphil etc.",
    "detailed": true,
    "id": "e6506621e3a43b69"
-  },
-  {
-   "title": "Bahria University Islamabad Jobs Notice 2026",
-   "link": "https://www.jobz.pk/bahria-university-islamabad-jobs-notice-2026_jobs-795425.html",
-   "source": "Islamabad government ads",
-   "first_seen": "2026-12-24 21:14",
-   "official_src": false,
-   "cat": "edu",
-   "region": "federal",
-   "edu": [
-    "bachelor",
-    "master",
-    "phd"
-   ],
-   "deadline": "2026-12-30",
-   "posted": "2026-12-21",
-   "paper": "Educational qualifications required Ba",
-   "dept": "Bahria University",
-   "place": "Islamabad, Islamabad",
-   "detailed": true,
-   "id": "14be5643863f4466"
   },
   {
    "title": "Capital Development Authority CDA Islamabad Job 2026",
@@ -7787,26 +7616,6 @@
    "about": "Regional Directorate of College invites applications from eligible candidates for the post of laboratory assistant, cataloguer and electrician as per advertisement of December 23, 2026 published in daily Jang Newspaper. Preferred Education is Intermediate, Bachelor and Matric etc.",
    "detailed": true,
    "id": "33a8d45b799909db"
-  },
-  {
-   "title": "Directorate of Fisheries Larkana Jobs 2026",
-   "link": "https://www.jobz.pk/directorate-of-fisheries-larkana-jobs-2026_jobs-795880.html",
-   "source": "Sindh government ads",
-   "first_seen": "2026-12-23 18:37",
-   "cat": "gov",
-   "region": "sindh",
-   "deadline": "2026-12-30",
-   "posted": "2026-12-23",
-   "paper": "Jang",
-   "edu": [
-    "primary",
-    "middle",
-    "matric"
-   ],
-   "dept": "Directorate of Fisheries",
-   "place": "Larkana, Sindh",
-   "detailed": true,
-   "id": "c3c92578153b02d7"
   },
   {
    "title": "Latest Institute of Business Administration IBA Karachi Job",
@@ -8481,44 +8290,6 @@
    "id": "51981339bf03c22b"
   },
   {
-   "title": "National Bank of Pakistan NBP Karachi Job Announcement 2026",
-   "link": "https://www.jobz.pk/national-bank-of-pakistan-nbp-karachi-job-announcement-2026_jobs-795700.html",
-   "source": "Sindh government ads",
-   "cat": "money",
-   "region": "sindh",
-   "first_seen": "2026-12-22 21:41",
-   "deadline": "2026-12-30",
-   "posted": "2026-12-22",
-   "paper": "Other",
-   "edu": [
-    "bachelor",
-    "master"
-   ],
-   "dept": "National Bank of Pakistan NBP",
-   "place": "Karachi, Sindh",
-   "detailed": true,
-   "id": "f5fbc898471dddbf"
-  },
-  {
-   "title": "Latest National Bank of Pakistan NBP Karachi Jobs 2026",
-   "link": "https://www.jobz.pk/latest-national-bank-of-pakistan-nbp-karachi-jobs-2026_jobs-795686.html",
-   "source": "Sindh government ads",
-   "cat": "money",
-   "region": "sindh",
-   "first_seen": "2026-12-22 21:41",
-   "deadline": "2026-12-30",
-   "posted": "2026-12-22",
-   "paper": "Nation",
-   "edu": [
-    "bachelor",
-    "master"
-   ],
-   "dept": "National Bank of Pakistan NBP",
-   "place": "Karachi, Sindh",
-   "detailed": true,
-   "id": "262c379a53a23d08"
-  },
-  {
    "title": "Irrigation Department Karachi Jobs 2026",
    "link": "https://www.jobz.pk/irrigation-department-karachi-jobs-2026_jobs-795670.html",
    "source": "Sindh government ads",
@@ -8950,26 +8721,6 @@
    "id": "a077505acfdeff25"
   },
   {
-   "title": "Public Health Engineering Division Shikarpur Jobs Notice",
-   "link": "https://www.jobz.pk/public-health-engineering-division-shikarpur-jobs-notice_jobs-795478.html",
-   "source": "Sindh government ads",
-   "cat": "health",
-   "region": "sindh",
-   "first_seen": "2026-12-21 19:59",
-   "deadline": "2026-12-30",
-   "posted": "2026-12-21",
-   "paper": "Kawish",
-   "edu": [
-    "primary",
-    "middle"
-   ],
-   "dept": "Public Health Engineering Division",
-   "place": "Shikarpur, Sindh",
-   "about": "Public Health Engineering Division invites applications for job positions advertised in daily Kawish dated 21 December 2026 for following vacancies in Shikarpur, shikarpur Sindh Pakistan.",
-   "detailed": true,
-   "id": "c5298d9a5b822c20"
-  },
-  {
    "title": "Public Health Engineering Division Qambar Shahdadkot Jobs",
    "link": "https://www.jobz.pk/public-health-engineering-division-qambar-shahdadkot-jobs_jobs-795476.html",
    "source": "Sindh government ads",
@@ -9109,26 +8860,6 @@
    "place": "Sanghar, Sindh",
    "detailed": true,
    "id": "e1ed4e1e1a56ef87"
-  },
-  {
-   "title": "Karachi Water & Sewerage Corporation KWSC Job 2026",
-   "link": "https://www.jobz.pk/karachi-water-sewerage-corporation-kwsc-job-2026_jobs-795460.html",
-   "source": "Sindh government ads",
-   "cat": "gov",
-   "region": "sindh",
-   "first_seen": "2026-12-21 19:59",
-   "deadline": "2026-12-30",
-   "posted": "2026-12-21",
-   "paper": "Kawish",
-   "edu": [
-    "bachelor",
-    "master"
-   ],
-   "dept": "Karachi Water & Sewerage Corporation KWSC",
-   "place": "Karachi, Sindh",
-   "about": "Karachi Water & Sewerage Corporation KWSC invites applications from eligible candidates for the post of contract manager as per advertisement of December 21, 2026 published in daily Kawish Newspaper. Bachelor, MS and Master etc. educational qualification will be preferred.",
-   "detailed": true,
-   "id": "bb9f136be8ad14c6"
   },
   {
    "title": "Civil Hospital Shikarpur Job 2026",
@@ -9470,111 +9201,6 @@
    "id": "41262cdc560bde51"
   },
   {
-   "title": "Member Pakistan Digital Authority, Ministry of Information Technology and Telecommunication (MOITT)",
-   "link": "https://www.njp.gov.pk/jobs/10809",
-   "source": "National Jobs Portal (official)",
-   "cat": "gov",
-   "region": "federal",
-   "first_seen": "2026-12-20 21:13",
-   "official": "https://www.njp.gov.pk/jobs/10809",
-   "seats": 1,
-   "qual": "s and experience",
-   "age": "18 to 62 years",
-   "deadline": "2026-12-30",
-   "detailed": true,
-   "edu": [],
-   "id": "36f1a47e7f3c7d6a"
-  },
-  {
-   "title": "Junior Analyst, Pakistan Digital Authority",
-   "link": "https://www.njp.gov.pk/jobs/10810",
-   "source": "National Jobs Portal (official)",
-   "cat": "gov",
-   "region": "federal",
-   "first_seen": "2026-12-20 21:13",
-   "official": "https://www.njp.gov.pk/jobs/10810",
-   "seats": 3,
-   "qual": "s and Experience",
-   "deadline": "2026-12-30",
-   "detailed": true,
-   "edu": [],
-   "id": "887f650e559d3cc0"
-  },
-  {
-   "title": "Sector Analyst, Pakistan Digital Authority",
-   "link": "https://www.njp.gov.pk/jobs/10811",
-   "source": "National Jobs Portal (official)",
-   "cat": "gov",
-   "region": "federal",
-   "first_seen": "2026-12-20 21:13",
-   "official": "https://www.njp.gov.pk/jobs/10811",
-   "seats": 3,
-   "qual": "s and Experience",
-   "deadline": "2026-12-30",
-   "detailed": true,
-   "edu": [],
-   "id": "c45a424a5edc9f97"
-  },
-  {
-   "title": "Senior Sector Analyst, Pakistan Digital Authority",
-   "link": "https://www.njp.gov.pk/jobs/10812",
-   "source": "National Jobs Portal (official)",
-   "cat": "gov",
-   "region": "federal",
-   "first_seen": "2026-12-20 21:13",
-   "official": "https://www.njp.gov.pk/jobs/10812",
-   "seats": 3,
-   "qual": "s and Experience",
-   "deadline": "2026-12-30",
-   "detailed": true,
-   "edu": [],
-   "id": "5c37c9830fd74adf"
-  },
-  {
-   "title": "Sector Lead, Pakistan Digital Authority",
-   "link": "https://www.njp.gov.pk/jobs/10813",
-   "source": "National Jobs Portal (official)",
-   "cat": "gov",
-   "region": "federal",
-   "first_seen": "2026-12-20 21:13",
-   "official": "https://www.njp.gov.pk/jobs/10813",
-   "seats": 1,
-   "qual": "s and Experience",
-   "deadline": "2026-12-30",
-   "detailed": true,
-   "edu": [],
-   "id": "d25d0fbb95e44edb"
-  },
-  {
-   "title": "Director Cloud, Pakistan Digital Authority",
-   "link": "https://www.njp.gov.pk/jobs/10814",
-   "source": "National Jobs Portal (official)",
-   "cat": "gov",
-   "region": "federal",
-   "first_seen": "2026-12-20 21:13",
-   "official": "https://www.njp.gov.pk/jobs/10814",
-   "seats": 1,
-   "deadline": "2026-12-30",
-   "detailed": true,
-   "edu": [],
-   "id": "1d4bad7d21aa000e"
-  },
-  {
-   "title": "Agentic AI Associate, Pakistan Digital Authority",
-   "link": "https://www.njp.gov.pk/jobs/10815",
-   "source": "National Jobs Portal (official)",
-   "cat": "gov",
-   "region": "federal",
-   "first_seen": "2026-12-20 21:13",
-   "official": "https://www.njp.gov.pk/jobs/10815",
-   "seats": 2,
-   "qual": "s and Experience",
-   "deadline": "2026-12-30",
-   "detailed": true,
-   "edu": [],
-   "id": "c379f334dc015a6b"
-  },
-  {
    "title": "Manager Internal Audit, Pakistan Software Export Board (PSEB)",
    "link": "https://www.njp.gov.pk/jobs/10816",
    "source": "National Jobs Portal (official)",
@@ -9589,21 +9215,6 @@
    "detailed": true,
    "edu": [],
    "id": "403bad8f3643e74f"
-  },
-  {
-   "title": "Consultant – Macroeconomic Modelling & Impact Quantification, Pakistan Digital Authority",
-   "link": "https://www.njp.gov.pk/jobs/10817",
-   "source": "National Jobs Portal (official)",
-   "cat": "gov",
-   "region": "federal",
-   "first_seen": "2026-12-20 21:13",
-   "official": "https://www.njp.gov.pk/jobs/10817",
-   "seats": 1,
-   "qual": "s, Experience & Competencies",
-   "deadline": "2026-12-30",
-   "detailed": true,
-   "edu": [],
-   "id": "7e08a14008418ce5"
   },
   {
    "title": "Manager Training & Placements, Pakistan Software Export Board (PSEB)",
