@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 11:30",
+ "updated": "2026-12-30 19:55",
  "sources": {
   "Punjab Public Service Commission (official)": {
    "state": "ok",
@@ -23,6 +23,114 @@
   }
  },
  "jobs": [
+  {
+   "title": "Documentation Officer (PPS-7), Aquaculture and Fisheries Department",
+   "link": "https://jobs.punjab.gov.pk/new_recruit/job_detail/documentation-officer-pps-7-4",
+   "source": "Punjab Jobs Portal (official)",
+   "first_seen": "2026-12-30 19:55",
+   "official_src": true,
+   "cat": "gov",
+   "region": "punjab",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "official": "https://jobs.punjab.gov.pk/new_recruit/job_detail/documentation-officer-pps-7-4",
+   "deadline": "2027-01-11",
+   "posted": "2026-12-30",
+   "seats": 1,
+   "age": "25 to 40 years",
+   "place": "Lahore, Punjab",
+   "bps": "PPS-7",
+   "detailed": true,
+   "id": "3dde858c36e42914"
+  },
+  {
+   "title": "Assistant Manager IT (PPS-7), Aquaculture and Fisheries Department",
+   "link": "https://jobs.punjab.gov.pk/new_recruit/job_detail/assistant-manager-it-pps-7-1",
+   "source": "Punjab Jobs Portal (official)",
+   "first_seen": "2026-12-30 19:55",
+   "official_src": true,
+   "cat": "gov",
+   "region": "punjab",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "official": "https://jobs.punjab.gov.pk/new_recruit/job_detail/assistant-manager-it-pps-7-1",
+   "deadline": "2027-01-11",
+   "posted": "2026-12-30",
+   "seats": 1,
+   "age": "r IT (PPS-7) years",
+   "place": "Lahore, Punjab",
+   "bps": "PPS-7",
+   "detailed": true,
+   "id": "3e207b61c00ba43b"
+  },
+  {
+   "title": "Assistant Manager (Networks & Systems) (PPS-7), Aquaculture and Fisheries Department",
+   "link": "https://jobs.punjab.gov.pk/new_recruit/job_detail/assistant-manager-networks-systems-pps-7-1",
+   "source": "Punjab Jobs Portal (official)",
+   "first_seen": "2026-12-30 19:55",
+   "official_src": true,
+   "cat": "gov",
+   "region": "punjab",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "official": "https://jobs.punjab.gov.pk/new_recruit/job_detail/assistant-manager-networks-systems-pps-7-1",
+   "deadline": "2027-01-11",
+   "posted": "2026-12-30",
+   "seats": 1,
+   "place": "Lahore, Punjab",
+   "bps": "PPS-7",
+   "detailed": true,
+   "id": "feac388bdd9f11c5"
+  },
+  {
+   "title": "Assistant Manager Digital Media (PPS-7), Aquaculture and Fisheries Department",
+   "link": "https://jobs.punjab.gov.pk/new_recruit/job_detail/assistant-manager-digital-media-pps-7-1",
+   "source": "Punjab Jobs Portal (official)",
+   "first_seen": "2026-12-30 19:55",
+   "official_src": true,
+   "cat": "gov",
+   "region": "punjab",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "official": "https://jobs.punjab.gov.pk/new_recruit/job_detail/assistant-manager-digital-media-pps-7-1",
+   "deadline": "2027-01-11",
+   "posted": "2026-12-30",
+   "seats": 1,
+   "place": "Lahore, Punjab",
+   "bps": "PPS-7",
+   "detailed": true,
+   "id": "e897938672f78392"
+  },
+  {
+   "title": "Manager Commercial (PPS-9), Aquaculture and Fisheries Department",
+   "link": "https://jobs.punjab.gov.pk/new_recruit/job_detail/manager-commercial-pps-9-1",
+   "source": "Punjab Jobs Portal (official)",
+   "first_seen": "2026-12-30 19:55",
+   "official_src": true,
+   "cat": "gov",
+   "region": "punjab",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "official": "https://jobs.punjab.gov.pk/new_recruit/job_detail/manager-commercial-pps-9-1",
+   "deadline": "2027-01-11",
+   "posted": "2026-12-30",
+   "seats": 1,
+   "age": "r Commercial (PPS-9) years",
+   "place": "Lahore, Punjab",
+   "bps": "PPS-9",
+   "detailed": true,
+   "id": "fa7bff9a0a287013"
+  },
   {
    "title": "Performing Arts Teacher, Children Library Complex Punjab, Lahore",
    "link": "https://jobs.punjab.gov.pk/new_recruit/job_detail/performing-arts-teacher-4",
