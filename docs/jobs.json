@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-30 11:07",
+ "updated": "2026-12-30 19:11",
  "sources": {
   "National Jobs Portal (official)": {
    "state": "ok",
-   "note": "49 posts listed"
+   "note": "51 posts listed"
   },
   "NADRA ads": {
    "state": "ok",
@@ -91,6 +91,330 @@
   }
  },
  "jobs": [
+  {
+   "title": "Chief Executive Officer, SMEDA, Ministry of Industries and Production- MoIP",
+   "link": "https://www.njp.gov.pk/jobs/10868",
+   "source": "National Jobs Portal (official)",
+   "first_seen": "2026-12-30 19:11",
+   "official_src": true,
+   "cat": "gov",
+   "region": "federal",
+   "edu": [],
+   "official": "https://www.njp.gov.pk/jobs/10868",
+   "seats": 1,
+   "qual": "and Experience Required",
+   "deadline": "2027-01-13",
+   "place": "Islamabad",
+   "detailed": true,
+   "id": "601981546a54ccb5"
+  },
+  {
+   "title": "Principal (OG-III)(5 posts) Daanish Schools at Bagh and Bhimber (AJK) and Ghanche, Sultanabad and Astore (Gilgit-Baltistan), Ministry of Federal Education and Professional Training",
+   "link": "https://www.njp.gov.pk/jobs/10869",
+   "source": "National Jobs Portal (official)",
+   "first_seen": "2026-12-30 19:11",
+   "official_src": true,
+   "cat": "edu",
+   "region": "ajkgb",
+   "edu": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "official": "https://www.njp.gov.pk/jobs/10869",
+   "seats": 5,
+   "qual": "Minimum BS / Master's degree (16 years of education) from an HEC-recognized university / institution. MS / MPhil / PhD w",
+   "age": "18 to 63 years",
+   "deadline": "2027-01-15",
+   "detailed": true,
+   "id": "2e7bff70aef09453"
+  },
+  {
+   "title": "Office of the Executive Engineer Jamrao Division Jobs 2026",
+   "link": "https://www.jobz.pk/office-of-the-executive-engineer-jamrao-division-jobs-2026_jobs-796930.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-30 19:11",
+   "official_src": false,
+   "cat": "eng",
+   "region": "sindh",
+   "edu": [
+    "middle",
+    "matric",
+    "inter"
+   ],
+   "deadline": "2027-01-13",
+   "posted": "2026-12-30",
+   "paper": "invites application for the vacant post",
+   "dept": "Government Organization",
+   "place": "Mirpur Khas, Sindh",
+   "detailed": true,
+   "id": "0804def4fea9edce"
+  },
+  {
+   "title": "Latest Liaquat University of Medical & Health Sciences Jobs",
+   "link": "https://www.jobz.pk/latest-liaquat-university-of-medical-health-sciences-jobs_jobs-796921.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-30 19:11",
+   "official_src": false,
+   "cat": "health",
+   "region": "sindh",
+   "edu": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "deadline": "2027-01-29",
+   "posted": "2026-12-30",
+   "paper": "Kawish",
+   "dept": "Liaquat University of Medical & Health Sciences",
+   "place": "Jamshoro, Sindh",
+   "about": "Liaquat University of Medical & Health Sciences invites applications for job positions advertised in daily Kawish dated 30 December 2026 for following vacancies in Jamshoro, jamshoro Sindh Pakistan.",
+   "detailed": true,
+   "id": "6110221b2fa1a2af"
+  },
+  {
+   "title": "Office of the Executive Engineer Bigiari Division Job 2026",
+   "link": "https://www.jobz.pk/office-of-the-executive-engineer-bigiari-division-job-2026_jobs-796920.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-30 19:11",
+   "official_src": false,
+   "cat": "eng",
+   "region": "sindh",
+   "edu": [
+    "primary",
+    "middle",
+    "matric"
+   ],
+   "deadline": "2027-01-13",
+   "posted": "2026-12-30",
+   "paper": "Kawish",
+   "dept": "Government Organization",
+   "place": "Sukkur, Sindh",
+   "detailed": true,
+   "id": "c0c5c95e6d455818"
+  },
+  {
+   "title": "Defence Housing Authority DHA Karachi Job Notice 2026",
+   "link": "https://www.jobz.pk/defence-housing-authority-dha-karachi-job-notice-2026_jobs-796915.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-30 19:11",
+   "official_src": false,
+   "cat": "gov",
+   "region": "sindh",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-15",
+   "posted": "2026-12-30",
+   "paper": "Express",
+   "dept": "Defence Housing Authority DHA",
+   "place": "Karachi, Sindh",
+   "about": "Defence Housing Authority DHA invites applications from eligible candidates for the post of Store Supervisor and Admin Supervisor as per advertisement of December 30, 2026 published in daily Express Newspaper. Candidates with MS, Master and Bachelor etc. educational background will be preferred.",
+   "detailed": true,
+   "id": "3f3cd00939cb6583"
+  },
+  {
+   "title": "Government Organization Rawalpindi Jobs Notice 2026",
+   "link": "https://www.jobz.pk/government-organization-rawalpindi-jobs-notice-2026_jobs-796941.html",
+   "source": "Punjab government ads",
+   "first_seen": "2026-12-30 19:11",
+   "official_src": false,
+   "cat": "gov",
+   "region": "punjab",
+   "edu": [
+    "middle",
+    "matric",
+    "inter"
+   ],
+   "deadline": "2027-01-12",
+   "posted": "2026-12-30",
+   "paper": "Nawaiwaqt",
+   "dept": "Government Organization",
+   "place": "Rawalpindi, Punjab",
+   "detailed": true,
+   "id": "e49eac28f501bee0"
+  },
+  {
+   "title": "Special Protection Unit Lahore Jobs Notice 2026",
+   "link": "https://www.jobz.pk/special-protection-unit-lahore-jobs-notice-2026_jobs-796938.html",
+   "source": "Punjab government ads",
+   "first_seen": "2026-12-30 19:11",
+   "official_src": false,
+   "cat": "gov",
+   "region": "punjab",
+   "edu": [
+    "matric",
+    "inter"
+   ],
+   "deadline": "2027-01-13",
+   "posted": "2026-12-30",
+   "paper": "Nation",
+   "dept": "Special Protection Unit",
+   "place": "Lahore, Punjab",
+   "detailed": true,
+   "id": "bfcbdb6db9f35e51"
+  },
+  {
+   "title": "Suthra Punjab Agency Bhakkar Job Notice 2026",
+   "link": "https://www.jobz.pk/suthra-punjab-agency-bhakkar-job-notice-2026_jobs-796934.html",
+   "source": "Punjab government ads",
+   "first_seen": "2026-12-30 19:11",
+   "official_src": false,
+   "cat": "gov",
+   "region": "punjab",
+   "edu": [
+    "inter",
+    "bachelor"
+   ],
+   "deadline": "2027-01-15",
+   "posted": "2026-12-30",
+   "paper": "Nation",
+   "dept": "Suthra Punjab Agency",
+   "place": "Bhakkar, Punjab",
+   "detailed": true,
+   "id": "de771468f5c6ec52"
+  },
+  {
+   "title": "Health & Population Department Lahore Job Notice 2026",
+   "link": "https://www.jobz.pk/health-population-department-lahore-job-notice-2026_jobs-796918.html",
+   "source": "Punjab government ads",
+   "first_seen": "2026-12-30 19:11",
+   "official_src": false,
+   "cat": "health",
+   "region": "punjab",
+   "edu": [
+    "bachelor"
+   ],
+   "deadline": "2027-01-10",
+   "posted": "2026-12-30",
+   "paper": "Express",
+   "dept": "Health & Population Department",
+   "place": "Lahore, Punjab",
+   "detailed": true,
+   "id": "0382f9ba89bf0bc7"
+  },
+  {
+   "title": "Sui Northern Gas Pipelines Limited SNGPL Gujrat Job 2026",
+   "link": "https://www.jobz.pk/sui-northern-gas-pipelines-limited-sngpl-gujrat-job-2026_jobs-796917.html",
+   "source": "Punjab government ads",
+   "first_seen": "2026-12-30 19:11",
+   "official_src": false,
+   "cat": "eng",
+   "region": "punjab",
+   "edu": [
+    "primary",
+    "middle",
+    "matric"
+   ],
+   "deadline": "2027-01-05",
+   "posted": "2026-12-30",
+   "paper": "Express",
+   "dept": "Sui Northern Gas Pipelines Limited SNGPL",
+   "place": "Gujrat, Punjab",
+   "detailed": true,
+   "id": "e5a5dfb123234665"
+  },
+  {
+   "title": "University of Jhang Job 2026",
+   "link": "https://www.jobz.pk/university-of-jhang-job-2026_jobs-796890.html",
+   "source": "Punjab government ads",
+   "first_seen": "2026-12-30 19:11",
+   "official_src": false,
+   "cat": "edu",
+   "region": "punjab",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-08",
+   "posted": "2026-12-30",
+   "paper": "Dunya",
+   "dept": "University of Jhang",
+   "place": "Jhang, Punjab",
+   "about": "University of Jhang invites applications from eligible candidates for the post of visiting lecturer and lecturer as per advertisement of December 30, 2026 published in daily Dunya Newspaper. Preferred Education is Mphil, Bachelor and Master etc.",
+   "detailed": true,
+   "id": "32c9807b3ba8a62a"
+  },
+  {
+   "title": "Notice for Jobs at Home Department Islamabad 2027",
+   "link": "https://www.jobz.pk/notice-for-jobs-at-home-department-islamabad-2027_jobs-796940.html",
+   "source": "Islamabad government ads",
+   "first_seen": "2026-12-30 19:11",
+   "official_src": false,
+   "cat": "gov",
+   "region": "federal",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-13",
+   "posted": "2026-12-30",
+   "paper": "Nawaiwaqt",
+   "dept": "Home Department",
+   "place": "Islamabad, Islamabad",
+   "detailed": true,
+   "id": "003a7edd2e75bdb9"
+  },
+  {
+   "title": "Ministry of Industries and Production Islamabad Job Notice",
+   "link": "https://www.jobz.pk/ministry-of-industries-and-production-islamabad-job-notice_jobs-796937.html",
+   "source": "Islamabad government ads",
+   "first_seen": "2026-12-30 19:11",
+   "official_src": false,
+   "cat": "gov",
+   "region": "federal",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-13",
+   "posted": "2026-12-30",
+   "paper": "Nation",
+   "dept": "Ministry of Industries and Production",
+   "place": "Islamabad, Islamabad",
+   "detailed": true,
+   "id": "277bf667cc668d8a"
+  },
+  {
+   "title": "Latest Atomic Energy Cancer Hospital Islamabad Job 2026",
+   "link": "https://www.jobz.pk/latest-atomic-energy-cancer-hospital-islamabad-job-2026_jobs-796925.html",
+   "source": "Islamabad government ads",
+   "first_seen": "2026-12-30 19:11",
+   "official_src": false,
+   "cat": "health",
+   "region": "federal",
+   "edu": [
+    "bachelor"
+   ],
+   "deadline": "2027-01-10",
+   "posted": "2026-12-30",
+   "paper": "Khabrain",
+   "dept": "Atomic Energy Cancer Hospital",
+   "place": "Islamabad, Islamabad",
+   "detailed": true,
+   "id": "29ce366b032bddc3"
+  },
+  {
+   "title": "Ministry of Industries and Production Islamabad Job 2027",
+   "link": "https://www.jobz.pk/ministry-of-industries-and-production-islamabad-job-2027_jobs-796895.html",
+   "source": "Islamabad government ads",
+   "first_seen": "2026-12-30 19:11",
+   "official_src": false,
+   "cat": "gov",
+   "region": "federal",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-14",
+   "posted": "2026-12-30",
+   "paper": "Dunya",
+   "dept": "Ministry of Industries and Production",
+   "place": "Islamabad, Islamabad",
+   "detailed": true,
+   "id": "6aaf49cf5f96cb97"
+  },
   {
    "title": "Chief Internal Audit, Tribal Areas Electric Supply Company - TESCO",
    "link": "https://www.njp.gov.pk/jobs/10865",
