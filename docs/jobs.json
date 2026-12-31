@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 02:17",
+ "updated": "2026-12-31 11:07",
  "sources": {
   "National Jobs Portal (official)": {
    "state": "ok",
@@ -87,10 +87,340 @@
   },
   "Islamabad government ads": {
    "state": "ok",
-   "note": "35 posts listed"
+   "note": "36 posts listed"
   }
  },
  "jobs": [
+  {
+   "title": "Karachi Water & Sewerage Services Corporation Jobs 2027",
+   "link": "https://www.jobz.pk/karachi-water-sewerage-services-corporation-jobs-2027_jobs-796956.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-31 11:07",
+   "official_src": false,
+   "cat": "gov",
+   "region": "sindh",
+   "edu": [
+    "master"
+   ],
+   "deadline": "2027-01-15",
+   "posted": "2026-12-31",
+   "paper": "Jang",
+   "dept": "Karachi Water & Sewerage Corporation KWSC",
+   "place": "Karachi, Sindh",
+   "detailed": true,
+   "id": "10355a63c01f1e0f"
+  },
+  {
+   "title": "Public Health Engineering Circle Mirpur Khas Jobs 2027",
+   "link": "https://www.jobz.pk/public-health-engineering-circle-mirpur-khas-jobs-2027_jobs-796955.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-31 11:07",
+   "official_src": false,
+   "cat": "health",
+   "region": "sindh",
+   "edu": [
+    "matric"
+   ],
+   "deadline": "2027-01-15",
+   "posted": "2026-12-31",
+   "paper": "Jang",
+   "dept": "Public Health Engineering Circle",
+   "place": "Mirpur Khas, Sindh",
+   "detailed": true,
+   "id": "c574098a0685cfca"
+  },
+  {
+   "title": "Irrigation Department Jamrao Division Mirpur Khas Jobs 2027",
+   "link": "https://www.jobz.pk/irrigation-department-jamrao-division-mirpur-khas-jobs-2027_jobs-796954.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-31 11:07",
+   "official_src": false,
+   "cat": "eng",
+   "region": "sindh",
+   "edu": [
+    "primary",
+    "middle",
+    "matric"
+   ],
+   "deadline": "2027-01-15",
+   "posted": "2026-12-31",
+   "paper": "Jang",
+   "dept": "Irrigation Department",
+   "place": "Mirpur Khas, Sindh",
+   "detailed": true,
+   "id": "737efb6239271734"
+  },
+  {
+   "title": "SIEHS Sindh Integrated Emergency & Health Services Jobs 2027",
+   "link": "https://www.jobz.pk/siehs-sindh-integrated-emergency-health-services-jobs-2027_jobs-796950.html",
+   "source": "Sindh government ads",
+   "first_seen": "2026-12-31 11:07",
+   "official_src": false,
+   "cat": "health",
+   "region": "sindh",
+   "edu": [
+    "master"
+   ],
+   "deadline": "2027-01-14",
+   "posted": "2026-12-31",
+   "paper": "Jang",
+   "dept": "Sindh Integrated Emergency & Health Services",
+   "place": "Karachi, Sindh",
+   "posts": "ceo and chief executive officer",
+   "about": "Sindh Integrated Emergency & Health Services invites applications for job positions advertised in daily Jang dated 31 December 2026 for following vacancies in PECHS Block 6 Karachi, karachi Sindh Pakistan.",
+   "detailed": true,
+   "id": "864ada7af6bcf27f"
+  },
+  {
+   "title": "Planning & Development Department Lahore Jobs 2026",
+   "link": "https://www.jobz.pk/planning-development-department-lahore-jobs-2026_jobs-797012.html",
+   "source": "Punjab government ads",
+   "first_seen": "2026-12-31 11:07",
+   "official_src": false,
+   "cat": "gov",
+   "region": "punjab",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-11",
+   "posted": "2026-12-31",
+   "paper": "Other",
+   "dept": "Planning & Development Department",
+   "place": "Lahore, Punjab",
+   "detailed": true,
+   "id": "878684aef863f862"
+  },
+  {
+   "title": "University of Sahiwal UOS Jobs 2027 for Assistant Professor",
+   "link": "https://www.jobz.pk/university-of-sahiwal-uos-jobs-2027-for-assistant-professor_jobs-796967.html",
+   "source": "Punjab government ads",
+   "first_seen": "2026-12-31 11:07",
+   "official_src": false,
+   "cat": "edu",
+   "region": "punjab",
+   "edu": [
+    "master",
+    "phd"
+   ],
+   "deadline": "2027-01-22",
+   "posted": "2026-12-31",
+   "paper": "Jang",
+   "dept": "University of Sahiwal",
+   "place": "Sahiwal, Punjab",
+   "detailed": true,
+   "id": "c872f3b52fa86ae0"
+  },
+  {
+   "title": "University of Jhang Jobs 2027 for Tractor Driver",
+   "link": "https://www.jobz.pk/university-of-jhang-jobs-2027-for-tractor-driver_jobs-796952.html",
+   "source": "Punjab government ads",
+   "first_seen": "2026-12-31 11:07",
+   "official_src": false,
+   "cat": "edu",
+   "region": "punjab",
+   "edu": [
+    "matric"
+   ],
+   "deadline": "2027-01-08",
+   "posted": "2026-12-31",
+   "paper": "Jang",
+   "dept": "University of Jhang",
+   "place": "Jhang, Punjab",
+   "about": "University of Jhang invites applications from eligible candidates for the post of driver and tractor driver as per advertisement of December 31, 2026 published in daily Jang Newspaper. Educational qualifications required Matric etc.",
+   "detailed": true,
+   "id": "8343cedb7fc6b5ec"
+  },
+  {
+   "title": "Lasbela University of Agriculture Water Jobs 2026",
+   "link": "https://www.jobz.pk/lasbela-university-of-agriculture-water-jobs-2026_jobs-797017.html",
+   "source": "Balochistan government ads",
+   "first_seen": "2026-12-31 11:07",
+   "official_src": false,
+   "cat": "edu",
+   "region": "balochistan",
+   "edu": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "deadline": "2027-01-15",
+   "posted": "2026-12-31",
+   "paper": "Other",
+   "dept": "Lasbela University of Agriculture Water and Marine Sciences",
+   "place": "Lasbela, Balochistan",
+   "posts": "visiting faculty, administrative position and librarian assistant",
+   "about": "Lasbela University of Agriculture Water and Marine Sciences invites applications for job positions advertised in daily Other dated 31 December 2026 for following vacancies in Lasbela, lasbela Balochistan Pakistan.",
+   "detailed": true,
+   "id": "3d97ea4517c7a61a"
+  },
+  {
+   "title": "University of Gwadar Jobs 2027 for Professors",
+   "link": "https://www.jobz.pk/university-of-gwadar-jobs-2027-for-professors_jobs-796960.html",
+   "source": "Balochistan government ads",
+   "first_seen": "2026-12-31 11:07",
+   "official_src": false,
+   "cat": "edu",
+   "region": "balochistan",
+   "edu": [
+    "master",
+    "phd"
+   ],
+   "deadline": "2027-01-20",
+   "posted": "2026-12-31",
+   "paper": "Jang",
+   "dept": "University Of Gwadar",
+   "place": "Gwadar, Balochistan",
+   "posts": "assistant professor, professor and associate professor",
+   "about": "University Of Gwadar invites applications for job positions advertised in daily Jang dated 31 December 2026 for following vacancies in Gwadar, gwadar Balochistan Pakistan.",
+   "detailed": true,
+   "id": "2e8c5afc0173d3c0"
+  },
+  {
+   "title": "Sardar Bahadur Khan Women University SBKWU Jobs 2027",
+   "link": "https://www.jobz.pk/sardar-bahadur-khan-women-university-sbkwu-jobs-2027_jobs-796958.html",
+   "source": "Balochistan government ads",
+   "first_seen": "2026-12-31 11:07",
+   "official_src": false,
+   "cat": "edu",
+   "region": "balochistan",
+   "edu": [
+    "master",
+    "phd"
+   ],
+   "deadline": "2027-01-15",
+   "posted": "2026-12-31",
+   "paper": "Jang",
+   "dept": "Sardar Bahadur Khan University SBK Women University",
+   "place": "Quetta, Balochistan",
+   "detailed": true,
+   "id": "452a99ba102f3369"
+  },
+  {
+   "title": "Ministry of Planning Development and Special Initiative Jobs",
+   "link": "https://www.jobz.pk/ministry-of-planning-development-and-special-initiative-jobs_jobs-796988.html",
+   "source": "Islamabad government ads",
+   "first_seen": "2026-12-31 11:07",
+   "official_src": false,
+   "cat": "gov",
+   "region": "federal",
+   "edu": [
+    "matric",
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-15",
+   "posted": "2026-12-31",
+   "paper": "Ausaf",
+   "dept": "Ministry of Planning Development and Special Initiative",
+   "place": "Islamabad, Islamabad",
+   "detailed": true,
+   "id": "97b4af6dd9980abb"
+  },
+  {
+   "title": "Ministry of Planning Development & Special Initiatives Jobs",
+   "link": "https://www.jobz.pk/ministry-of-planning-development-special-initiatives-jobs_jobs-796966.html",
+   "source": "Islamabad government ads",
+   "first_seen": "2026-12-31 11:07",
+   "official_src": false,
+   "cat": "gov",
+   "region": "federal",
+   "edu": [
+    "matric",
+    "inter",
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-15",
+   "posted": "2026-12-31",
+   "paper": "Dunya",
+   "dept": "Planning Commission",
+   "place": "Islamabad, Islamabad",
+   "detailed": true,
+   "id": "27aed1ee0524fc27"
+  },
+  {
+   "title": "Pak EXIM Export Import Bank of Pakistan Jobs 2027",
+   "link": "https://www.jobz.pk/pak-exim-export-import-bank-of-pakistan-jobs-2027_jobs-796965.html",
+   "source": "Islamabad government ads",
+   "first_seen": "2026-12-31 11:07",
+   "official_src": false,
+   "cat": "money",
+   "region": "federal",
+   "edu": [
+    "bachelor"
+   ],
+   "deadline": "2027-01-14",
+   "posted": "2026-12-31",
+   "paper": "Dunya",
+   "dept": "Exim Bank of Pakistan",
+   "place": "Islamabad, Islamabad",
+   "detailed": true,
+   "id": "84973f6c8f260b35"
+  },
+  {
+   "title": "CDA Capital Development Authority Islamabad Jobs 2027",
+   "link": "https://www.jobz.pk/cda-capital-development-authority-islamabad-jobs-2027_jobs-796964.html",
+   "source": "Islamabad government ads",
+   "first_seen": "2026-12-31 11:07",
+   "official_src": false,
+   "cat": "gov",
+   "region": "federal",
+   "edu": [
+    "master"
+   ],
+   "deadline": "2027-01-11",
+   "posted": "2026-12-31",
+   "paper": "Dunya",
+   "dept": "Capital Development Authority CDA",
+   "place": "Islamabad, Islamabad",
+   "about": "Capital Development Authority CDA invites applications from eligible candidates for the post of incharge and incharge cda one window centre as per advertisement of December 31, 2026 published in daily Dunya Newspaper. Others, Mphil, MS and Master etc. educational qualification will be preferred.",
+   "detailed": true,
+   "id": "eb003e4a8dbbaa77"
+  },
+  {
+   "title": "Planning Commission PC Islamabad Jobs 2027 for Admin Officer",
+   "link": "https://www.jobz.pk/planning-commission-pc-islamabad-jobs-2027-for-admin-officer_jobs-796963.html",
+   "source": "Islamabad government ads",
+   "first_seen": "2026-12-31 11:07",
+   "official_src": false,
+   "cat": "gov",
+   "region": "federal",
+   "edu": [
+    "matric",
+    "inter",
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-15",
+   "posted": "2026-12-31",
+   "paper": "Other",
+   "dept": "Ministry of Planning Development and Special Initiative",
+   "place": "Islamabad, Islamabad",
+   "about": "Ministry of Planning Development and Special Initiative invites applications for job positions advertised in daily Pakistan Observer dated 31 December 2026 for following vacancies in H-8 Islamabad, islamabad Islamabad Pakistan.",
+   "detailed": true,
+   "id": "72e60392843e2a2d"
+  },
+  {
+   "title": "Capital Development Authority CDA Islamabad Jobs 2027",
+   "link": "https://www.jobz.pk/capital-development-authority-cda-islamabad-jobs-2027_jobs-796951.html",
+   "source": "Islamabad government ads",
+   "first_seen": "2026-12-31 11:07",
+   "official_src": false,
+   "cat": "gov",
+   "region": "federal",
+   "edu": [
+    "master"
+   ],
+   "deadline": "2027-01-11",
+   "posted": "2026-12-31",
+   "paper": "Jang",
+   "dept": "Capital Development Authority CDA",
+   "place": "Islamabad, Islamabad",
+   "about": "Capital Development Authority CDA invites applications from eligible candidates for the post of incharge cda one window centre and incharge as per advertisement of December 31, 2026 published in daily Jang Newspaper. Preferred Education is Master, MS and Mphil etc.",
+   "detailed": true,
+   "id": "82d2bdca3ada8444"
+  },
   {
    "title": "Chief Executive Officer, SMEDA, Ministry of Industries and Production- MoIP",
    "link": "https://www.njp.gov.pk/jobs/10868",
