@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 19:55",
+ "updated": "2026-12-31 20:44",
  "sources": {
   "Punjab Public Service Commission (official)": {
    "state": "ok",
@@ -18,11 +18,32 @@
    "note": "No jobs open right now"
   },
   "Sindh Police (official)": {
-   "state": "ok",
-   "note": "0 posts listed"
+   "state": "fail",
+   "note": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at https://sindhpolice.gov.pk/\nCa"
   }
  },
  "jobs": [
+  {
+   "title": "Manager Procurement & Contracts (PPS-9), Aquaculture and Fisheries Department",
+   "link": "https://jobs.punjab.gov.pk/new_recruit/job_detail/manager-procurement-contracts-pps-9-2",
+   "source": "Punjab Jobs Portal (official)",
+   "first_seen": "2026-12-31 20:44",
+   "official_src": true,
+   "cat": "gov",
+   "region": "punjab",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "official": "https://jobs.punjab.gov.pk/new_recruit/job_detail/manager-procurement-contracts-pps-9-2",
+   "deadline": "2027-01-11",
+   "posted": "2026-12-30",
+   "seats": 1,
+   "place": "Lahore, Punjab",
+   "bps": "PPS-9",
+   "detailed": true,
+   "id": "6ae365a277c9045d"
+  },
   {
    "title": "Documentation Officer (PPS-7), Aquaculture and Fisheries Department",
    "link": "https://jobs.punjab.gov.pk/new_recruit/job_detail/documentation-officer-pps-7-4",
