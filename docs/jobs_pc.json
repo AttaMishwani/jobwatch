@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-31 21:59",
+ "updated": "2027-01-01 18:40",
  "sources": {
   "Punjab Public Service Commission (official)": {
-   "state": "ok",
-   "note": "13 posts listed"
+   "state": "fail",
+   "note": "<urlopen error [Errno 11001] getaddrinfo failed>"
   },
   "Punjab Jobs Portal (official)": {
-   "state": "ok",
-   "note": "5 posts listed"
+   "state": "fail",
+   "note": "<urlopen error [Errno 11001] getaddrinfo failed>"
   },
   "NADRA careers (official)": {
-   "state": "ok",
-   "note": "No jobs open right now"
+   "state": "fail",
+   "note": "Page.goto: net::ERR_INTERNET_DISCONNECTED at https://careers.nadra.gov.pk/JobLis"
   },
   "NCCIA applications (official)": {
-   "state": "ok",
-   "note": "No jobs open right now"
+   "state": "fail",
+   "note": "Page.goto: net::ERR_INTERNET_DISCONNECTED at https://npftas.pk/\nCall log:\n  - na"
   },
   "Sindh Police (official)": {
    "state": "fail",
-   "note": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at https://sindhpolice.gov.pk/\nCa"
+   "note": "Page.goto: net::ERR_INTERNET_DISCONNECTED at https://sindhpolice.gov.pk/\nCall lo"
   }
  },
  "jobs": [
