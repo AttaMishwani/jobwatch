@@ -1953,18 +1953,6 @@
    "detailed": true,
    "id": "a63026dcf501d0eb"
   },
-  "945b2ad6a6bd2383": {
-   "title": "SPSC: Advertisement 10/26 Closing dt: 31.12.2026",
-   "link": "https://spsc.gov.pk/advertisement/2026/adv-10-2026.pdf",
-   "source": "Sindh Public Service Commission (official)",
-   "cat": "gov",
-   "region": "sindh",
-   "first_seen": "2026-12-20 21:13",
-   "detailed": true,
-   "edu": [],
-   "id": "945b2ad6a6bd2383",
-   "official": "https://spsc.gov.pk/advertisement/2026/adv-10-2026.pdf"
-  },
   "c42b0495fdf8ebf4": {
    "title": "Sr. Manager/ Contracts (MP-III), Ministry of Railways",
    "link": "https://www.njp.gov.pk/jobs/10843",
@@ -11227,6 +11215,265 @@
    "place": "Islamabad, Islamabad",
    "detailed": true,
    "id": "da8a5de57cb61bf2"
+  },
+  "c90e341b2901ee8e": {
+   "title": "Project Manager (PPS10/BPS20), Prime Minister’s Programme for the Elimination of Hepatitis C infection, Ministry of National Health Services Regulations and Coordination",
+   "link": "https://www.njp.gov.pk/jobs/10879",
+   "source": "National Jobs Portal (official)",
+   "first_seen": "2027-01-01 11:41",
+   "official_src": true,
+   "cat": "health",
+   "region": "federal",
+   "edu": [],
+   "official": "https://www.njp.gov.pk/jobs/10879",
+   "bps": "BPS-20",
+   "seats": 1,
+   "qual": "experience in Project Management",
+   "age": "40 to 55 years",
+   "deadline": "2027-01-16",
+   "detailed": true,
+   "id": "c90e341b2901ee8e"
+  },
+  "eace2411aa3f2cab": {
+   "title": "Admin Officer (PPS7/BPS 17), Prime Minister’s Programme for the Elimination of Hepatitis C infection, Ministry of National Health Services Regulations and Coordination",
+   "link": "https://www.njp.gov.pk/jobs/10880",
+   "source": "National Jobs Portal (official)",
+   "first_seen": "2027-01-01 11:41",
+   "official_src": true,
+   "cat": "health",
+   "region": "federal",
+   "edu": [],
+   "official": "https://www.njp.gov.pk/jobs/10880",
+   "bps": "BPS-17",
+   "seats": 1,
+   "qual": "experience in finances with reputable organizations",
+   "age": "18 to 35 years",
+   "deadline": "2027-01-16",
+   "detailed": true,
+   "id": "eace2411aa3f2cab"
+  },
+  "65076ed4985ce98d": {
+   "title": "District Health Officer Kashmore Jobs 2027 for OT Attendant",
+   "link": "https://www.jobz.pk/district-health-officer-kashmore-jobs-2027-for-ot-attendant_jobs-797083.html",
+   "source": "Sindh government ads",
+   "first_seen": "2027-01-01 11:41",
+   "official_src": false,
+   "cat": "health",
+   "region": "sindh",
+   "edu": [
+    "primary",
+    "middle"
+   ],
+   "deadline": "2027-01-16",
+   "posted": "2027-01-01",
+   "paper": "Jang",
+   "dept": "Health Department",
+   "place": "Kashmore, Sindh",
+   "detailed": true,
+   "id": "65076ed4985ce98d"
+  },
+  "a61f81f53b12b133": {
+   "title": "Director & Deputy Director Jobs in Government Organization",
+   "link": "https://www.jobz.pk/director-deputy-director-jobs-in-government-organization_jobs-797082.html",
+   "source": "Sindh government ads",
+   "first_seen": "2027-01-01 11:41",
+   "official_src": false,
+   "cat": "gov",
+   "region": "sindh",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-15",
+   "posted": "2027-01-01",
+   "paper": "Jang",
+   "dept": "Government Organization",
+   "place": "Karachi, Sindh",
+   "detailed": true,
+   "id": "a61f81f53b12b133"
+  },
+  "53174ea1f152696a": {
+   "title": "College Education Works Division Karachi Jobs 2027",
+   "link": "https://www.jobz.pk/college-education-works-division-karachi-jobs-2027_jobs-797080.html",
+   "source": "Sindh government ads",
+   "first_seen": "2027-01-01 11:41",
+   "official_src": false,
+   "cat": "edu",
+   "region": "sindh",
+   "edu": [
+    "matric"
+   ],
+   "deadline": "2027-01-20",
+   "posted": "2027-01-01",
+   "paper": "Jang",
+   "dept": "College Education Department",
+   "place": "Karachi, Sindh",
+   "about": "College Education Department invites applications from eligible candidates for the post of lineman and wireman as per advertisement of January 1, 2027 published in daily Jang Newspaper. Matric etc. educational qualification will be preferred.",
+   "detailed": true,
+   "id": "53174ea1f152696a"
+  },
+  "a8cbb26cfc1f3f6f": {
+   "title": "Public Health Engineering Division PHED Kashmore Jobs 2027",
+   "link": "https://www.jobz.pk/public-health-engineering-division-phed-kashmore-jobs-2027_jobs-797079.html",
+   "source": "Sindh government ads",
+   "first_seen": "2027-01-01 11:41",
+   "official_src": false,
+   "cat": "health",
+   "region": "sindh",
+   "edu": [
+    "matric"
+   ],
+   "deadline": "2027-01-20",
+   "posted": "2027-01-01",
+   "paper": "Jang",
+   "dept": "Public Health Engineering Division",
+   "place": "Kashmore, Sindh",
+   "detailed": true,
+   "id": "a8cbb26cfc1f3f6f"
+  },
+  "f7d572e6577de10d": {
+   "title": "The University of Layyah Jobs 2027 for Plumber & Driver",
+   "link": "https://www.jobz.pk/the-university-of-layyah-jobs-2027-for-plumber-driver_jobs-797089.html",
+   "source": "Punjab government ads",
+   "first_seen": "2027-01-01 11:41",
+   "official_src": false,
+   "cat": "edu",
+   "region": "punjab",
+   "edu": [
+    "primary",
+    "matric",
+    "inter"
+   ],
+   "deadline": "2027-01-15",
+   "posted": "2027-01-01",
+   "paper": "Other",
+   "dept": "The University of Layyah",
+   "place": "Layyah, Punjab",
+   "about": "The University of Layyah invites applications from eligible candidates for the post of dresser, bus driver, mali, carpenter, sweeper, sanitary worker, lab attendant, naib qasid, beldar, tube well operator, driver, guest house attendant, network support assistant, ltv driver, plumber and security guard as per...",
+   "detailed": true,
+   "id": "f7d572e6577de10d"
+  },
+  "c66f8f7d7951ef80": {
+   "title": "Board of Intermediate & Secondary Education BISE Jobs 2027",
+   "link": "https://www.jobz.pk/board-of-intermediate-secondary-education-bise-jobs-2027_jobs-797086.html",
+   "source": "Punjab government ads",
+   "first_seen": "2027-01-01 11:41",
+   "official_src": false,
+   "cat": "edu",
+   "region": "punjab",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-16",
+   "posted": "2027-01-01",
+   "paper": "The News",
+   "dept": "BISE Rawalpindi",
+   "place": "Rawalpindi, Punjab",
+   "detailed": true,
+   "id": "c66f8f7d7951ef80"
+  },
+  "99d830e0a8338bb6": {
+   "title": "University Of Gwadar Jobs 2026",
+   "link": "https://www.jobz.pk/university-of-gwadar-jobs-2026_jobs-797102.html",
+   "source": "Balochistan government ads",
+   "first_seen": "2027-01-01 11:41",
+   "official_src": false,
+   "cat": "edu",
+   "region": "balochistan",
+   "edu": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "deadline": "2027-01-20",
+   "posted": "2027-01-01",
+   "paper": "Dawn",
+   "dept": "University Of Gwadar",
+   "place": "Gwadar, Balochistan",
+   "detailed": true,
+   "id": "99d830e0a8338bb6"
+  },
+  "6eb910f9a189bc86": {
+   "title": "Professor Jobs 2027 in University of Gwadar",
+   "link": "https://www.jobz.pk/professor-jobs-2027-in-university-of-gwadar_jobs-797088.html",
+   "source": "Balochistan government ads",
+   "first_seen": "2027-01-01 11:41",
+   "official_src": false,
+   "cat": "edu",
+   "region": "balochistan",
+   "edu": [
+    "master",
+    "phd"
+   ],
+   "deadline": "2027-01-20",
+   "posted": "2027-01-01",
+   "paper": "Other",
+   "dept": "University Of Gwadar",
+   "place": "Gwadar, Balochistan",
+   "detailed": true,
+   "id": "6eb910f9a189bc86"
+  },
+  "9708ca705f437844": {
+   "title": "Capital Development Authority CDA Jobs 2027 for Incharge",
+   "link": "https://www.jobz.pk/capital-development-authority-cda-jobs-2027-for-incharge_jobs-797081.html",
+   "source": "Islamabad government ads",
+   "first_seen": "2027-01-01 11:41",
+   "official_src": false,
+   "cat": "gov",
+   "region": "federal",
+   "edu": [
+    "master"
+   ],
+   "deadline": "2027-01-11",
+   "posted": "2027-01-01",
+   "paper": "Jang",
+   "dept": "Capital Development Authority CDA",
+   "place": "Islamabad, Islamabad",
+   "detailed": true,
+   "id": "9708ca705f437844"
+  },
+  "94907a66ecc2f9e8": {
+   "title": "Securities & Exchange Commission of Pakistan SECP Jobs 2027",
+   "link": "https://www.jobz.pk/securities-exchange-commission-of-pakistan-secp-jobs-2027_jobs-797077.html",
+   "source": "Islamabad government ads",
+   "first_seen": "2027-01-01 11:41",
+   "official_src": false,
+   "cat": "money",
+   "region": "federal",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-16",
+   "posted": "2027-01-01",
+   "paper": "Jang",
+   "dept": "Securities & Exchange Commission of Pakistan SECP",
+   "place": "Islamabad, Islamabad",
+   "about": "Securities & Exchange Commission of Pakistan SECP invites applications for job positions advertised in daily Jang dated 1 January 2027 for following vacancies in Islamabad, islamabad Islamabad Pakistan.",
+   "detailed": true,
+   "id": "94907a66ecc2f9e8"
+  },
+  "ef588579db0ef20a": {
+   "title": "Pakistan Oilseed Department POD Islamabad Jobs 2027",
+   "link": "https://www.jobz.pk/pakistan-oilseed-department-pod-islamabad-jobs-2027_jobs-797076.html",
+   "source": "Islamabad government ads",
+   "first_seen": "2027-01-01 11:41",
+   "official_src": false,
+   "cat": "gov",
+   "region": "federal",
+   "edu": [
+    "middle",
+    "matric",
+    "master"
+   ],
+   "deadline": "2027-01-16",
+   "posted": "2027-01-01",
+   "paper": "Jang",
+   "dept": "Ministry of National Food Security & Research MNFSR",
+   "place": "Islamabad, Islamabad",
+   "detailed": true,
+   "id": "ef588579db0ef20a"
   }
  },
  "seen": {
@@ -12110,7 +12357,20 @@
   "90627ead832ac038": "2026-12-31 19:23",
   "d3500229dfeaff14": "2026-12-31 19:23",
   "991ac14f3e58d8bb": "2026-12-31 19:23",
-  "da8a5de57cb61bf2": "2026-12-31 19:23"
+  "da8a5de57cb61bf2": "2026-12-31 19:23",
+  "c90e341b2901ee8e": "2027-01-01 11:41",
+  "eace2411aa3f2cab": "2027-01-01 11:41",
+  "65076ed4985ce98d": "2027-01-01 11:41",
+  "a61f81f53b12b133": "2027-01-01 11:41",
+  "53174ea1f152696a": "2027-01-01 11:41",
+  "a8cbb26cfc1f3f6f": "2027-01-01 11:41",
+  "f7d572e6577de10d": "2027-01-01 11:41",
+  "c66f8f7d7951ef80": "2027-01-01 11:41",
+  "99d830e0a8338bb6": "2027-01-01 11:41",
+  "6eb910f9a189bc86": "2027-01-01 11:41",
+  "9708ca705f437844": "2027-01-01 11:41",
+  "94907a66ecc2f9e8": "2027-01-01 11:41",
+  "ef588579db0ef20a": "2027-01-01 11:41"
  },
  "titles": {
   "0ec167645849aa36": "2026-12-20 21:13",
@@ -12914,7 +13174,20 @@
   "812323a7c8ea37a9": "2026-12-31 19:23",
   "f56e2c29dfad7418": "2026-12-31 19:23",
   "5ccd4aa51226303f": "2026-12-31 19:23",
-  "0ac2b51a5cb2068c": "2026-12-31 19:23"
+  "0ac2b51a5cb2068c": "2026-12-31 19:23",
+  "8719fe534695c6ff": "2027-01-01 11:41",
+  "d61cb79c61b06905": "2027-01-01 11:41",
+  "9d244df19ac0cf37": "2027-01-01 11:41",
+  "1103ee321c149463": "2027-01-01 11:41",
+  "564aaadcec000515": "2027-01-01 11:41",
+  "bff1cca5d5fa42dc": "2027-01-01 11:41",
+  "9b6ae2b4c608cdfd": "2027-01-01 11:41",
+  "358fa9f533cd3556": "2027-01-01 11:41",
+  "c198e4d581081ef3": "2027-01-01 11:41",
+  "ed968e4c13c047ac": "2027-01-01 11:41",
+  "f118ae78d73df72c": "2027-01-01 11:41",
+  "36a99b57ccda9412": "2027-01-01 11:41",
+  "102e8253948c74ef": "2027-01-01 11:41"
  },
  "fails": {
   "National Jobs Portal (official)": 0,
