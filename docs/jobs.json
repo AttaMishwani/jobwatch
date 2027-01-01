@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-01 22:18",
+ "updated": "2027-01-02 04:31",
  "sources": {
   "National Jobs Portal (official)": {
    "state": "ok",
-   "note": "46 posts listed"
+   "note": "30 posts listed"
   },
   "NADRA ads": {
    "state": "ok",
@@ -2182,38 +2182,6 @@
    "id": "6aaf49cf5f96cb97"
   },
   {
-   "title": "Chief Internal Audit, Tribal Areas Electric Supply Company - TESCO",
-   "link": "https://www.njp.gov.pk/jobs/10865",
-   "source": "National Jobs Portal (official)",
-   "first_seen": "2026-12-30 11:07",
-   "official_src": true,
-   "cat": "money",
-   "region": "federal",
-   "edu": [],
-   "official": "https://www.njp.gov.pk/jobs/10865",
-   "seats": 1,
-   "age": "18 to 55 years",
-   "deadline": "2027-01-01",
-   "detailed": true,
-   "id": "a21c49e5c5bac9e2"
-  },
-  {
-   "title": "DG MIRAD, Tribal Areas Electric Supply Company - TESCO",
-   "link": "https://www.njp.gov.pk/jobs/10867",
-   "source": "National Jobs Portal (official)",
-   "first_seen": "2026-12-30 11:07",
-   "official_src": true,
-   "cat": "eng",
-   "region": "federal",
-   "edu": [],
-   "official": "https://www.njp.gov.pk/jobs/10867",
-   "seats": 1,
-   "age": "18 to 55 years",
-   "deadline": "2027-01-01",
-   "detailed": true,
-   "id": "27869dfc1e9ced8b"
-  },
-  {
    "title": "Sindh Integrated Emergency & Health Services SIEHS Jobs 2027",
    "link": "https://www.jobz.pk/sindh-integrated-emergency-health-services-siehs-jobs-2027_jobs-796842.html",
    "source": "Sindh government ads",
@@ -3667,26 +3635,6 @@
    "id": "5c23ad070ce6a3b2"
   },
   {
-   "title": "Fazaia Schools and Colleges Rawalpindi Jobs 2026",
-   "link": "https://www.jobz.pk/fazaia-schools-and-colleges-rawalpindi-jobs-2026_jobs-796588.html",
-   "source": "Punjab government ads",
-   "first_seen": "2026-12-28 16:15",
-   "official_src": false,
-   "cat": "edu",
-   "region": "punjab",
-   "edu": [
-    "bachelor",
-    "master"
-   ],
-   "deadline": "2027-01-01",
-   "posted": "2026-12-28",
-   "paper": "Express",
-   "dept": "Fazaia Schools and Colleges",
-   "place": "Rawalpindi, Punjab",
-   "detailed": true,
-   "id": "5b9132f6ed2b4d69"
-  },
-  {
    "title": "Government Organization Chaklala Rawalpindi Job Notice 2026",
    "link": "https://www.jobz.pk/government-organization-chaklala-rawalpindi-job-notice-2026_jobs-796587.html",
    "source": "Punjab government ads",
@@ -3848,26 +3796,6 @@
    "about": "Capital Development Authority CDA invites applications from eligible candidates for the post of draftsman structures, chief operating officer, it officer, hr officer, general manager finance, manager project support, manager technical proposal, accounts officer, manager qa, general manager project management,...",
    "detailed": true,
    "id": "0b33af3416823267"
-  },
-  {
-   "title": "Notice for Job at Higher Education Commission HEC Islamabad",
-   "link": "https://www.jobz.pk/notice-for-job-at-higher-education-commission-hec-islamabad_jobs-796586.html",
-   "source": "Islamabad government ads",
-   "first_seen": "2026-12-28 16:15",
-   "official_src": false,
-   "cat": "edu",
-   "region": "federal",
-   "edu": [
-    "bachelor",
-    "master"
-   ],
-   "deadline": "2027-01-01",
-   "posted": "2026-12-28",
-   "paper": "Express",
-   "dept": "Higher Education Commission HEC",
-   "place": "Islamabad, Islamabad",
-   "detailed": true,
-   "id": "cfa6bb61d3ea95a2"
   },
   {
    "title": "M/O Federal Education & Professional Training Job Notice",
@@ -8552,26 +8480,6 @@
    "id": "3d75d5ed4fcfa037"
   },
   {
-   "title": "Regional Director College Education KarachI Jobs 2026",
-   "link": "https://www.jobz.pk/regional-director-college-education-karachi-jobs-2026_jobs-795935.html",
-   "source": "Sindh government ads",
-   "first_seen": "2026-12-24 15:11",
-   "cat": "edu",
-   "region": "sindh",
-   "deadline": "2027-01-01",
-   "posted": "2026-12-24",
-   "paper": "Jang",
-   "edu": [
-    "primary",
-    "middle",
-    "matric"
-   ],
-   "dept": "Regional Director College Education",
-   "place": "Karachi, Sindh",
-   "detailed": true,
-   "id": "0c4a0ff66ec8c2b1"
-  },
-  {
    "title": "Sindh Government Liyari General Hospital Karachi Jobs 2026",
    "link": "https://www.jobz.pk/sindh-government-liyari-general-hospital-karachi-jobs-2026_jobs-795928.html",
    "source": "Sindh government ads",
@@ -8711,26 +8619,6 @@
    "about": "Fisheries Department invites applications for job positions advertised in daily Dawn dated 24 December 2026 for following vacancies in Sanghar, sanghar Sindh Pakistan.",
    "detailed": true,
    "id": "b9af635a11040988"
-  },
-  {
-   "title": "Regional Directorate of College Karachi Jobs 2026",
-   "link": "https://www.jobz.pk/regional-directorate-of-college-karachi-jobs-2026_jobs-795910.html",
-   "source": "Sindh government ads",
-   "first_seen": "2026-12-24 15:11",
-   "cat": "edu",
-   "region": "sindh",
-   "deadline": "2027-01-01",
-   "posted": "2026-12-24",
-   "paper": "Dawn",
-   "edu": [
-    "primary",
-    "middle",
-    "matric"
-   ],
-   "dept": "Regional Directorate of College",
-   "place": "Karachi, Sindh",
-   "detailed": true,
-   "id": "1f61b17326f9be08"
   },
   {
    "title": "Office of the Municipal Committee Shahdadpur Jobs 2026",
@@ -10219,27 +10107,6 @@
    "id": "4b5c7fe93b58ef4f"
   },
   {
-   "title": "Tubewells Division Rattodera Jobs 2026",
-   "link": "https://www.jobz.pk/tubewells-division-rattodera-jobs-2026_jobs-795445.html",
-   "source": "Sindh government ads",
-   "cat": "gov",
-   "region": "sindh",
-   "first_seen": "2026-12-21 19:59",
-   "deadline": "2027-01-01",
-   "posted": "2026-12-21",
-   "paper": "Kawish",
-   "edu": [
-    "middle",
-    "matric",
-    "inter"
-   ],
-   "dept": "Tubewells Division",
-   "place": "Larkana, Sindh",
-   "about": "Tubewells Division invites applications from eligible candidates for the post of tube well operator, cycle manager, driver and tube well chowkidar as per advertisement of December 21, 2026 published in daily Kawish Newspaper. Matric, Middle and Intermediate etc. educational qualification will be preferred.",
-   "detailed": true,
-   "id": "6f01f10278b6796a"
-  },
-  {
    "title": "Highways Division Shikarpur Jobs 2026",
    "link": "https://www.jobz.pk/highways-division-shikarpur-jobs-2026_jobs-795444.html",
    "source": "Sindh government ads",
@@ -10428,230 +10295,6 @@
    "deadline": "2027-01-02",
    "detailed": true,
    "id": "d82c0cd9a5761904"
-  },
-  {
-   "title": "Uraan Coordinator, Ministry of Planning, Development & Special Initiatives",
-   "link": "https://www.njp.gov.pk/jobs/10824",
-   "source": "National Jobs Portal (official)",
-   "cat": "gov",
-   "region": "federal",
-   "first_seen": "2026-12-20 21:13",
-   "official": "https://www.njp.gov.pk/jobs/10824",
-   "seats": 1,
-   "qual": "s",
-   "age": "18 to 55 years",
-   "deadline": "2027-01-01",
-   "detailed": true,
-   "edu": [],
-   "id": "b3eeb5ad9dd559a5"
-  },
-  {
-   "title": "Sector Lead - Exports, Enterprise and Employment, Ministry of Planning, Development & Special Initiatives",
-   "link": "https://www.njp.gov.pk/jobs/10825",
-   "source": "National Jobs Portal (official)",
-   "cat": "gov",
-   "region": "federal",
-   "first_seen": "2026-12-20 21:13",
-   "official": "https://www.njp.gov.pk/jobs/10825",
-   "seats": 1,
-   "qual": "s",
-   "age": "18 to 55 years",
-   "deadline": "2027-01-01",
-   "detailed": true,
-   "edu": [],
-   "id": "e421efdd7cd1997f"
-  },
-  {
-   "title": "Sector Lead - E-Pakistan and AI, Ministry of Planning, Development & Special Initiatives",
-   "link": "https://www.njp.gov.pk/jobs/10826",
-   "source": "National Jobs Portal (official)",
-   "cat": "gov",
-   "region": "federal",
-   "first_seen": "2026-12-20 21:13",
-   "official": "https://www.njp.gov.pk/jobs/10826",
-   "seats": 1,
-   "qual": "s",
-   "age": "18 to 55 years",
-   "deadline": "2027-01-01",
-   "detailed": true,
-   "edu": [],
-   "id": "999d6f7f7e723d96"
-  },
-  {
-   "title": "Sector Lead - Environment and Climate Change, Ministry of Planning, Development & Special Initiatives",
-   "link": "https://www.njp.gov.pk/jobs/10827",
-   "source": "National Jobs Portal (official)",
-   "cat": "gov",
-   "region": "federal",
-   "first_seen": "2026-12-20 21:13",
-   "official": "https://www.njp.gov.pk/jobs/10827",
-   "seats": 1,
-   "qual": "s",
-   "age": "18 to 55 years",
-   "deadline": "2027-01-01",
-   "detailed": true,
-   "edu": [],
-   "id": "5dfe518f18f741b8"
-  },
-  {
-   "title": "Sector Lead - Energy and Infrastructure, Ministry of Planning, Development & Special Initiatives",
-   "link": "https://www.njp.gov.pk/jobs/10828",
-   "source": "National Jobs Portal (official)",
-   "cat": "gov",
-   "region": "federal",
-   "first_seen": "2026-12-20 21:13",
-   "official": "https://www.njp.gov.pk/jobs/10828",
-   "seats": 1,
-   "qual": "s",
-   "age": "18 to 55 years",
-   "deadline": "2027-01-01",
-   "detailed": true,
-   "edu": [],
-   "id": "1242a5cd62cbebab"
-  },
-  {
-   "title": "Sector Lead - Equity and Empowerment, Ministry of Planning, Development & Special Initiatives",
-   "link": "https://www.njp.gov.pk/jobs/10829",
-   "source": "National Jobs Portal (official)",
-   "cat": "gov",
-   "region": "federal",
-   "first_seen": "2026-12-20 21:13",
-   "official": "https://www.njp.gov.pk/jobs/10829",
-   "seats": 1,
-   "qual": "s",
-   "age": "18 to 55 years",
-   "deadline": "2027-01-01",
-   "detailed": true,
-   "edu": [],
-   "id": "db11d363696d1da6"
-  },
-  {
-   "title": "Sector Lead - Macro Economic, Ministry of Planning, Development & Special Initiatives",
-   "link": "https://www.njp.gov.pk/jobs/10830",
-   "source": "National Jobs Portal (official)",
-   "cat": "gov",
-   "region": "federal",
-   "first_seen": "2026-12-20 21:13",
-   "official": "https://www.njp.gov.pk/jobs/10830",
-   "seats": 1,
-   "qual": "s",
-   "age": "18 to 55 years",
-   "deadline": "2027-01-01",
-   "detailed": true,
-   "edu": [],
-   "id": "16919a6eee340f0e"
-  },
-  {
-   "title": "Head of Strategic Foresight Unit, Ministry of Planning, Development & Special Initiatives",
-   "link": "https://www.njp.gov.pk/jobs/10831",
-   "source": "National Jobs Portal (official)",
-   "cat": "gov",
-   "region": "federal",
-   "first_seen": "2026-12-20 21:13",
-   "official": "https://www.njp.gov.pk/jobs/10831",
-   "seats": 1,
-   "qual": "s",
-   "age": "18 to 55 years",
-   "deadline": "2027-01-01",
-   "detailed": true,
-   "edu": [],
-   "id": "9c7d96117f20772a"
-  },
-  {
-   "title": "Champion of Reforms PPS (9/10), Ministry of Planning, Development & Special Initiatives",
-   "link": "https://www.njp.gov.pk/jobs/10832",
-   "source": "National Jobs Portal (official)",
-   "cat": "gov",
-   "region": "federal",
-   "first_seen": "2026-12-20 21:13",
-   "official": "https://www.njp.gov.pk/jobs/10832",
-   "seats": 1,
-   "qual": "s",
-   "age": "18 to 55 years",
-   "deadline": "2027-01-01",
-   "detailed": true,
-   "edu": [],
-   "id": "734b173dcadc9e3e"
-  },
-  {
-   "title": "Research Associate (PPS 7/8), Ministry of Planning, Development & Special Initiatives",
-   "link": "https://www.njp.gov.pk/jobs/10833",
-   "source": "National Jobs Portal (official)",
-   "cat": "gov",
-   "region": "federal",
-   "first_seen": "2026-12-20 21:13",
-   "official": "https://www.njp.gov.pk/jobs/10833",
-   "seats": 14,
-   "qual": "s",
-   "age": "18 to 45 years",
-   "deadline": "2027-01-01",
-   "detailed": true,
-   "edu": [],
-   "id": "a6747fc861bd920e"
-  },
-  {
-   "title": "Data Analyst / Data Visualizer, Ministry of Planning, Development & Special Initiatives",
-   "link": "https://www.njp.gov.pk/jobs/10834",
-   "source": "National Jobs Portal (official)",
-   "cat": "gov",
-   "region": "federal",
-   "first_seen": "2026-12-20 21:13",
-   "official": "https://www.njp.gov.pk/jobs/10834",
-   "seats": 1,
-   "qual": "s",
-   "age": "18 to 45 years",
-   "deadline": "2027-01-01",
-   "detailed": true,
-   "edu": [],
-   "id": "caf439d102bfabf4"
-  },
-  {
-   "title": "Office Assistant (PPS-05/06), Ministry of Planning, Development & Special Initiatives",
-   "link": "https://www.njp.gov.pk/jobs/10835",
-   "source": "National Jobs Portal (official)",
-   "cat": "gov",
-   "region": "federal",
-   "first_seen": "2026-12-20 21:13",
-   "official": "https://www.njp.gov.pk/jobs/10835",
-   "seats": 4,
-   "qual": "s",
-   "age": "18 to 40 years",
-   "deadline": "2027-01-01",
-   "detailed": true,
-   "edu": [],
-   "id": "d6fb6de1a123ba97"
-  },
-  {
-   "title": "Driver / Dispatch Rider, Ministry of Planning, Development & Special Initiatives",
-   "link": "https://www.njp.gov.pk/jobs/10836",
-   "source": "National Jobs Portal (official)",
-   "cat": "gov",
-   "region": "federal",
-   "first_seen": "2026-12-20 21:13",
-   "official": "https://www.njp.gov.pk/jobs/10836",
-   "seats": 1,
-   "qual": "s",
-   "age": "18 to 55 years",
-   "deadline": "2027-01-01",
-   "detailed": true,
-   "edu": [],
-   "id": "596c53c1959e06e1"
-  },
-  {
-   "title": "Office Boy, Ministry of Planning, Development & Special Initiatives",
-   "link": "https://www.njp.gov.pk/jobs/10837",
-   "source": "National Jobs Portal (official)",
-   "cat": "gov",
-   "region": "federal",
-   "first_seen": "2026-12-20 21:13",
-   "official": "https://www.njp.gov.pk/jobs/10837",
-   "seats": 4,
-   "qual": "s",
-   "age": "18 to 55 years",
-   "deadline": "2027-01-01",
-   "detailed": true,
-   "edu": [],
-   "id": "504563cd16510db6"
   },
   {
    "title": "Manager (Marine, Safety, Security, Quality & Environment) - MSSQE, Pakistan National Shipping corporation (PNSC)",
@@ -12013,25 +11656,6 @@
    "id": "b0b1901e58b53e09"
   },
   {
-   "title": "Vacancy Available at National Bank of Pakistan NBP",
-   "link": "https://www.jobz.pk/vacancy-available-at-national-bank-of-pakistan-nbp_jobs-795012.html",
-   "source": "Sindh government ads",
-   "cat": "money",
-   "region": "sindh",
-   "first_seen": "2026-12-20 21:13",
-   "deadline": "2027-01-01",
-   "posted": "2026-12-20",
-   "paper": "Preferred Education is Bachelor and Ma",
-   "edu": [
-    "bachelor",
-    "master"
-   ],
-   "dept": "National Bank of Pakistan NBP",
-   "place": "Larkana, Sindh",
-   "detailed": true,
-   "id": "35ec75fb0e2045b9"
-  },
-  {
    "title": "Job Vacancies at Institute of Business Administration IBA",
    "link": "https://www.jobz.pk/job-vacancies-at-institute-of-business-administration-iba_jobs-795009.html",
    "source": "Sindh government ads",
@@ -12250,26 +11874,6 @@
    "about": "Pakistan Maritime Museum invites applications for job positions advertised in daily Dawn dated 20 December 2026 for following vacancies in Karachi, karachi Sindh Pakistan.",
    "detailed": true,
    "id": "b8d20a672197cb6d"
-  },
-  {
-   "title": "Right Bank Tubewell Division Rattodera Jobs 2026",
-   "link": "https://www.jobz.pk/right-bank-tubewell-division-rattodera-jobs-2026_jobs-794979.html",
-   "source": "Sindh government ads",
-   "cat": "money",
-   "region": "sindh",
-   "first_seen": "2026-12-20 21:13",
-   "deadline": "2027-01-01",
-   "posted": "2026-12-20",
-   "paper": "Jang",
-   "edu": [
-    "primary",
-    "middle",
-    "matric"
-   ],
-   "dept": "Government Organization",
-   "place": "Larkana, Sindh",
-   "detailed": true,
-   "id": "a63026dcf501d0eb"
   }
  ]
 }
