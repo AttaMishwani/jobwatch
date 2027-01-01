@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 11:41",
+ "updated": "2027-01-01 22:18",
  "sources": {
   "National Jobs Portal (official)": {
    "state": "ok",
@@ -63,7 +63,7 @@
   },
   "Balochistan Public Service Commission (official)": {
    "state": "ok",
-   "note": "3 posts listed"
+   "note": "6 posts listed"
   },
   "KP Public Service Commission (official)": {
    "state": "ok",
@@ -91,6 +91,712 @@
   }
  },
  "jobs": [
+  {
+   "title": "Public Health Engineering Division Shikarpur Jobs 2026",
+   "link": "https://www.jobz.pk/public-health-engineering-division-shikarpur-jobs-2026_jobs-797131.html",
+   "source": "Sindh government ads",
+   "first_seen": "2027-01-01 22:18",
+   "official_src": false,
+   "cat": "health",
+   "region": "sindh",
+   "edu": [
+    "primary",
+    "middle",
+    "matric"
+   ],
+   "deadline": "2027-01-06",
+   "posted": "2027-01-01",
+   "paper": "Kawish",
+   "dept": "Public Health Engineering Division",
+   "place": "Shikarpur, Sindh",
+   "detailed": true,
+   "id": "6e1021fd38d3d13a"
+  },
+  {
+   "title": "College Education Works Division Hyderabad Jobs 2027",
+   "link": "https://www.jobz.pk/college-education-works-division-hyderabad-jobs-2027_jobs-797130.html",
+   "source": "Sindh government ads",
+   "first_seen": "2027-01-01 22:18",
+   "official_src": false,
+   "cat": "edu",
+   "region": "sindh",
+   "edu": [
+    "primary",
+    "middle",
+    "matric"
+   ],
+   "deadline": "2027-01-16",
+   "posted": "2027-01-01",
+   "paper": "Kawish",
+   "dept": "College Education Department",
+   "place": "Hyderabad, Sindh",
+   "detailed": true,
+   "id": "f62b1df9388eebbe"
+  },
+  {
+   "title": "Public Health Engineering Division Khandhkot Jobs Notice",
+   "link": "https://www.jobz.pk/public-health-engineering-division-khandhkot-jobs-notice_jobs-797129.html",
+   "source": "Sindh government ads",
+   "first_seen": "2027-01-01 22:18",
+   "official_src": false,
+   "cat": "health",
+   "region": "sindh",
+   "edu": [
+    "primary",
+    "middle",
+    "matric"
+   ],
+   "deadline": "2027-01-20",
+   "posted": "2027-01-01",
+   "paper": "Kawish",
+   "dept": "Public Health Engineering Division",
+   "place": "Kashmore, Sindh",
+   "about": "Public Health Engineering Division invites applications from eligible candidates for the post of sanitary worker, naib qasid, chowkidar, baildar, pump operator, driver and helper as per advertisement of January 1, 2027 published in daily Kawish Newspaper. Persons with Primary, Matric and Middle etc. education can...",
+   "detailed": true,
+   "id": "a2fb7cd5c70e9b5a"
+  },
+  {
+   "title": "Latest College Education Works Division Benazirabad Jobs",
+   "link": "https://www.jobz.pk/latest-college-education-works-division-benazirabad-jobs_jobs-797128.html",
+   "source": "Sindh government ads",
+   "first_seen": "2027-01-01 22:18",
+   "official_src": false,
+   "cat": "edu",
+   "region": "sindh",
+   "edu": [
+    "primary",
+    "middle"
+   ],
+   "deadline": "2027-01-15",
+   "posted": "2027-01-01",
+   "paper": "Kawish",
+   "dept": "College Education Department",
+   "place": "Nawabshah, Sindh",
+   "detailed": true,
+   "id": "66f94c5debc2e227"
+  },
+  {
+   "title": "College Education Works Division Sukkur Job Announcement",
+   "link": "https://www.jobz.pk/college-education-works-division-sukkur-job-announcement_jobs-797127.html",
+   "source": "Sindh government ads",
+   "first_seen": "2027-01-01 22:18",
+   "official_src": false,
+   "cat": "edu",
+   "region": "sindh",
+   "edu": [
+    "primary",
+    "middle"
+   ],
+   "deadline": "2027-01-16",
+   "posted": "2027-01-01",
+   "paper": "Kawish",
+   "dept": "College Education Department",
+   "place": "Sukkur, Sindh",
+   "detailed": true,
+   "id": "dda1296e452e9ada"
+  },
+  {
+   "title": "Latest College Education Works Division Larkana Job 2027",
+   "link": "https://www.jobz.pk/latest-college-education-works-division-larkana-job-2027_jobs-797126.html",
+   "source": "Sindh government ads",
+   "first_seen": "2027-01-01 22:18",
+   "official_src": false,
+   "cat": "edu",
+   "region": "sindh",
+   "edu": [
+    "primary",
+    "middle"
+   ],
+   "deadline": "2027-01-16",
+   "posted": "2027-01-01",
+   "paper": "Kawish",
+   "dept": "College Education Department",
+   "place": "Larkana, Sindh",
+   "detailed": true,
+   "id": "42dde816dc98e25a"
+  },
+  {
+   "title": "College Education Works Division Sukkur Job 2027",
+   "link": "https://www.jobz.pk/college-education-works-division-sukkur-job-2027_jobs-797116.html",
+   "source": "Sindh government ads",
+   "first_seen": "2027-01-01 22:18",
+   "official_src": false,
+   "cat": "edu",
+   "region": "sindh",
+   "edu": [
+    "primary",
+    "middle"
+   ],
+   "deadline": "2027-01-16",
+   "posted": "2027-01-01",
+   "paper": "Express",
+   "dept": "College Education Department",
+   "place": "Sukkur, Sindh",
+   "about": "College Education Department invites applications from eligible candidates for the post of electrician as per advertisement of January 1, 2027 published in daily Express Newspaper. Primary and Middle etc. educational qualification will be preferred.",
+   "detailed": true,
+   "id": "41750dd264817ffc"
+  },
+  {
+   "title": "College Education Works Division Larkana Job 2027",
+   "link": "https://www.jobz.pk/college-education-works-division-larkana-job-2027_jobs-797115.html",
+   "source": "Sindh government ads",
+   "first_seen": "2027-01-01 22:18",
+   "official_src": false,
+   "cat": "edu",
+   "region": "sindh",
+   "edu": [
+    "primary",
+    "middle"
+   ],
+   "deadline": "2027-01-16",
+   "posted": "2027-01-01",
+   "paper": "Express",
+   "dept": "College Education Department",
+   "place": "Larkana, Sindh",
+   "detailed": true,
+   "id": "62ba8916bbd8fe17"
+  },
+  {
+   "title": "BPSC: Advertisement no 11-2026.",
+   "link": "https://bpsc.gob.pk/uploads/Jobs/1798810443.jpeg",
+   "source": "Balochistan Public Service Commission (official)",
+   "first_seen": "2027-01-01 22:18",
+   "official_src": true,
+   "cat": "gov",
+   "region": "balochistan",
+   "edu": [],
+   "detailed": true,
+   "id": "165bbb7a47fda396",
+   "official": "https://bpsc.gob.pk/uploads/Jobs/1798810443.jpeg"
+  },
+  {
+   "title": "BPSC: Advertisement no 13-2026.",
+   "link": "https://bpsc.gob.pk/uploads/Jobs/1798809314.pdf",
+   "source": "Balochistan Public Service Commission (official)",
+   "first_seen": "2027-01-01 22:18",
+   "official_src": true,
+   "cat": "gov",
+   "region": "balochistan",
+   "edu": [],
+   "detailed": true,
+   "id": "6d7f334c2c12f0ac",
+   "official": "https://bpsc.gob.pk/uploads/Jobs/1798809314.pdf"
+  },
+  {
+   "title": "BPSC: Advertisement no 12-2026.",
+   "link": "https://bpsc.gob.pk/uploads/Jobs/1798809229.pdf",
+   "source": "Balochistan Public Service Commission (official)",
+   "first_seen": "2027-01-01 22:18",
+   "official_src": true,
+   "cat": "gov",
+   "region": "balochistan",
+   "edu": [],
+   "detailed": true,
+   "id": "129153c662364ff4",
+   "official": "https://bpsc.gob.pk/uploads/Jobs/1798809229.pdf"
+  },
+  {
+   "title": "Latest Planning & Development Department Lahore Jobs Notice",
+   "link": "https://www.jobz.pk/latest-planning-development-department-lahore-jobs-notice_jobs-797145.html",
+   "source": "Punjab government ads",
+   "first_seen": "2027-01-01 22:18",
+   "official_src": false,
+   "cat": "gov",
+   "region": "punjab",
+   "edu": [
+    "matric",
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-11",
+   "posted": "2027-01-01",
+   "paper": "Nawaiwaqt",
+   "dept": "Planning & Development Department",
+   "place": "Lahore, Punjab",
+   "detailed": true,
+   "id": "cf9a08dc1fc6556e"
+  },
+  {
+   "title": "Board of Intermediate and Secondary Education BISE Jobs 2027",
+   "link": "https://www.jobz.pk/board-of-intermediate-and-secondary-education-bise-jobs-2027_jobs-797144.html",
+   "source": "Punjab government ads",
+   "first_seen": "2027-01-01 22:18",
+   "official_src": false,
+   "cat": "edu",
+   "region": "punjab",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-17",
+   "posted": "2027-01-01",
+   "paper": "Nawaiwaqt",
+   "dept": "Board of Intermediate and Secondary Education BISE",
+   "place": "Rawalpindi, Punjab",
+   "detailed": true,
+   "id": "119289082d877bee"
+  },
+  {
+   "title": "Punjab Municipal Development Fund Company PMDFC Job 2027",
+   "link": "https://www.jobz.pk/punjab-municipal-development-fund-company-pmdfc-job-2027_jobs-797143.html",
+   "source": "Punjab government ads",
+   "first_seen": "2027-01-01 22:18",
+   "official_src": false,
+   "cat": "gov",
+   "region": "punjab",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-17",
+   "posted": "2027-01-01",
+   "paper": "Nawaiwaqt",
+   "dept": "Punjab Municipal Development Fund Company PMDFC",
+   "place": "Lahore, Punjab",
+   "detailed": true,
+   "id": "31974fcdff017a34"
+  },
+  {
+   "title": "Latest Exim Bank of Pakistan Lahore Jobs 2027",
+   "link": "https://www.jobz.pk/latest-exim-bank-of-pakistan-lahore-jobs-2027_jobs-797141.html",
+   "source": "Punjab government ads",
+   "first_seen": "2027-01-01 22:18",
+   "official_src": false,
+   "cat": "money",
+   "region": "punjab",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-14",
+   "posted": "2027-01-01",
+   "paper": "Nation",
+   "dept": "Exim Bank of Pakistan",
+   "place": "Lahore, Punjab",
+   "detailed": true,
+   "id": "1980465cd419d679"
+  },
+  {
+   "title": "Divisional Public School Vehari Job 2027",
+   "link": "https://www.jobz.pk/divisional-public-school-vehari-job-2027_jobs-797140.html",
+   "source": "Punjab government ads",
+   "first_seen": "2027-01-01 22:18",
+   "official_src": false,
+   "cat": "edu",
+   "region": "punjab",
+   "edu": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "deadline": "2027-01-21",
+   "posted": "2027-01-01",
+   "paper": "Nation",
+   "dept": "Divisional Public School",
+   "place": "Vehari, Punjab",
+   "posts": "principal",
+   "about": "Divisional Public School invites applications for job positions advertised in daily Nation dated 1 January 2027 for following vacancies in - Select Area - Vehari, vehari Punjab Pakistan.",
+   "detailed": true,
+   "id": "2ed365e00843aca0"
+  },
+  {
+   "title": "Specialized Healthcare & Medical Education Department Jobs",
+   "link": "https://www.jobz.pk/specialized-healthcare-medical-education-department-jobs_jobs-797122.html",
+   "source": "Punjab government ads",
+   "first_seen": "2027-01-01 22:18",
+   "official_src": false,
+   "cat": "health",
+   "region": "punjab",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-18",
+   "posted": "2027-01-01",
+   "paper": "Master, MS and Bachelor etc. education",
+   "dept": "Specialized Healthcare & Medical Education Department",
+   "place": "Lahore, Punjab",
+   "about": "Specialized Healthcare & Medical Education Department invites applications from eligible candidates for the post of project director, assistant director, audit officer, director infrastructure, director medical education, deputy director, procurement specialist and health economist as per advertisement of January 1,...",
+   "detailed": true,
+   "id": "18dcf3990df1eb66"
+  },
+  {
+   "title": "Latest University of Sahiwal Jobs 2027",
+   "link": "https://www.jobz.pk/latest-university-of-sahiwal-jobs-2027_jobs-797121.html",
+   "source": "Punjab government ads",
+   "first_seen": "2027-01-01 22:18",
+   "official_src": false,
+   "cat": "edu",
+   "region": "punjab",
+   "edu": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "deadline": "2027-01-16",
+   "posted": "2027-01-01",
+   "paper": "of January 1, 2027 for location Sahiwal",
+   "dept": "University of Sahiwal",
+   "place": "Sahiwal, Punjab",
+   "detailed": true,
+   "id": "7008c61c3a4183f3"
+  },
+  {
+   "title": "Social Welfare & Bait ul Maal Faisalabad Jobs 2027",
+   "link": "https://www.jobz.pk/social-welfare-bait-ul-maal-faisalabad-jobs-2027_jobs-797118.html",
+   "source": "Punjab government ads",
+   "first_seen": "2027-01-01 22:18",
+   "official_src": false,
+   "cat": "gov",
+   "region": "punjab",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-16",
+   "posted": "2027-01-01",
+   "paper": "Express",
+   "dept": "Social Welfare & Bait ul Maal",
+   "place": "Faisalabad, Punjab",
+   "detailed": true,
+   "id": "7c1ea501dea04a55"
+  },
+  {
+   "title": "Govt Boys Higher Secondary School of Special Education Job",
+   "link": "https://www.jobz.pk/govt-boys-higher-secondary-school-of-special-education-job_jobs-797117.html",
+   "source": "Punjab government ads",
+   "first_seen": "2027-01-01 22:18",
+   "official_src": false,
+   "cat": "edu",
+   "region": "punjab",
+   "edu": [
+    "primary",
+    "middle"
+   ],
+   "deadline": "2027-01-13",
+   "posted": "2027-01-01",
+   "paper": "Express",
+   "dept": "Government Special Education Centre",
+   "place": "Faisalabad, Punjab",
+   "detailed": true,
+   "id": "0f6f7ad2733c46bf"
+  },
+  {
+   "title": "Exim Bank of Pakistan Lahore Jobs Announcement 2027",
+   "link": "https://www.jobz.pk/exim-bank-of-pakistan-lahore-jobs-announcement-2027_jobs-797113.html",
+   "source": "Punjab government ads",
+   "first_seen": "2027-01-01 22:18",
+   "official_src": false,
+   "cat": "money",
+   "region": "punjab",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-14",
+   "posted": "2027-01-01",
+   "paper": "Dunya",
+   "dept": "Exim Bank of Pakistan",
+   "place": "Lahore, Punjab",
+   "about": "Exim Bank of Pakistan invites applications from eligible candidates for the post of Officer E Office and Executive Secretary as per advertisement of January 1, 2027 published in daily Dunya Newspaper. Persons with MS, Bachelor and Master etc. education can apply.",
+   "detailed": true,
+   "id": "7f2d875dcf0d3eaa"
+  },
+  {
+   "title": "University of Sahiwal Jobs Announcement 2027",
+   "link": "https://www.jobz.pk/university-of-sahiwal-jobs-announcement-2027_jobs-797111.html",
+   "source": "Punjab government ads",
+   "first_seen": "2027-01-01 22:18",
+   "official_src": false,
+   "cat": "edu",
+   "region": "punjab",
+   "edu": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "deadline": "2027-01-16",
+   "posted": "2027-01-01",
+   "paper": "Dunya",
+   "dept": "University of Sahiwal",
+   "place": "Sahiwal, Punjab",
+   "about": "University of Sahiwal invites applications for job positions advertised in daily Dunya dated 1 January 2027 for following vacancies in Sahiwal, sahiwal Punjab Pakistan.",
+   "detailed": true,
+   "id": "0fefe927114aaf6e"
+  },
+  {
+   "title": "Government Organization Lahore Jobs 2027",
+   "link": "https://www.jobz.pk/government-organization-lahore-jobs-2027_jobs-797104.html",
+   "source": "Punjab government ads",
+   "first_seen": "2027-01-01 22:18",
+   "official_src": false,
+   "cat": "gov",
+   "region": "punjab",
+   "edu": [
+    "primary",
+    "middle"
+   ],
+   "deadline": "2027-01-15",
+   "posted": "2027-01-01",
+   "paper": "Dawn",
+   "dept": "Government Organization",
+   "place": "Lahore, Punjab",
+   "about": "Government Organization invites applications for job positions advertised in daily Dawn dated 1 January 2027 for following vacancies in Lahore, lahore Punjab Pakistan.",
+   "detailed": true,
+   "id": "a0022c63f22cb726"
+  },
+  {
+   "title": "M/O Planning Development and Special Initiative Jobs 2027",
+   "link": "https://www.jobz.pk/mo-planning-development-and-special-initiative-jobs-2027_jobs-797148.html",
+   "source": "Islamabad government ads",
+   "first_seen": "2027-01-01 22:18",
+   "official_src": false,
+   "cat": "gov",
+   "region": "federal",
+   "edu": [
+    "matric",
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-15",
+   "posted": "2027-01-01",
+   "paper": "Other",
+   "dept": "Ministry of Planning Development and Special Initiative",
+   "place": "Islamabad, Islamabad",
+   "about": "Ministry of Planning Development and Special Initiative invites applications from eligible candidates for the post of computer operator, admin officer and ldc as per advertisement of January 1, 2027 published in daily Other Newspaper. Candidates with Matric, Master, Bachelor and MS etc. educational background will be...",
+   "detailed": true,
+   "id": "a83b3a769d5edba0"
+  },
+  {
+   "title": "CDA Islamabad Job Announcement 2027",
+   "link": "https://www.jobz.pk/cda-islamabad-job-announcement-2027_jobs-797146.html",
+   "source": "Islamabad government ads",
+   "first_seen": "2027-01-01 22:18",
+   "official_src": false,
+   "cat": "gov",
+   "region": "federal",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-15",
+   "posted": "2027-01-01",
+   "paper": "Nawaiwaqt",
+   "dept": "Capital Development Authority CDA",
+   "place": "Islamabad, Islamabad",
+   "about": "Capital Development Authority CDA invites applications for job positions advertised in daily Nawaiwaqt dated 1 January 2027 for following vacancies in G-7/4 Islamabad, islamabad Islamabad Pakistan.",
+   "detailed": true,
+   "id": "8c188bb3f049b54f"
+  },
+  {
+   "title": "Jobs Notice at Capital Development Authority CDA 2027",
+   "link": "https://www.jobz.pk/jobs-notice-at-capital-development-authority-cda-2027_jobs-797142.html",
+   "source": "Islamabad government ads",
+   "first_seen": "2027-01-01 22:18",
+   "official_src": false,
+   "cat": "gov",
+   "region": "federal",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-15",
+   "posted": "2027-01-01",
+   "paper": "Nation",
+   "dept": "Capital Development Authority CDA",
+   "place": "Islamabad, Islamabad",
+   "about": "Capital Development Authority CDA invites applications for job positions advertised in daily Nation dated 1 January 2027 for following vacancies in G-7/4 Islamabad, islamabad Islamabad Pakistan.",
+   "detailed": true,
+   "id": "9e7347479f260534"
+  },
+  {
+   "title": "Ministry of National Food Security & Research MNFSR",
+   "link": "https://www.jobz.pk/ministry-of-national-food-security-research-mnfsr_jobs-797132.html",
+   "source": "Islamabad government ads",
+   "first_seen": "2027-01-01 22:18",
+   "official_src": false,
+   "cat": "gov",
+   "region": "federal",
+   "edu": [
+    "matric",
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-16",
+   "posted": "2027-01-01",
+   "paper": "Khabrain",
+   "dept": "Ministry of National Food Security & Research MNFSR",
+   "place": "Islamabad, Islamabad",
+   "about": "Ministry of National Food Security & Research MNFSR invites applications for job positions advertised in daily Khabrain dated 1 January 2027 for following vacancies in Chak Shahzad Islamabad, islamabad Islamabad Pakistan.",
+   "detailed": true,
+   "id": "1ac7324d8083f819"
+  },
+  {
+   "title": "Institute of Regional Studies IRS Islamabad Jobs 2027",
+   "link": "https://www.jobz.pk/institute-of-regional-studies-irs-islamabad-jobs-2027_jobs-797124.html",
+   "source": "Islamabad government ads",
+   "first_seen": "2027-01-01 22:18",
+   "official_src": false,
+   "cat": "gov",
+   "region": "federal",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-25",
+   "posted": "2027-01-01",
+   "paper": "invites application for the vacant post",
+   "dept": "Institute of Regional Studies IRS",
+   "place": "Islamabad, Islamabad",
+   "detailed": true,
+   "id": "398efe80e2b826df"
+  },
+  {
+   "title": "CDA Islamabad Job Notice 2027",
+   "link": "https://www.jobz.pk/cda-islamabad-job-notice-2027_jobs-797120.html",
+   "source": "Islamabad government ads",
+   "first_seen": "2027-01-01 22:18",
+   "official_src": false,
+   "cat": "gov",
+   "region": "federal",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-16",
+   "posted": "2027-01-01",
+   "paper": "Bachelor, Master and MS etc. education",
+   "dept": "Capital Development Authority CDA",
+   "place": "Islamabad, Islamabad",
+   "detailed": true,
+   "id": "178cddcecef0f354"
+  },
+  {
+   "title": "Ministry of Planning Development & Special Initiative Jobs",
+   "link": "https://www.jobz.pk/ministry-of-planning-development-special-initiative-jobs_jobs-797114.html",
+   "source": "Islamabad government ads",
+   "first_seen": "2027-01-01 22:18",
+   "official_src": false,
+   "cat": "gov",
+   "region": "federal",
+   "edu": [
+    "matric",
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-16",
+   "posted": "2027-01-01",
+   "paper": "Dunya",
+   "dept": "Ministry of Planning Development and Special Initiative",
+   "place": "Islamabad, Islamabad",
+   "about": "Ministry of Planning Development and Special Initiative invites applications from eligible candidates for the post of admin officer, computer operator and ldc as per advertisement of January 1, 2027 published in daily Dunya Newspaper. Educational qualifications required MA, Bachelor, MS, Master, Matric and BA etc.",
+   "detailed": true,
+   "id": "264a1a83816eeb8c"
+  },
+  {
+   "title": "CDA Islamabad Job 2027",
+   "link": "https://www.jobz.pk/cda-islamabad-job-2027_jobs-797112.html",
+   "source": "Islamabad government ads",
+   "first_seen": "2027-01-01 22:18",
+   "official_src": false,
+   "cat": "gov",
+   "region": "federal",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-16",
+   "posted": "2027-01-01",
+   "paper": "Dunya",
+   "dept": "Capital Development Authority CDA",
+   "place": "Islamabad, Islamabad",
+   "detailed": true,
+   "id": "db7fe102b367d158"
+  },
+  {
+   "title": "Ministry of National Health Services Regulations Jobs Notice",
+   "link": "https://www.jobz.pk/ministry-of-national-health-services-regulations-jobs-notice_jobs-797110.html",
+   "source": "Islamabad government ads",
+   "first_seen": "2027-01-01 22:18",
+   "official_src": false,
+   "cat": "health",
+   "region": "federal",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-16",
+   "posted": "2027-01-01",
+   "paper": "Dunya",
+   "dept": "Ministry of National Health Services Regulations & Coordination NHSRC",
+   "place": "Islamabad, Islamabad",
+   "about": "Ministry of National Health Services Regulations & Coordination NHSRC invites applications from eligible candidates for the post of executive director as per advertisement of January 1, 2027 published in daily Dunya Newspaper. Educational qualifications required MS, Master and Bachelor etc.",
+   "detailed": true,
+   "id": "49876aecc11dc2ad"
+  },
+  {
+   "title": "Ministry of National Health Services Regulations Jobs 2027",
+   "link": "https://www.jobz.pk/ministry-of-national-health-services-regulations-jobs-2027_jobs-797109.html",
+   "source": "Islamabad government ads",
+   "first_seen": "2027-01-01 22:18",
+   "official_src": false,
+   "cat": "health",
+   "region": "federal",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-15",
+   "posted": "2027-01-01",
+   "paper": "Dunya",
+   "dept": "Ministry of National Health Services Regulations & Coordination NHSRC",
+   "place": "Islamabad, Islamabad",
+   "about": "Ministry of National Health Services Regulations & Coordination NHSRC invites applications for job positions advertised in daily Dunya dated 1 January 2027 for following vacancies in Islamabad, islamabad Islamabad Pakistan.",
+   "detailed": true,
+   "id": "cdf2282eb876de12"
+  },
+  {
+   "title": "Latest Capital Development Authority CDA Islamabad Job 2027",
+   "link": "https://www.jobz.pk/latest-capital-development-authority-cda-islamabad-job-2027_jobs-797103.html",
+   "source": "Islamabad government ads",
+   "first_seen": "2027-01-01 22:18",
+   "official_src": false,
+   "cat": "gov",
+   "region": "federal",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-15",
+   "posted": "2027-01-01",
+   "paper": "Dawn",
+   "dept": "Capital Development Authority CDA",
+   "place": "Islamabad, Islamabad",
+   "posts": "incharge cda and incharge cda one window centre",
+   "about": "Capital Development Authority CDA invites applications for job positions advertised in daily Dawn dated 1 January 2027 for following vacancies in G-7/4 Islamabad, islamabad Islamabad Pakistan.",
+   "detailed": true,
+   "id": "99e31c9d5e9c4288"
+  },
+  {
+   "title": "Capital Development Authority CDA Islamabad Job 2027",
+   "link": "https://www.jobz.pk/capital-development-authority-cda-islamabad-job-2027_jobs-797097.html",
+   "source": "Islamabad government ads",
+   "first_seen": "2027-01-01 22:18",
+   "official_src": false,
+   "cat": "gov",
+   "region": "federal",
+   "edu": [
+    "bachelor",
+    "master"
+   ],
+   "deadline": "2027-01-15",
+   "posted": "2027-01-01",
+   "paper": "Ausaf",
+   "dept": "Capital Development Authority CDA",
+   "place": "Islamabad, Islamabad",
+   "detailed": true,
+   "id": "0040345aa4d6eade"
+  },
   {
    "title": "Project Manager (PPS10/BPS20), Prime Minister’s Programme for the Elimination of Hepatitis C infection, Ministry of National Health Services Regulations and Coordination",
    "link": "https://www.njp.gov.pk/jobs/10879",
